@@ -1,0 +1,8 @@
+{
+  "upstream": "https://github.com/notofonts/noto-cjk",
+  "file": "OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+  "git_blob_sha": "dc15562470b4f842321894787a0d066879ccff8b",
+  "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+  "license": "SIL Open Font License 1.1; LICENSE.txt",
+  "modified": false
+}

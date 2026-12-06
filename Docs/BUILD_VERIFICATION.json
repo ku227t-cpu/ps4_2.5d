@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "source_version": "426e3ddd465eba733e0194e0442ce68cc3dca7f6",
   "cold_library_initially_absent": true,
   "cold_prepare_ok": true,
@@ -8,12 +8,12 @@
   "cold_build_seconds": 164.273,
   "player_ok": true,
   "player_checks": 339,
-  "project_inputs": 2640,
+  "project_inputs": 2647,
   "generated_outputs": 5,
   "build_files": 245,
   "input_output_binary_bindings_match": true,
   "unity_dependency_check_ok": true,
-  "unity_asset_dependencies": 519,
+  "unity_asset_dependencies": 520,
   "unity_asset_dependency_paths": [
     "Assets/AcademySlice/Npcs/Headmaster/Imported/Texture2D_818d61e24bdf032deda045592504c53e_-445640110818183629.asset",
     "Assets/Mavuika/OriginalCharacterLighting/Imported/Texture2D_7ecef5cadb57b7a1624b1d0426eb735a_-8687502713964048965.asset",
@@ -28,6 +28,7 @@
     "Assets/Demo/Source/map_35.png",
     "Assets/Demo/Source/map_31.png",
     "Assets/Party/Actors/Bennett/Motions/Idle.anim",
+    "Assets/Resources/Fonts/NotoSansCJKsc-Regular.otf",
     "Assets/Mavuika/OriginalCharacterLighting/VisibleFaceLayers/Face.mat",
     "Assets/Demo/Source/map_19.png",
     "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/heavy.anim",
@@ -543,5 +544,12 @@
     "Same Windows machine, relocated project and empty Library; not a second physical computer",
     "Main normal-rate route only for this portability change; no new full-story/manual-input/art/audio/performance acceptance",
     "Historical intermittent exit issue remains unaccepted"
-  ]
+  ],
+  "final_build_ok": true,
+  "final_build_seconds": 114.625,
+  "font_added_after_initial_cold_import": true,
+  "font_bundled": true,
+  "font_data_embedded": true,
+  "font_os_fallback_references": false,
+  "final_font_build": "Evidence/font_build"
 }

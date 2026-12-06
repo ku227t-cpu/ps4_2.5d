@@ -66,7 +66,10 @@ public static class BuildDemo
     static void CheckDependencies(string scene)
     {
         var sources=new[]{"alys","chaz","rika","rune","demi","headmaster","resident"}.Select(ActorSource).ToArray();
-        var seeds=sources.SelectMany(s=>new[]{s.prefab}.Concat(s.motions.Select(m=>m.asset))).Append(scene).ToArray();
+        const string fontPath="Assets/Resources/Fonts/NotoSansCJKsc-Regular.otf";
+        var font=AssetDatabase.LoadAssetAtPath<Font>(fontPath);
+        Check(font&&font.HasCharacter('学')&&font.HasCharacter('院'),"Bundled CJK font must contain the UI glyphs");
+        var seeds=sources.SelectMany(s=>new[]{s.prefab}.Concat(s.motions.Select(m=>m.asset))).Append(scene).Append(fontPath).ToArray();
         var files=AssetDatabase.GetDependencies(seeds,true);
         foreach(string path in files)
         {

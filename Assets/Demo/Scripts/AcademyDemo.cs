@@ -122,7 +122,9 @@ namespace PSIV25D
             Story=new AcademyStory(assets.story);
             LoadMap(17,new Vector2(496,288),4);
             BuildBattle();battleRoot.SetActive(false);
-            font=Font.CreateDynamicFontFromOSFont("Microsoft YaHei",24);panel=Texture2D.whiteTexture;
+            font=Resources.Load<Font>("Fonts/NotoSansCJKsc-Regular");
+            if(!font)throw new InvalidOperationException("Bundled CJK font is missing");
+            panel=Texture2D.whiteTexture;
             Ready=true;UpdateCamera(true);
             var args=Environment.GetCommandLineArgs();int resume=Array.IndexOf(args,"--resume-journey");
             if(resume>=0&&(resume+1>=args.Length||!LoadJourney(args[resume+1])))throw new InvalidOperationException("Earned journey checkpoint could not be loaded");
