@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "chaz",
+    "sourceFingerprint": "81f2594a6cb510361996b4aa93cc274c9faa8519536470f7dafe2944c20603c2",
+    "outputsFingerprint": "87-B2-FB-EA-70-89-AD-EE-17-6E-72-55-B3-A9-84-6F-EE-18-94-81-3C-40-04-B0-7B-AB-15-AF-4E-5C-C5-E9",
+    "motions": 19,
+    "baked": 5,
+    "bones": 173,
+    "renderers": 7,
+    "morphs": 47,
+    "floorLift": 0.021410901099443436
+}

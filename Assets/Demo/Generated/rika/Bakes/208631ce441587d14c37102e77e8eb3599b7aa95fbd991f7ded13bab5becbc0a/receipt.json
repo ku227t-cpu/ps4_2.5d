@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "rika",
+    "sourceFingerprint": "208631ce441587d14c37102e77e8eb3599b7aa95fbd991f7ded13bab5becbc0a",
+    "outputsFingerprint": "FE-08-5B-86-9D-6D-0E-4F-74-F8-E2-5D-BA-D7-98-B6-61-7D-C7-79-1D-3A-97-2E-D9-52-85-8A-0C-C8-7A-1D",
+    "motions": 12,
+    "baked": 5,
+    "bones": 209,
+    "renderers": 13,
+    "morphs": 47,
+    "floorLift": 0.017332371324300766
+}

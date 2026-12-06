@@ -1,0 +1,92 @@
+{
+  "schema": "psiv.complete-source-quarters.v1",
+  "grid": [
+    4,
+    4
+  ],
+  "patches": [
+    {
+      "quarter": 0,
+      "slot": 0,
+      "name": "plain_home_floor",
+      "map": 24,
+      "maps": [
+        24
+      ],
+      "width": 32,
+      "height": 32,
+      "sha256_pixels": "8c1d06d8c7ebdea45aa96d57f37f73b90fd1979c8db74573581da450db395fe6",
+      "source": {
+        "map": 24,
+        "plane": "bg",
+        "block": 8,
+        "rect": [
+          288,
+          256,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "unshadowed_floor"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 1,
+      "name": "plain_dark_basement_floor",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "width": 32,
+      "height": 32,
+      "sha256_pixels": "a07ac6970baefa61eb6c173f35b03c1330267881508a1c4571d756b633d956a6",
+      "source": {
+        "map": 41,
+        "plane": "bg",
+        "block": 8,
+        "rect": [
+          448,
+          512,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "unshadowed_floor"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 2,
+      "name": "village_window",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "width": 16,
+      "height": 16,
+      "sha256_pixels": "f8ee8562309bb1260e2fe652001941a69aac1a420325edfda51d958ec54a9223",
+      "source": {
+        "map": 29,
+        "plane": "bg",
+        "block": 67,
+        "rect": [
+          592,
+          360,
+          16,
+          16
+        ]
+      },
+      "kinds": [
+        "window_opening"
+      ]
+    }
+  ],
+  "flatColours": [],
+  "outputs": [
+    "HD/SurfaceCorrections/quarter_0_hd.png"
+  ]
+}

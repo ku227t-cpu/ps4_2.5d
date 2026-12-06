@@ -1,0 +1,676 @@
+{
+  "actors": [
+    {
+      "id": "alys",
+      "label": "莱娜",
+      "prefab": "Assets/RenderActors/Final/alys_native_archive03_20261109/alys.prefab",
+      "motions": [
+        {
+          "name": "idle",
+          "asset": "Assets/Mavuika/GeneratedMotions/Idle.anim"
+        },
+        {
+          "name": "walk",
+          "asset": "Assets/Mavuika/GeneratedMotions/Walk.anim"
+        },
+        {
+          "name": "run",
+          "asset": "Assets/Mavuika/GeneratedMotions/Run.anim"
+        },
+        {
+          "name": "throw_right",
+          "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_right.anim"
+        },
+        {
+          "name": "throw_left",
+          "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_left.anim"
+        },
+        {
+          "name": "throw_dual",
+          "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_dual.anim"
+        },
+        {
+          "name": "cast",
+          "asset": "Assets/Mavuika/GeneratedMotions/FireballSmall.anim"
+        },
+        {
+          "name": "attack1",
+          "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_right.anim"
+        },
+        {
+          "name": "heavy",
+          "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_dual.anim"
+        },
+        {
+          "name": "hurt",
+          "asset": "Assets/Mavuika/GeneratedMotions/Hit.anim"
+        }
+      ],
+      "sourceHeight": 1.8972511291503906,
+      "gaits": {
+        "walk": {
+          "duration": 1.3333334922790527,
+          "metres": 1.5031659641555115,
+          "phaseDistance": [
+            0.0,
+            0.03308553453992241,
+            0.0709178750041688,
+            0.10958367413227725,
+            0.14966867378663334,
+            0.19269617496763664,
+            0.2372545161477046,
+            0.2804436226332496,
+            0.32177875749942697,
+            0.3593088480818935,
+            0.39478615790011035,
+            0.43071546023734053,
+            0.46767167162472967,
+            0.5057653054770315,
+            0.5454263003462957,
+            0.5845693404513407,
+            0.6216051984845847,
+            0.6574933877231625,
+            0.6929690084542842,
+            0.7298390564342607,
+            0.7626227115784836,
+            0.7910154750086668,
+            0.8275026792195681,
+            0.8695827183405821,
+            0.9126509572675501,
+            0.9557372929858051,
+            0.9989460176389569,
+            1.0405979470539957,
+            1.0795005278417136,
+            1.1146338129456872,
+            1.1488593974193366,
+            1.1827644626425364,
+            1.2181262636607613,
+            1.256010993776748,
+            1.2949092080946356,
+            1.3348546883563233,
+            1.373762406284816,
+            1.4130536867428498,
+            1.4500863982024983,
+            1.4804309636641988,
+            1.5031659641555115
+          ]
+        },
+        "run": {
+          "duration": 0.6666666865348816,
+          "metres": 3.765925551685395,
+          "phaseDistance": [
+            0.0,
+            0.19827706647467352,
+            0.39655413294934705,
+            0.5948311994240205,
+            0.7931082658986941,
+            0.9913853323733677,
+            1.107194797854529,
+            1.306317218478776,
+            1.5156320139042136,
+            1.7199364019975538,
+            1.8823781520521476,
+            2.0806552185268212,
+            2.2789322850014946,
+            2.4772093514761684,
+            2.6754864179508417,
+            2.8737634844255155,
+            2.9930636979580694,
+            3.192841827782949,
+            3.4068451536313766,
+            3.6042768659564763,
+            3.765925551685395
+          ]
+        }
+      }
+    },
+    {
+      "id": "chaz",
+      "label": "鲁迪",
+      "prefab": "Assets/RenderActors/Final/chaz_native_archive03_20261109/chaz.prefab",
+      "motions": [
+        {
+          "name": "idle",
+          "asset": "Assets/Party/Actors/Bennett/Motions/Idle.anim"
+        },
+        {
+          "name": "walk",
+          "asset": "Assets/Party/Actors/Bennett/Motions/Walk.anim"
+        },
+        {
+          "name": "run",
+          "asset": "Assets/Party/Actors/Bennett/Motions/Run.anim"
+        },
+        {
+          "name": "attack1",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/attack1.anim"
+        },
+        {
+          "name": "attack2",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/attack2.anim"
+        },
+        {
+          "name": "attack3",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/attack3.anim"
+        },
+        {
+          "name": "attack4",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/attack4.anim"
+        },
+        {
+          "name": "attack5",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/attack5.anim"
+        },
+        {
+          "name": "heavy",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/heavy.anim"
+        },
+        {
+          "name": "heavyend",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/heavyend.anim"
+        },
+        {
+          "name": "hitheavy",
+          "asset": "Assets/Party/Actors/Bennett/Motions/HitHeavy.anim"
+        },
+        {
+          "name": "cast",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/cast.anim"
+        },
+        {
+          "name": "claymore1",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/claymore1.anim"
+        },
+        {
+          "name": "claymore2",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/claymore2.anim"
+        },
+        {
+          "name": "claymore3",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/claymore3.anim"
+        },
+        {
+          "name": "claymore4",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/claymore4.anim"
+        },
+        {
+          "name": "claymoreheavy",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/claymoreheavy.anim"
+        },
+        {
+          "name": "claymoreheavyend",
+          "asset": "Assets/RenderActors/Final/chaz_native_archive03_20261109/BakedMotions/claymoreheavyend.anim"
+        },
+        {
+          "name": "hurt",
+          "asset": "Assets/Party/Actors/Bennett/Motions/Hit.anim"
+        }
+      ],
+      "sourceHeight": 1.679880142211914,
+      "gaits": {
+        "walk": {
+          "duration": 1.100000023841858,
+          "metres": 1.190459257190945,
+          "phaseDistance": [
+            0.0,
+            0.02888862756824334,
+            0.05183820299994582,
+            0.09573229156284005,
+            0.14240512126264068,
+            0.17801295118773078,
+            0.21352806964904444,
+            0.24996112547236837,
+            0.28679487552015703,
+            0.3244924237588483,
+            0.3632234324516094,
+            0.40246017268553724,
+            0.4407016851881941,
+            0.47658977581646966,
+            0.5114260034371441,
+            0.5454462108809821,
+            0.5776019628404317,
+            0.6092480542041978,
+            0.6349675526233027,
+            0.6720671005423787,
+            0.7187516498473265,
+            0.7589216347552058,
+            0.7960389683129184,
+            0.8311015236965864,
+            0.8665229973214443,
+            0.902724970514668,
+            0.9410012782618845,
+            0.9802958947133429,
+            1.0193006251669758,
+            1.0560296401330254,
+            1.0929159310623242,
+            1.128652875763538,
+            1.1601866352808814,
+            1.190459257190945
+          ]
+        },
+        "run": {
+          "duration": 0.6666666865348816,
+          "metres": 3.8007521981086594,
+          "phaseDistance": [
+            0.0,
+            0.19083798604502236,
+            0.3816759720900447,
+            0.5725139581350671,
+            0.7633519441800894,
+            0.9541899302251118,
+            1.145027916270134,
+            1.335658722025985,
+            1.526703888360179,
+            1.700647256440435,
+            1.8914852424854574,
+            2.0823232285304796,
+            2.273161214575502,
+            2.463999200620524,
+            2.6548371866655467,
+            2.845675172710569,
+            3.036513158755591,
+            3.212427745931931,
+            3.408763545957691,
+            3.609914212063637,
+            3.8007521981086594
+          ]
+        }
+      }
+    },
+    {
+      "id": "rika",
+      "label": "法儿",
+      "prefab": "Assets/Demo/CharacterRepairs35c/rika.prefab",
+      "motions": [
+        {
+          "name": "idle",
+          "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Idle.anim"
+        },
+        {
+          "name": "walk",
+          "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Walk.anim"
+        },
+        {
+          "name": "run",
+          "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Run.anim"
+        },
+        {
+          "name": "hitheavy",
+          "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/HitHeavy.anim"
+        },
+        {
+          "name": "attack1",
+          "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack1.anim"
+        },
+        {
+          "name": "attack2",
+          "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack2.anim"
+        },
+        {
+          "name": "attack3",
+          "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack3.anim"
+        },
+        {
+          "name": "attack4",
+          "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack4.anim"
+        },
+        {
+          "name": "heavy",
+          "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/heavy.anim"
+        },
+        {
+          "name": "heavyend",
+          "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/heavyend.anim"
+        },
+        {
+          "name": "cast",
+          "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/cast.anim"
+        },
+        {
+          "name": "hurt",
+          "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Hit.anim"
+        }
+      ],
+      "sourceHeight": 1.5976643562316895,
+      "gaits": {
+        "walk": {
+          "duration": 1.3333334922790527,
+          "metres": 1.3790594339370725,
+          "phaseDistance": [
+            0.0,
+            0.02456560730934143,
+            0.05881032347679138,
+            0.0903313159942627,
+            0.12297412753105164,
+            0.15905050933361053,
+            0.19618439674377441,
+            0.2318939045071602,
+            0.2658015191555023,
+            0.29641445726156235,
+            0.3269147500395775,
+            0.35807769000530243,
+            0.3913713544607162,
+            0.42754253745079035,
+            0.46470254659652704,
+            0.5024410784244536,
+            0.5406591594219208,
+            0.5839568376541138,
+            0.6287963092327118,
+            0.667465180158615,
+            0.6901333630084991,
+            0.7084107398986815,
+            0.7433049678802489,
+            0.7828555852174758,
+            0.8210004270076752,
+            0.8581689372658728,
+            0.8947729989886283,
+            0.930429421365261,
+            0.9661303684115408,
+            1.0004464983940122,
+            1.0348881036043167,
+            1.0699594244360922,
+            1.1052019149065015,
+            1.140741392970085,
+            1.1765223890542982,
+            1.2124959528446195,
+            1.2480913400650022,
+            1.2862150371074674,
+            1.323141574859619,
+            1.3563685119152067,
+            1.3790594339370725
+          ]
+        },
+        "run": {
+          "duration": 0.6666666865348816,
+          "metres": 3.290867984294892,
+          "phaseDistance": [
+            0.0,
+            0.17367777228355408,
+            0.34735554456710815,
+            0.5210333168506621,
+            0.6947110891342163,
+            0.8683888614177704,
+            0.951156049966812,
+            1.1309209279716015,
+            1.302458107471466,
+            1.4761358797550201,
+            1.6272039711475372,
+            1.8008817434310913,
+            1.9745595157146454,
+            2.1482372879981995,
+            2.3219150602817535,
+            2.4955928325653076,
+            2.612486958503723,
+            2.7922071665525436,
+            2.9669814407825474,
+            3.1440501809120183,
+            3.290867984294892
+          ]
+        }
+      }
+    },
+    {
+      "id": "rune",
+      "label": "斯林",
+      "prefab": "Assets/Demo/CharacterRepairs35c/rune.prefab",
+      "motions": [
+        {
+          "name": "idle",
+          "asset": "Assets/Overworld/PartyExpansion/Ayato/Motions/Idle.anim"
+        },
+        {
+          "name": "walk",
+          "asset": "Assets/Overworld/PartyExpansion/Ayato/Motions/Walk.anim"
+        },
+        {
+          "name": "run",
+          "asset": "Assets/Overworld/PartyExpansion/Ayato/Motions/Run.anim"
+        },
+        {
+          "name": "hitheavy",
+          "asset": "Assets/Overworld/PartyExpansion/Ayato/Motions/HitHeavy.anim"
+        },
+        {
+          "name": "attack1",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/attack1.anim"
+        },
+        {
+          "name": "attack2",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/attack2.anim"
+        },
+        {
+          "name": "attack3",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/attack3.anim"
+        },
+        {
+          "name": "attack4",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/attack4.anim"
+        },
+        {
+          "name": "attack5",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/attack5.anim"
+        },
+        {
+          "name": "heavy",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/heavy.anim"
+        },
+        {
+          "name": "heavyend",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/heavyend.anim"
+        },
+        {
+          "name": "cast",
+          "asset": "Assets/RenderActors/Final/rune_native_archive03_20261109/BakedMotions/cast.anim"
+        },
+        {
+          "name": "hurt",
+          "asset": "Assets/Overworld/PartyExpansion/Ayato/Motions/Hit.anim"
+        }
+      ],
+      "sourceHeight": 1.8678717613220215,
+      "gaits": {
+        "walk": {
+          "duration": 1.3333334922790527,
+          "metres": 1.5038930177688599,
+          "phaseDistance": [
+            0.0,
+            0.027454495429992676,
+            0.06329327821731567,
+            0.1008327454328537,
+            0.1413378119468689,
+            0.18396262824535373,
+            0.2242551147937775,
+            0.26415281742811203,
+            0.3039596602320671,
+            0.3435143455862999,
+            0.38322267681360245,
+            0.4228472635149956,
+            0.46275824308395386,
+            0.5023109912872314,
+            0.5417499244213104,
+            0.5795582234859467,
+            0.6183841228485107,
+            0.6591567695140839,
+            0.6967662870883942,
+            0.729146271944046,
+            0.7520458698272706,
+            0.780829280614853,
+            0.8206296265125276,
+            0.8602750152349473,
+            0.8971177488565446,
+            0.935679003596306,
+            0.9752404391765596,
+            1.0154569596052172,
+            1.0556011423468592,
+            1.0954489149153235,
+            1.1353374905884266,
+            1.174975961446762,
+            1.2146001905202866,
+            1.253586322069168,
+            1.2924061119556427,
+            1.3305485695600512,
+            1.3676696419715884,
+            1.4036399424076083,
+            1.4387561976909637,
+            1.473527938127518,
+            1.5038930177688599
+          ]
+        },
+        "run": {
+          "duration": 0.7666667103767395,
+          "metres": 4.236514724791051,
+          "phaseDistance": [
+            0.0,
+            0.1846988722681999,
+            0.3693977445363998,
+            0.5540966168045998,
+            0.7387954890727996,
+            0.9234943613409995,
+            1.1081932336091995,
+            1.2909238785505293,
+            1.48559795320034,
+            1.6953537166118622,
+            1.87986721098423,
+            2.06456608325243,
+            2.24926495552063,
+            2.43396382778883,
+            2.61866270005703,
+            2.80336157232523,
+            2.98806044459343,
+            3.17275931686163,
+            3.317838750779629,
+            3.511237129569054,
+            3.696121379733086,
+            3.8671169802546506,
+            4.05181585252285,
+            4.236514724791051
+          ]
+        }
+      }
+    },
+    {
+      "id": "demi",
+      "label": "芙蕾娜",
+      "prefab": "Assets/RenderActors/Final/demi_native_archive03_20261109/demi.prefab",
+      "motions": [
+        {
+          "name": "idle",
+          "asset": "Assets/Party/Actors/Ineffa/Motions/Idle.anim"
+        },
+        {
+          "name": "walk",
+          "asset": "Assets/Party/Actors/Ineffa/Motions/Walk.anim"
+        },
+        {
+          "name": "run",
+          "asset": "Assets/Party/Actors/Ineffa/Motions/Run.anim"
+        },
+        {
+          "name": "shoot",
+          "asset": "Assets/RenderActors/Final/demi_native_archive03_20261109/BakedMotions/shoot.anim"
+        },
+        {
+          "name": "reload",
+          "asset": "Assets/RenderActors/Final/demi_native_archive03_20261109/BakedMotions/reload.anim"
+        },
+        {
+          "name": "heavy",
+          "asset": "Assets/RenderActors/Final/demi_native_archive03_20261109/BakedMotions/heavy.anim"
+        },
+        {
+          "name": "hitheavy",
+          "asset": "Assets/Party/Actors/Ineffa/Motions/HitHeavy.anim"
+        },
+        {
+          "name": "cast",
+          "asset": "Assets/RenderActors/Final/demi_native_archive03_20261109/BakedMotions/cast.anim"
+        },
+        {
+          "name": "attack1",
+          "asset": "Assets/RenderActors/Final/demi_native_archive03_20261109/BakedMotions/shoot.anim"
+        },
+        {
+          "name": "hurt",
+          "asset": "Assets/Party/Actors/Ineffa/Motions/Hit.anim"
+        }
+      ],
+      "sourceHeight": 1.649373173713684,
+      "gaits": {
+        "walk": {
+          "duration": 1.3333334922790527,
+          "metres": 1.3789077997207644,
+          "phaseDistance": [
+            0.0,
+            0.024577289819717407,
+            0.058898165822029114,
+            0.09048794209957123,
+            0.12315624952316284,
+            0.1591341197490692,
+            0.19605138897895813,
+            0.231509406119585,
+            0.26524084806442255,
+            0.2959755659103393,
+            0.3266999423503875,
+            0.357962854206562,
+            0.39136436581611633,
+            0.42771850526332855,
+            0.46509902179241175,
+            0.5030044764280318,
+            0.5412530601024628,
+            0.5843217968940734,
+            0.6287797391414641,
+            0.6671434640884398,
+            0.6896427571773528,
+            0.7079598605632781,
+            0.7429996281862258,
+            0.7827052325010299,
+            0.8209456354379653,
+            0.8580512925982474,
+            0.8944617509841918,
+            0.929898478090763,
+            0.9654826819896698,
+            0.9998994432389737,
+            1.0345636904239657,
+            1.0698648840188982,
+            1.1052968651056292,
+            1.141027912497521,
+            1.1770326793193822,
+            1.2131671607494359,
+            1.2487823069095616,
+            1.286624819040299,
+            1.3231041729450228,
+            1.3561299443244936,
+            1.3789077997207644
+          ]
+        },
+        "run": {
+          "duration": 0.6666666865348816,
+          "metres": 3.356941528618335,
+          "phaseDistance": [
+            0.0,
+            0.17237413674592972,
+            0.34474827349185944,
+            0.5171224102377892,
+            0.6894965469837189,
+            0.8618706837296485,
+            1.034244820475578,
+            1.211062580347061,
+            1.3800057619810102,
+            1.5528676807880397,
+            1.705299377441406,
+            1.8776735141873355,
+            2.0500476509332652,
+            2.222421787679195,
+            2.3947959244251247,
+            2.5671700611710544,
+            2.6834925934672347,
+            2.8603356257081023,
+            3.032709762454032,
+            3.209049113094806,
+            3.356941528618335
+          ]
+        }
+      }
+    }
+  ]
+}

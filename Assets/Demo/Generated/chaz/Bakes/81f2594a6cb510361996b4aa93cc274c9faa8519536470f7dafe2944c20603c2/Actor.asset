@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa586fb5dd9787745878bbe09d2b47a8, type: 3}
+  m_Name: Actor
+  m_EditorClassIdentifier: Assembly-CSharp::PSIV25D.DemoAssets
+  party:
+  - id: chaz
+    label: "\u9C81\u8FEA"
+    prefab: {fileID: 2076793776612533251, guid: 4e477f8e5b2500f43880d61998e08887, type: 3}
+    motions:
+    - id: idle
+      clip: {fileID: 7400000, guid: c316a6447b4cd1941ad315cb22e2fc25, type: 2}
+    - id: walk
+      clip: {fileID: 7400000, guid: 9cc3ed5cd771ed9408d7bfa93466326d, type: 2}
+    - id: run
+      clip: {fileID: 7400000, guid: 090619a3c20902345a9fdb5e1b175f45, type: 2}
+    - id: attack1
+      clip: {fileID: 7400000, guid: 0d54eedcdcacdaa42bb31b274ef75a3b, type: 2}
+    - id: attack2
+      clip: {fileID: 7400000, guid: adde524918613a04980cb329f2356262, type: 2}
+    - id: attack3
+      clip: {fileID: 7400000, guid: 1b4afc3f4952d254c8440d691f32181e, type: 2}
+    - id: attack4
+      clip: {fileID: 7400000, guid: 606aa6be4aa608840954fe9eab0bf70a, type: 2}
+    - id: attack5
+      clip: {fileID: 7400000, guid: 5edae7761b417744caf1a31d0037eb8e, type: 2}
+    - id: heavy
+      clip: {fileID: 7400000, guid: dd0a01bd7247fa64785a26fc32da784c, type: 2}
+    - id: heavyend
+      clip: {fileID: 7400000, guid: 819146eef5677b141bdf6b9d3cfb0bdd, type: 2}
+    - id: hitheavy
+      clip: {fileID: 7400000, guid: fb2a0a1594bddbe4ca74cabd9717d4c7, type: 2}
+    - id: cast
+      clip: {fileID: 7400000, guid: fb990c9e5702bcb449cdc7bb880a0bce, type: 2}
+    - id: claymore1
+      clip: {fileID: 7400000, guid: 249e42a6a081c5c47b1ed93aba17f131, type: 2}
+    - id: claymore2
+      clip: {fileID: 7400000, guid: 8858a42584bd2084ea12942b32ea02b9, type: 2}
+    - id: claymore3
+      clip: {fileID: 7400000, guid: 9dfb0712a2bf5c94c8898f963f5ace63, type: 2}
+    - id: claymore4
+      clip: {fileID: 7400000, guid: a1a742b92ecc06e45b520b3aee31db33, type: 2}
+    - id: claymoreheavy
+      clip: {fileID: 7400000, guid: 2cb80976b92242a4e9219afc40d871e0, type: 2}
+    - id: claymoreheavyend
+      clip: {fileID: 7400000, guid: 9992b14edd668c940bd540e2cd5cdfd3, type: 2}
+    - id: hurt
+      clip: {fileID: 7400000, guid: 59d61a67d1be3ec4aae640e042f8cc7f, type: 2}
+    floorLift: 0.021410901
+    walkDistance: 1.1904593
+    runDistance: 3.8007522
+    sourceHeight: 1.6798801
+    walkPhase:
+    - 0
+    - 0.028888628
+    - 0.051838204
+    - 0.095732294
+    - 0.14240512
+    - 0.17801295
+    - 0.21352807
+    - 0.24996112
+    - 0.28679487
+    - 0.32449242
+    - 0.36322343
+    - 0.40246016
+    - 0.4407017
+    - 0.47658977
+    - 0.51142603
+    - 0.5454462
+    - 0.57760197
+    - 0.60924804
+    - 0.63496757
+    - 0.6720671
+    - 0.71875167
+    - 0.7589216
+    - 0.796039
+    - 0.83110154
+    - 0.86652297
+    - 0.902725
+    - 0.9410013
+    - 0.9802959
+    - 1.0193006
+    - 1.0560297
+    - 1.0929159
+    - 1.1286529
+    - 1.1601866
+    - 1.1904593
+    runPhase:
+    - 0
+    - 0.19083798
+    - 0.38167596
+    - 0.57251394
+    - 0.7633519
+    - 0.95418996
+    - 1.1450279
+    - 1.3356587
+    - 1.5267038
+    - 1.7006472
+    - 1.8914852
+    - 2.0823233
+    - 2.2731612
+    - 2.4639993
+    - 2.6548371
+    - 2.8456752
+    - 3.036513
+    - 3.2124279
+    - 3.4087636
+    - 3.6099143
+    - 3.8007522
+  npcs: []
+  maps: []
+  academy: {fileID: 0}
+  town: {fileID: 0}
+  basement: {fileID: 0}
+  tree: {fileID: 0}
+  enemy: {fileID: 0}
+  battleWall: {fileID: 0}
+  bossIdle: {fileID: 0}
+  hdSurfaces: {fileID: 0}
+  worldParty: {fileID: 0}
+  nativeWorldShader: {fileID: 0}
+  stoneShader: {fileID: 0}
+  story:
+    records: []
+    bindings: []
+    panels: []
+    portraits: []
+    boss: []
+  enemyRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+  surfaceShader: {fileID: 0}
+  shadowShader: {fileID: 0}
+  gridShader: {fileID: 0}
+  architectureShader: {fileID: 0}
+  visibilityShader: {fileID: 0}

@@ -1,0 +1,238 @@
+{
+  "maps": [
+    {
+      "map": 16,
+      "objects": 1185,
+      "surfaces": 6389,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 432,
+      "removedCoplanarPieces": 508,
+      "curvedObjects": 8
+    },
+    {
+      "map": 17,
+      "objects": 1849,
+      "surfaces": 10731,
+      "floorFaces": 8180,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 330,
+      "curvedObjects": 7
+    },
+    {
+      "map": 18,
+      "objects": 541,
+      "surfaces": 3187,
+      "floorFaces": 8180,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 0,
+      "curvedObjects": 2
+    },
+    {
+      "map": 19,
+      "objects": 2015,
+      "surfaces": 11717,
+      "floorFaces": 8180,
+      "heightBoundaryFaces": 2880,
+      "removedCoplanarPieces": 321,
+      "curvedObjects": 12
+    },
+    {
+      "map": 20,
+      "objects": 546,
+      "surfaces": 3070,
+      "floorFaces": 8180,
+      "heightBoundaryFaces": 1788,
+      "removedCoplanarPieces": 152,
+      "curvedObjects": 6
+    },
+    {
+      "map": 21,
+      "objects": 2194,
+      "surfaces": 13108,
+      "floorFaces": 8168,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 76,
+      "curvedObjects": 5
+    },
+    {
+      "map": 22,
+      "objects": 1680,
+      "surfaces": 10024,
+      "floorFaces": 8168,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 76,
+      "curvedObjects": 6
+    },
+    {
+      "map": 23,
+      "objects": 477,
+      "surfaces": 2832,
+      "floorFaces": 8180,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 0,
+      "curvedObjects": 0
+    },
+    {
+      "map": 24,
+      "objects": 2434,
+      "surfaces": 13433,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 457,
+      "curvedObjects": 7
+    },
+    {
+      "map": 25,
+      "objects": 1370,
+      "surfaces": 8092,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 189,
+      "curvedObjects": 6
+    },
+    {
+      "map": 26,
+      "objects": 784,
+      "surfaces": 4572,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 274,
+      "curvedObjects": 3
+    },
+    {
+      "map": 27,
+      "objects": 521,
+      "surfaces": 3076,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 207,
+      "curvedObjects": 0
+    },
+    {
+      "map": 28,
+      "objects": 547,
+      "surfaces": 3197,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 101,
+      "curvedObjects": 2
+    },
+    {
+      "map": 29,
+      "objects": 446,
+      "surfaces": 2083,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 301,
+      "curvedObjects": 9
+    },
+    {
+      "map": 31,
+      "objects": 769,
+      "surfaces": 4309,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 264,
+      "curvedObjects": 0
+    },
+    {
+      "map": 32,
+      "objects": 434,
+      "surfaces": 2440,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 79,
+      "curvedObjects": 0
+    },
+    {
+      "map": 33,
+      "objects": 531,
+      "surfaces": 3011,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 75,
+      "curvedObjects": 0
+    },
+    {
+      "map": 34,
+      "objects": 561,
+      "surfaces": 3167,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 79,
+      "curvedObjects": 0
+    },
+    {
+      "map": 35,
+      "objects": 1440,
+      "surfaces": 8273,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 132,
+      "curvedObjects": 2
+    },
+    {
+      "map": 36,
+      "objects": 1365,
+      "surfaces": 5296,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 109,
+      "curvedObjects": 7
+    },
+    {
+      "map": 37,
+      "objects": 1013,
+      "surfaces": 6004,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 205,
+      "curvedObjects": 3
+    },
+    {
+      "map": 38,
+      "objects": 715,
+      "surfaces": 4270,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 144,
+      "curvedObjects": 2
+    },
+    {
+      "map": 39,
+      "objects": 1104,
+      "surfaces": 6588,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 63,
+      "curvedObjects": 0
+    },
+    {
+      "map": 40,
+      "objects": 1047,
+      "surfaces": 6053,
+      "floorFaces": 16372,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 335,
+      "curvedObjects": 2
+    },
+    {
+      "map": 41,
+      "objects": 413,
+      "surfaces": 2478,
+      "floorFaces": 16372,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 0,
+      "curvedObjects": 0
+    },
+    {
+      "map": 42,
+      "objects": 789,
+      "surfaces": 4499,
+      "floorFaces": 16384,
+      "heightBoundaryFaces": 0,
+      "removedCoplanarPieces": 154,
+      "curvedObjects": 2
+    }
+  ]
+}

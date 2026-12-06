@@ -1,0 +1,203 @@
+{
+  "schema": "psiv.complete-hd-visual-review.v1",
+  "provider": "Existing Codex login, Responses image_generation tool; credentials are not copied into the project",
+  "outputs": [
+    {
+      "quarter": 0,
+      "file": "Assets/Demo/Source/HD/CompletionQuarters/quarter_0_hd.png",
+      "sha256": "dc64c71dfff6d8abf2f82d0847d8442d04671846831eec450d3af5a8bbd0fd1d",
+      "raw": "Evidence\\development26\\hd_refinement\\quarter_0\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "quarter": 1,
+      "file": "Assets/Demo/Source/HD/CompletionQuarters/quarter_1_hd.png",
+      "sha256": "4b2b86099c4c4766a3aeb1a60e90a7004bd0194f14c02f401ae3c591f0b316f9",
+      "raw": "Evidence\\development26\\hd_refinement\\quarter_1\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "quarter": 2,
+      "file": "Assets/Demo/Source/HD/CompletionQuarters/quarter_2_hd.png",
+      "sha256": "84d70a99a35300ca4d78b5385b945444b1dc956f017d1493cb5cd65ffbc39538",
+      "raw": "Evidence\\development26\\hd_final_refinement\\quarter_2\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "quarter": 3,
+      "file": "Assets/Demo/Source/HD/CompletionQuarters/quarter_3_hd.png",
+      "sha256": "2d9b43ae7fe2538e8724b18eb7335a2e5e90bb4900d3928ac0bdb7652bef9cce",
+      "raw": "Evidence\\development26\\hd_generation\\quarter_3\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "quarter": 4,
+      "file": "Assets/Demo/Source/HD/CompletionQuarters/quarter_4_hd.png",
+      "sha256": "94d8dc9e536a99c516c312300275135679f909e500215744080feae0890caaab",
+      "raw": "Evidence\\development26\\hd_generation\\quarter_4\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "quarter": 5,
+      "file": "Assets/Demo/Source/HD/CompletionQuarters/quarter_5_hd.png",
+      "sha256": "34a25b213c49da23ff1b99a6c21310fe81f17db26aec93d6c7cdff63ea428d53",
+      "raw": "Evidence\\development26\\hd_refinement\\quarter_5\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "quarter": 6,
+      "file": "Assets/Demo/Source/HD/CompletionQuarters/quarter_6_hd.png",
+      "sha256": "263b2442582f3669b5c5a619339558415383cd430fafb5735ff20d953d518dd3",
+      "raw": "Evidence\\development26\\hd_generation\\quarter_6\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "packing": "Assets/Demo/Source/HD/CompletionQuarters/packing_final.json",
+  "review": {
+    "approvedSlots": {
+      "0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "4": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "5": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "6": [
+        0,
+        1,
+        2
+      ]
+    },
+    "reviewer": "Root",
+    "scope": "Source/reference sheets and generated cell layouts reviewed. This is asset review, not a claim of every in-game camera or pixel-exact original reconstruction.",
+    "notes": [
+      "All 99 remaining nonconstant fragments are repainted HD assets; no original source RGB is copied into these atlases.",
+      "Rejected preliminary alpha artefacts. Legacy dither shading repainted as continuous shadows.",
+      "Rejected invented floral motifs on two pebble-ground cells; replaced them with separately generated pebble fragments.",
+      "Original silhouette masks are reapplied with antialiasing for crop cutouts; opaque architectural cells stay opaque.",
+      "Comic panels, characters and enemy sprites are outside scene-material replacement scope."
+    ]
+  }
+}

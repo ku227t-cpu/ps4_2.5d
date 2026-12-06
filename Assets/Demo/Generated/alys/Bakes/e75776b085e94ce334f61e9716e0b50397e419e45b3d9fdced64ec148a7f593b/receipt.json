@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "alys",
+    "sourceFingerprint": "e75776b085e94ce334f61e9716e0b50397e419e45b3d9fdced64ec148a7f593b",
+    "outputsFingerprint": "CF-36-B9-45-B5-BC-5E-59-82-FE-2F-ED-2E-0D-09-43-3D-B7-9C-0B-28-22-D3-BF-2D-81-6B-B8-43-EA-8B-AE",
+    "motions": 10,
+    "baked": 5,
+    "bones": 317,
+    "renderers": 6,
+    "morphs": 47,
+    "floorLift": 0.03327792510390282
+}

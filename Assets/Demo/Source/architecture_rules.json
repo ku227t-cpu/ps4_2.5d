@@ -1,0 +1,746 @@
+{
+  "schema": "psiv.semantic-block-recipes.v1",
+  "planUnitMetres": 0.5,
+  "wallHeightMetres": 5.0,
+  "archTopMetres": 2.5,
+  "doorClearHeightMetres": 2.0,
+  "exteriorFoundationMetres": 1.0,
+  "stairRiserMetres": 0.15,
+  "stairRisers": 3,
+  "interiorCutHeightMetres": 2.0,
+  "academy": {
+    "floor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      63,
+      66,
+      70,
+      72,
+      79,
+      80,
+      87,
+      100,
+      101,
+      102,
+      103,
+      108,
+      109,
+      125,
+      132,
+      142,
+      143,
+      146,
+      167
+    ],
+    "front_brick": [
+      9,
+      165
+    ],
+    "front_left": [
+      130,
+      134,
+      138,
+      150
+    ],
+    "front_right": [
+      131,
+      135,
+      139,
+      151
+    ],
+    "left_wall": [
+      20,
+      25,
+      27,
+      30,
+      106
+    ],
+    "right_wall": [
+      23,
+      24,
+      26,
+      31,
+      107,
+      148,
+      149
+    ],
+    "wall_top_or_roof": [
+      16,
+      17,
+      19,
+      22
+    ],
+    "foundation": [
+      15,
+      32,
+      33,
+      34,
+      35,
+      36,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      122
+    ],
+    "column": [
+      14
+    ],
+    "wall_panel": [
+      59,
+      126
+    ],
+    "bookshelf": [
+      62,
+      64,
+      74
+    ],
+    "cupboard": [
+      69,
+      73
+    ],
+    "table_horizontal": [
+      81,
+      82,
+      83
+    ],
+    "table_vertical": [
+      84,
+      85,
+      86
+    ],
+    "stool": [
+      88,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "office_desk": [
+      98
+    ],
+    "office_desk_right": [
+      99
+    ],
+    "carpet_chair": [
+      96
+    ],
+    "carpet": [
+      97,
+      100,
+      101,
+      102,
+      103
+    ],
+    "stairs_up": [
+      56,
+      147
+    ],
+    "stairs_down": [
+      57,
+      133
+    ],
+    "entrance_steps": [
+      37
+    ],
+    "entrance_steps_right": [
+      38
+    ],
+    "statue": [
+      123
+    ],
+    "small_tree": [
+      163
+    ],
+    "tree_trunk_grass": [
+      49
+    ],
+    "tree_trunk_sand": [
+      164
+    ],
+    "instrument": [
+      76
+    ],
+    "fence": [
+      51,
+      53,
+      114,
+      115
+    ],
+    "wall_window": [
+      119,
+      120,
+      121
+    ],
+    "arch_foreground": [
+      10,
+      12
+    ],
+    "wide_arch_foreground": [
+      104
+    ],
+    "tree_foreground": [
+      48
+    ]
+  },
+  "town": {
+    "front_brick": [
+      35,
+      37,
+      66,
+      67,
+      72,
+      73,
+      89,
+      142
+    ],
+    "foundation": [
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      154,
+      157,
+      158,
+      161,
+      164,
+      165,
+      166,
+      167
+    ],
+    "wall_top_or_roof": [
+      64,
+      65,
+      70,
+      71,
+      83,
+      84,
+      95,
+      96,
+      159,
+      162,
+      169
+    ],
+    "left_wall": [
+      160
+    ],
+    "right_wall": [
+      163
+    ],
+    "column": [
+      152,
+      153
+    ],
+    "door_void": [
+      90
+    ],
+    "wall_window": [
+      143,
+      144,
+      145
+    ],
+    "entrance_steps": [
+      155
+    ],
+    "entrance_steps_right": [
+      156
+    ],
+    "tree_trunk_grass": [
+      25
+    ],
+    "tree_trunk_sand": [
+      26
+    ],
+    "tree_foreground": [
+      24
+    ],
+    "flowers_foreground": [
+      170
+    ],
+    "fence": [
+      31,
+      32,
+      33,
+      41,
+      43,
+      44,
+      45,
+      52,
+      172,
+      179,
+      180,
+      182
+    ]
+  },
+  "notes": [
+    "Categories were assigned by inspecting source bg/fg contact sheets, not gameplay recordings.",
+    "32px art blocks contain multiple roles. Recipes specify half-block footprints and wall-root folding rather than treating every solid cell as a cube.",
+    "Academy 56/57/133 are floor-changing stairwell graphics tied to native entrances; 37/38 are the broad exterior entrance steps. 76..80 are the diagonal instrument artwork and are not used as stair triggers.",
+    "Complete walls keep five courses in a single half-metre boundary strip. All indoor walls display only two metres; doors retain a half-metre arch above the clear two-metre opening. F2 restores full height.",
+    "2026-11-09 feedback: rooms must be sealed around source door gaps. Exterior academy has a one-metre full foundation, a continuous entrance ramp and four two-metre-square pillars. Indoor maps have independent zero-height floors and automatic source portals. Stair icons become three low steps. Houses use square modules and true ellipsoid roofs, preserving source entrances.",
+    "2026-11-10: home atlas uses its own source IDs and annotated half-cell room boundaries for maps24..28. Upper rooms19/20 retain local zero, with exterior land six metres below. HD replacement preserves native geometry and material provenance."
+  ],
+  "homeBaseFloorBlock": 8,
+  "homeBlueFloorBlocks": [84, 86, 92],
+  "home": {
+    "floor": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      82,
+      84,
+      86,
+      91,
+      92,
+      112,
+      113
+    ],
+    "front_brick": [
+      9,
+      10
+    ],
+    "wall_window": [
+      14,
+      185
+    ],
+    "carpet": [
+      67,
+      68,
+      69,
+      70,
+      89,
+      114,
+      115
+    ],
+    "rug": [
+      167,
+      168,
+      169,
+      173,
+      174,
+      175
+    ],
+    "left_wall": [
+      30,
+      58,
+      170,
+      172
+    ],
+    "right_wall": [
+      31,
+      32,
+      57,
+      153,
+      189
+    ],
+    "foundation": [
+      18,
+      19,
+      21,
+      22
+    ],
+    "bookshelf": [
+      79
+    ],
+    "cupboard": [
+      76,
+      77
+    ],
+    "table_horizontal": [
+      72,
+      96,
+      97
+    ],
+    "stool": [
+      106,
+      139,
+      152,
+      156
+    ],
+    "bed_head": [
+      99
+    ],
+    "bed_side": [
+      109
+    ],
+    "bed_foot": [
+      100,
+      101,
+      102,
+      110
+    ],
+    "stove": [
+      149
+    ],
+    "counter": [
+      33,
+      35,
+      39,
+      162,
+      182
+    ],
+    "small_tree": [
+      80,
+      81
+    ],
+    "hedge": [
+      179
+    ],
+    "tree_foreground": [],
+    "arch_foreground": []
+  },
+  "homeLayouts": {
+    "24": {
+      "walls": [
+        [
+          12.5,
+          13.5,
+          39,
+          false
+        ],
+        [
+          12.5,
+          13.5,
+          30,
+          true
+        ],
+        [
+          51,
+          13.5,
+          18,
+          true
+        ],
+        [
+          25,
+          31.5,
+          12,
+          true
+        ],
+        [
+          12.5,
+          43.5,
+          13,
+          false
+        ],
+        [
+          25,
+          31.5,
+          26.5,
+          false
+        ],
+        [
+          21,
+          13.5,
+          12.5,
+          true
+        ],
+        [
+          31,
+          13.5,
+          12.5,
+          true
+        ],
+        [
+          41,
+          13.5,
+          12.5,
+          true
+        ],
+        [
+          12.5,
+          25.5,
+          39,
+          false
+        ],
+        [
+          12.5,
+          31.5,
+          13,
+          false
+        ]
+      ],
+      "doors": [
+        [
+          16,
+          25.5,
+          2,
+          0.5
+        ],
+        [
+          26,
+          25.5,
+          2,
+          0.5
+        ],
+        [
+          34,
+          25.5,
+          2,
+          0.5
+        ],
+        [
+          46,
+          25.5,
+          2,
+          0.5
+        ],
+        [
+          16,
+          31.5,
+          2,
+          0.5
+        ],
+        [
+          45,
+          31.5,
+          2,
+          0.5
+        ]
+      ],
+      "floorRects": [
+        [
+          12,
+          12,
+          40,
+          20
+        ],
+        [
+          12,
+          32,
+          14,
+          12
+        ]
+      ]
+    },
+    "25": {
+      "walls": [
+        [
+          16.5,
+          21.5,
+          31,
+          false
+        ],
+        [
+          16.5,
+          21.5,
+          16.5,
+          true
+        ],
+        [
+          47,
+          21.5,
+          16.5,
+          true
+        ],
+        [
+          16.5,
+          37.5,
+          31,
+          false
+        ],
+        [
+          26.5,
+          21.5,
+          10.5,
+          true
+        ],
+        [
+          37,
+          21.5,
+          10.5,
+          true
+        ],
+        [
+          16.5,
+          31.5,
+          21,
+          false
+        ]
+      ],
+      "doors": [
+        [
+          20,
+          31.5,
+          2,
+          0.5
+        ],
+        [
+          32,
+          31.5,
+          2,
+          0.5
+        ],
+        [
+          41,
+          37.5,
+          2,
+          0.5
+        ]
+      ],
+      "floorRects": [
+        [
+          16,
+          20,
+          32,
+          18
+        ]
+      ]
+    },
+    "26": {
+      "walls": [
+        [
+          20.5,
+          27.5,
+          23,
+          false
+        ],
+        [
+          20.5,
+          27.5,
+          12.5,
+          true
+        ],
+        [
+          43,
+          27.5,
+          12.5,
+          true
+        ],
+        [
+          20.5,
+          39.5,
+          23,
+          false
+        ],
+        [
+          38,
+          31.5,
+          5,
+          false
+        ]
+      ],
+      "doors": [
+        [
+          27,
+          39.5,
+          2,
+          0.5
+        ]
+      ],
+      "floorRects": [
+        [
+          20,
+          26,
+          24,
+          14
+        ]
+      ]
+    },
+    "27": {
+      "walls": [
+        [
+          26.5,
+          23.5,
+          11,
+          false
+        ],
+        [
+          26.5,
+          23.5,
+          14.5,
+          true
+        ],
+        [
+          37,
+          23.5,
+          14.5,
+          true
+        ],
+        [
+          26.5,
+          37.5,
+          11,
+          false
+        ]
+      ],
+      "doors": [
+        [
+          33,
+          37.5,
+          2,
+          0.5
+        ]
+      ],
+      "floorRects": [
+        [
+          26,
+          22,
+          12,
+          16
+        ]
+      ]
+    },
+    "28": {
+      "baseFloorBlock": 8,
+      "baseWallBlock": 10,
+      "walls": [
+        [
+          24.5,
+          27.5,
+          15,
+          false
+        ],
+        [
+          24.5,
+          27.5,
+          12.5,
+          true
+        ],
+        [
+          39,
+          27.5,
+          12.5,
+          true
+        ],
+        [
+          24.5,
+          39.5,
+          15,
+          false
+        ]
+      ],
+      "doors": [
+        [
+          33,
+          39.5,
+          2,
+          0.5
+        ]
+      ],
+      "floorRects": [
+        [
+          24,
+          26,
+          16,
+          14
+        ]
+      ]
+    }
+  },
+  "navigationClearanceMetres": 0.3
+}

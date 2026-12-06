@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "resident",
+    "sourceFingerprint": "6ab6f572972fd9af8036130c90903563235f122c349f4a8ece27566761e7254c",
+    "outputsFingerprint": "89-07-0E-A2-E0-5D-03-A9-D0-69-2C-7E-16-31-F8-75-AE-66-FF-CD-F2-82-80-7E-D3-16-35-B1-8A-E3-7C-84",
+    "motions": 2,
+    "baked": 2,
+    "bones": 66,
+    "renderers": 3,
+    "morphs": 9,
+    "floorLift": -1.9650906324386597e-7
+}

@@ -1,0 +1,410 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Avatar_Lady_Claymore_Mavuika_Mat_Leather
+  m_Shader: {fileID: 4800000, guid: 3fe30ab9a9fc28342b3d014c5e33a0d5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - BUMP_TEXTURELINE_MAP
+  - ENABLE_CHARACTER_LEATHER_ON
+  - ENABLE_FAKEPOINT_ON
+  - ENABLE_FIXED_NORMAL_ON
+  - ENABLE_PACK_NORMAL_ON
+  - ENABLE_PERFORMANCE_ON
+  - METAL_MAT
+  - SHADOW_RAMP_ON
+  - TOON_LIGHTMAP_ON
+  - TOON_SPECULAR_ON
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FakePointNoiseTex:
+        m_Texture: {fileID: 2800000, guid: bb2c7da1c6da1314ea601d8b40d00418, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LeatherLaserRamp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LeatherReflect:
+        m_Texture: {fileID: 2800000, guid: c92c65e1a01d8d94f9c183b497b1ff16, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LightMapBlueNoise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LightMapTex:
+        m_Texture: {fileID: 2800000, guid: 5d0b2eee21402f7468c14bc680626759, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MTMap:
+        m_Texture: {fileID: 2800000, guid: 010dd26a60471b54faec943ee62feb82, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MTSpecularRamp:
+        m_Texture: {fileID: 2800000, guid: 73cb4b6e31512a841a28b1e2ddca8fc4, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 8ec583bcdc9c5364dbf66965e6a242f3, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaterialMasksTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalPackageMap:
+        m_Texture: {fileID: 2800000, guid: 96bc7bb228594774b9a751f53ab6976f, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NyxStateOutlineColorRamp:
+        m_Texture: {fileID: 2800000, guid: e83282decb577ba4b92b435a0e22fdde, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NyxStateOutlineNoise:
+        m_Texture: {fileID: 2800000, guid: 971c3592a762c9844900e0ebae99d68b, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PVMask1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PVMask2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PackageLightMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PackedShadowRampTex:
+        m_Texture: {fileID: 2800000, guid: 76dbc39cbf2a2dc44a6c92528a7c8400, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TempNyxStatePaintMaskTex:
+        m_Texture: {fileID: 2800000, guid: 33fd1915462197943bcffdadd7a4dcc6, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureLinePackageMap:
+        m_Texture: {fileID: 2800000, guid: 6cde69682a234c947a14902bc30809b7, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ASEHeader: 0
+    - _AnimBoneOffset: 0
+    - _AnimFPS: 15
+    - _BlurSize: 1
+    - _BumpScale: 1
+    - _CharacterAmbientSensorColorOn: 0
+    - _CharacterAmbientSensorForceShadowOn: 0
+    - _CharacterAmbientSensorShadowOn: 0
+    - _CharacterEmission: 0
+    - _CharacterMainTex: 0
+    - _CharacterShadow: 0
+    - _ClipAlphaHighLightScale: 0
+    - _ClipAlphaThreshold: 0
+    - _ClipAlphaUVSet: 0
+    - _ClipBoxHighLightScale: 0.2
+    - _ClipDissolveDirection: 0
+    - _ClipDissolveHightlightScale: 1
+    - _ClipDissolveValue: 1
+    - _ClipMethod: 0
+    - _ClipPlaneWorld: 1
+    - _CullMode: 2
+    - _Cutoff: 0.5
+    - _DetailNormalMapScale: 1
+    - _DitherAlpha: 1
+    - _DrawBackFace: 0
+    - _DstBlend: 0
+    - _DummyFixedForNormal: 1
+    - _DummyHitColor: 0
+    - _DummyMainSettings: 0
+    - _DummyMaterial2: 0
+    - _DummyMaterial3: 0
+    - _DummyMaterial4: 0
+    - _DummyMaterial5: 0
+    - _DummyOutline: 0
+    - _DummyTextureLine: 0
+    - _DummyUseDither: 0
+    - _Dx11ShaderPsScore: 0
+    - _Dx11ShaderScore: 0
+    - _Dx11ShaderVsScore: 0
+    - _ElementViewEleID: 0
+    - _EmissionBloomScale: 1.3
+    - _EmissionScaler: 3
+    - _EmissionScaler1: 1
+    - _EmissionScaler2: 1
+    - _EmissionScaler3: 1
+    - _EmissionScaler4: 1
+    - _EmissionScaler5: 0
+    - _EmissionStrengthLerp: 0
+    - _EnableCustomParams: 0
+    - _EnableDistanceLerp: 0
+    - _EnableEmissionBloom: 0
+    - _EnableFakePoint: 0
+    - _EnablePerformance: 1
+    - _FaceBlushStrength: 0
+    - _FaceMapRotateOffset: 0
+    - _FaceMapSoftness: 0.000001
+    - _FakePointFrequency: 0
+    - _FakePointFrequencyMin: 0
+    - _FakePointIntensity: 1
+    - _FakePointRange: 1
+    - _FakePointReflection: 1
+    - _FakePointSkinIntensity: 1
+    - _FakePointSkinSaturate: 0
+    - _FlareType: 0
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _HitColorFresnelPower: 1.5
+    - _HitColorScaler: 6
+    - _InstanceData: 0
+    - _LeatherLaserOffset: 0
+    - _LeatherLaserScale: 0
+    - _LeatherLaserTiling: 1
+    - _LeatherReflectBlur: 0
+    - _LeatherReflectOffset: 0.5
+    - _LeatherReflectScale: 1
+    - _LeatherSpecularBack: 0.341
+    - _LeatherSpecularDetailRange: 1
+    - _LeatherSpecularDetailScale: 0
+    - _LeatherSpecularDetailSharpe: 0.501
+    - _LeatherSpecularRange: 1
+    - _LeatherSpecularScale: 0
+    - _LeatherSpecularSharpe: 0.501
+    - _LeatherSpecularShift: 0
+    - _LightArea: 0.5
+    - _LightMapBlurSize: 1
+    - _LightMapLayerEnum: 0
+    - _MHYZBias: 0
+    - _MTMapBrightness: 4
+    - _MTMapTileScale: 1
+    - _MTSharpLayerOffset: 0.95
+    - _MTShininess: 6
+    - _MTSpecularAttenInShadow: 0.2
+    - _MTSpecularOffset: 0
+    - _MTSpecularScale: 0.95
+    - _MTSpecularShadowScale: 0.2
+    - _MTUseSpecularRamp: 1
+    - _MainSettingsGroup: 0
+    - _MainTexAlphaCutoff: 0.5
+    - _MainTexAlphaUse: 2
+    - _MainTexColoring: 0
+    - _MaxOutlineZOffset: 1
+    - _MetalMaterial: 1
+    - _Metallic: 0
+    - _Mode: 0
+    - _NormalMapLayerEnum: 1
+    - _NormalMapOffset: 0.001953125
+    - _NormalMapScale: 1.5
+    - _NyxStateEnableOutlineVertAnimScaleHeightLerp: 1
+    - _NyxStateEnableOutlineWidthScaleHeightLerp: 1
+    - _NyxStateOutlineColorNoiseTurbulence: 0.25
+    - _NyxStateOutlineColorOnBodyOpacity: 1
+    - _NyxStateOutlineColorScale: 3
+    - _NyxStateOutlineVertAnimScale: 30
+    - _NyxStateOutlineWidthScale: 5
+    - _NyxStatePaintMaskChannel: 0
+    - _OcclusionStrength: 1
+    - _OutLineIntensity: 0
+    - _OutLineIntensity2: 0
+    - _OutLineIntensity3: 0
+    - _OutLineIntensity4: 0
+    - _OutLineIntensity5: 0
+    - _OutlineGroup: 0
+    - _OutlineMotionVectorsCull: 1
+    - _OutlineOffsetBlockBChannel: 0
+    - _OutlinePolygonOffsetFactor: 0
+    - _OutlinePolygonOffsetUnit: 0
+    - _OutlineType: 2
+    - _OutlineWidth: 0.03
+    - _PackageLightMapToggle: 0
+    - _PackageNormalMapToggle: 1
+    - _Parallax: 0.02
+    - _PerformanceLayerEnum: 0
+    - _PolygonOffsetFactor: 0
+    - _PolygonOffsetUnit: 0
+    - _Scale: 0.01
+    - _ShadowRampWidth: 1
+    - _ShadowTransitionRange: 0.01
+    - _ShadowTransitionRange2: 0.01
+    - _ShadowTransitionRange3: 0.01
+    - _ShadowTransitionRange4: 0.01
+    - _ShadowTransitionRange5: 0.01
+    - _ShadowTransitionSoftness: 0.5
+    - _ShadowTransitionSoftness2: 0.5
+    - _ShadowTransitionSoftness3: 0.5
+    - _ShadowTransitionSoftness4: 0.5
+    - _ShadowTransitionSoftness5: 0.5
+    - _Shininess: 15
+    - _Shininess2: 10
+    - _Shininess3: 10
+    - _Shininess4: 1.3
+    - _Shininess5: 0.1
+    - _SmoothnessTextureChannel: 0
+    - _SpecMulti: 0.2
+    - _SpecMulti2: 0.1
+    - _SpecMulti3: 0.1
+    - _SpecMulti4: 0.1
+    - _SpecMulti5: 0
+    - _SpecOpacity: 0
+    - _SpecOpacity2: 0
+    - _SpecOpacity3: 0
+    - _SpecOpacity4: 0
+    - _SpecOpacity5: 0
+    - _SpecualrInShaow: 0.4
+    - _SpecularHighlights: 1
+    - _SpecularOffset: 0
+    - _SrcBlend: 1
+    - _TempNyxStatePaintMaskChannel: 0
+    - _TessEdgeLength: 10
+    - _TessOutlineZOffset: 0
+    - _TessPidStart: 0
+    - _TessStrength: 1
+    - _TessType: 0
+    - _TessellationCheckInflectionOn: 1
+    - _TessellationOn: 0
+    - _TextureBiasWhenDithering: -1
+    - _TextureLineSmoothness: 0.15
+    - _TextureLineThickness: 0.55
+    - _TextureLineUse: 0
+    - _UVSec: 0
+    - _UseBackFaceUV2: 0
+    - _UseBumpMap: 1
+    - _UseCharacterLeather: 1
+    - _UseClipPlane: 0
+    - _UseClipping: 0
+    - _UseCoolShadowColorOrTex: 1
+    - _UseFaceMapNew: 0
+    - _UseFakePoint: 1
+    - _UseLightMapColorAO: 1
+    - _UseMaterial2: 1
+    - _UseMaterial3: 0
+    - _UseMaterial4: 0
+    - _UseMaterial5: 1
+    - _UseMaterialMasksTex: 0
+    - _UseNPCColoring: 0
+    - _UsePVMask1: 0
+    - _UsePVMask2: 0
+    - _UseShadowRamp: 1
+    - _UseShadowTransition: 0
+    - _UseSpecular: 0
+    - _UseToonLightMap: 1
+    - _UseToonSpecular: 1
+    - _UseVertexColorAO: 1
+    - _UseVertexRampWidth: 1
+    - _UsingDitherAlpha: 0
+    - _UtilityDisplay1: 0
+    - _UtilityDisplay2: 0
+    - _ZWrite: 1
+    - _isNativeMainNormal: 0
+    - _isSecondLayer: 0
+    - _isThridLayer: 0
+    - _shadowSoftRange: 1
+    - _shadowSoftRange2: 0
+    - _shadowSoftRange3: 0
+    - _shadowSoftRange4: 0
+    - _shadowSoftRange5: 0
+    - _useShadowSoft: 0
+    - _useShadowSoft2: 0
+    - _useShadowSoft3: 0
+    - _useShadowSoft4: 0
+    - _useShadowSoft5: 0
+    m_Colors:
+    - _CharacterCubeColor2: {r: 0, g: 0, b: 0, a: 0}
+    - _CharacterCubeColor3: {r: 0, g: 0, b: 0, a: 0}
+    - _CharacterCubeColor4: {r: 0, g: 0, b: 0, a: 0}
+    - _CharacterCubeColor5: {r: 0, g: 0, b: 0, a: 0}
+    - _ClipBoxPositionOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _ClipBoxScale: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _ClipHighLightColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ClipPlane: {r: 0, g: 0, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color2: {r: 1, g: 1, b: 1, a: 1}
+    - _Color3: {r: 1, g: 1, b: 1, a: 1}
+    - _Color4: {r: 1, g: 1, b: 1, a: 1}
+    - _Color5: {r: 1, g: 1, b: 1, a: 1}
+    - _CoolShadowMultColor: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _CoolShadowMultColor2: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _CoolShadowMultColor3: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _CoolShadowMultColor4: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _CoolShadowMultColor5: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _ElementRimColor: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionBloomColor: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _EmissionColor_MHY: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY1: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY2: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY3: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY4: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY5: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionScaler_LerpParam: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionScaler_State: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionScaler_Value1: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionScaler_Value2: {r: 0, g: 0, b: 0, a: 0}
+    - _FaceBlushColor: {r: 1, g: 0.8, b: 0.7, a: 1}
+    - _FakePointColor: {r: 1, g: 1, b: 1, a: 1}
+    - _FakePointPosition: {r: 0, g: 0, b: 0, a: 0}
+    - _FirstShadowMultColor: {r: 0.74264705, g: 0.666198, b: 0.6804334, a: 1}
+    - _FirstShadowMultColor2: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _FirstShadowMultColor3: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _FirstShadowMultColor4: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _FirstShadowMultColor5: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _HitColor: {r: 0, g: 0, b: 0, a: 0}
+    - _LeatherSpecularColor: {r: 1, g: 1, b: 1, a: 1}
+    - _LeatherSpecularDetailColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MTMapDarkColor: {r: 0.9044118, g: 0.9044118, b: 0.9044118, a: 0}
+    - _MTMapLightColor: {r: 0.9269572, g: 0.9324029, b: 0.9338235, a: 1}
+    - _MTShadowMultiColor: {r: 1, g: 1, b: 1, a: 0.8}
+    - _MTSharpLayerColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MTSpecularColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MainTexTintColor: {r: 1, g: 1, b: 1, a: 1}
+    - _NyxStateOutlineColorNoiseAnim: {r: 0.05, g: 0.05, b: 0, a: 0}
+    - _NyxStateOutlineColorNoiseScale: {r: 2, g: 2, b: 0, a: 0}
+    - _NyxStateOutlineColorOnBodyMultiplier: {r: 1, g: 1, b: 1, a: 1}
+    - _NyxStateOutlineVertAnimNoiseAnim: {r: 0.05, g: 0.05, b: 0, a: 0}
+    - _NyxStateOutlineVertAnimNoiseScale: {r: 2, g: 2, b: 0, a: 0}
+    - _NyxStateOutlineVertAnimScaleLerpHeightRange: {r: 0, g: 1, b: 1, a: 0}
+    - _NyxStateOutlineVertAnimScaleRange: {r: 0, g: 0, b: 0, a: 0}
+    - _NyxStateOutlineWidthScaleLerpHeightRange: {r: 0, g: 1, b: 1, a: 0}
+    - _NyxStateOutlineWidthScaleRange: {r: 0, g: 0, b: 0, a: 0}
+    - _NyxStateOutlineWidthVarietyWithResolution: {r: 1080, g: 0, b: 0, a: 0}
+    - _OutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineColor2: {r: 0.50735295, g: 0.2616834, b: 0.23875427, a: 1}
+    - _OutlineColor3: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineColor4: {r: 0.32958475, g: 0.33554468, b: 0.35294116, a: 1}
+    - _OutlineColor5: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineWidthAdjustScales: {r: 0.105, g: 0.245, b: 0.6, a: 0}
+    - _OutlineWidthAdjustZs: {r: 0.01, g: 2, b: 6, a: 0}
+    - _SingleColorOutputColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor2: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor3: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor4: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor5: {r: 1, g: 1, b: 1, a: 1}
+    - _TextureLineDistanceControl: {r: 0.1, g: 0.6, b: 0.15, a: 1}
+    - _TextureLineMultiplier: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

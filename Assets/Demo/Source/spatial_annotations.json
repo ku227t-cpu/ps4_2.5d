@@ -1,0 +1,34 @@
+{
+  "schema": "psiv.reviewed-spatial-annotations.v1",
+  "author": "Root visual review of native map layers and contact sheets",
+  "coordinateSystem": "XY is the original 16px grid; Z is height in metres; Unity = (X,Z,-Y)",
+  "detailUnit": 0.25,
+  "activeInteriorYMax": {"18":24},
+  "activeInteriorReview": "Map18's active entrance room ends at Y24, as in the existing generator. Native art below it depicts the neighbouring hall beyond the return portal and is not a second accessible room in this scene. Preserve it as source art, exclude it from the active-room enclosure claim.",
+  "wallJoints": {
+    "17": [[25.5,19.5],[26,7.5],[26.5,7.5],[30,19.5],[33.5,19.5],[37,7.5],[37.5,7.5],[38,19.5]],
+    "19": [[25.5,21.5],[38,21.5]],
+    "20": [[14,21.5],[17.5,21.5]],
+    "21": [[17.5,13.5],[18,21.5],[18.5,21.5],[22,13.5],[31.5,13.5]],
+    "22": [[44,13.5],[47.5,13.5]]
+  },
+  "wallJointReview": "Root reviewed the source-aligned plans in Evidence/wall_joints25. Pink cells extend existing wall axes or connect perpendicular ends; yellow door openings remain clear. 19 added half-metre cells, without thickening all walls.",
+  "projection": "A source pixel row can describe depth, a top surface or a vertical facade. These roles must be reviewed before compilation.",
+  "rules": [
+    {"family":"academy","plane":"bg","blocks":[98,99],"kind":"office_counter","height":1.05,"depth":1,"note":"Two adjacent blocks form one 4m cabinet counter. Keep both halves of the desktop and the cabinet front."},
+    {"family":"academy","plane":"bg","blocks":[62,64,74],"kind":"bookshelf","height":2.5,"depth":0.75,"note":"Rear boundary at source Y+2. Front faces camera, boards and sides project 0.75m into the room."},
+    {"family":"academy","plane":"bg","blocks":[69,73],"kind":"cupboard","height":2.5,"depth":0.75,"note":"Closed cabinet has solid volume. Block73 includes a cup on its top, not an empty wood face."},
+    {"family":"academy","plane":"bg","blocks":[88,90,91,92,93,94,95],"kind":"round_stool","height":0.625,"note":"Circular seat and four short legs; source stool count and offsets are annotated below."},
+    {"family":"home","plane":"bg","blocks":[33,35,39,162,182,186,187],"kind":"shop_counter","height":1,"depth":0.75,"note":"Solid cabinet counter; 186 and187 are end pieces. 162 flowerpot and182 papers/cups remain on the top."},
+    {"family":"home","plane":"bg","blocks":[76,77,79],"kind":"cabinet","height":2.5,"depth":0.75,"note":"Keep bottles, books and drawer faces; front at room-facing edge."},
+    {"family":"town","plane":"bg","blocks":[171],"kind":"weather_box","height":1.75,"depth":0.5,"note":"White louvred weather/temperature box on legs; four occurrences, not road/sand."},
+    {"family":"town","plane":"bg","blocks":[111,141],"kind":"crop_bed","height":0.65,"note":"Large leafy plants versus small seedlings; retain two rows per source block."},
+    {"family":"town","plane":"bg","blocks":[113,115,116,123],"kind":"hedge","height":0.65,"depth":1.5,"note":"Trimmed hedge is a raised green volume; grass beneath is a separate face."},
+    {"family":"town","plane":"bg","blocks":[172,179,180,182],"kind":"horizontal_fence","height":1,"depth":0.25,"note":"Rail runs along X. 172/182 include a vertical corner return, not an all-vertical fence."},
+    {"family":"town","plane":"fg","blocks":[34,36],"kind":"horizontal_fence","height":1,"depth":0.25,"note":"North/south perimeter rails run along X."},
+    {"family":"town","plane":"bg","blocks":[175,176,177,178],"kind":"fountain_basin","height":1,"note":"Four blocks plus foreground173/174 form one basin. Water top, rim, front and upright centre are separate surfaces."}
+  ],
+  "stoolOffsets": {"88":[[1.5,1.5]],"90":[[0.5,1.5]],"91":[[0.5,0.75],[1.5,1.75]],"92":[[0.5,1]],"93":[[1.5,1]],"94":[[0.5,1.5]],"95":[[1.5,1.75]]},
+  "specialObjects": [{"id":"town_fountain","map":16,"sourceRect":[480,448,64,96],"xy":[30,31],"size":[4,3],"zLayers":[0,0.5,0.75,1,3],"confidence":"inferred_depth","note":"Native sprite determines location and components. Basin depth and centre height are a reviewed 3D interpretation."}],
+  "uncertainty": "Depths and unseen backs are inferred. Checks certify the annotation and emitted geometry, not automatic recognition of every original object. New map families require visual review."
+}

@@ -1,0 +1,97 @@
+{
+    "ok": true,
+    "fps": 30,
+    "rootMotion": "in-place adapted captures; original source root-motion clips also retained",
+    "motions": [
+        {
+            "action": "locomotion_idle",
+            "source": "Assets/Mavuika/GeneratedMotions/Idle.anim",
+            "asset": "Assets/Mavuika/GeneratedMotions/Idle.anim",
+            "kind": "original Humanoid",
+            "duration": 2.0333333015441895,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "locomotion_walk",
+            "source": "Assets/Mavuika/GeneratedMotions/Walk.anim",
+            "asset": "Assets/Mavuika/GeneratedMotions/Walk.anim",
+            "kind": "original Humanoid",
+            "duration": 1.3666666746139526,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "locomotion_run",
+            "source": "Assets/Mavuika/GeneratedMotions/Run.anim",
+            "asset": "Assets/Mavuika/GeneratedMotions/Run.anim",
+            "kind": "original Humanoid",
+            "duration": 0.699999988079071,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "battle_idle",
+            "source": "Assets/Mavuika/GeneratedMotions/Idle.anim",
+            "asset": "Assets/Mavuika/GeneratedMotions/Idle.anim",
+            "kind": "original Humanoid",
+            "duration": 2.0333333015441895,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "battle_attack",
+            "source": "Assets/Mavuika/GeneratedMotions/Attack.anim",
+            "asset": "Assets/Mavuika/GeneratedMotions/Attack.anim",
+            "kind": "original Humanoid",
+            "duration": 5.016666889190674,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "battle_fireballsmall",
+            "source": "Assets/Mavuika/GeneratedMotions/FireballSmall.anim",
+            "asset": "Assets/Mavuika/GeneratedMotions/FireballSmall.anim",
+            "kind": "original Humanoid",
+            "duration": 2.0333333015441895,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "battle_hit",
+            "source": "Assets/Mavuika/GeneratedMotions/Hit.anim",
+            "asset": "Assets/Mavuika/GeneratedMotions/Hit.anim",
+            "kind": "original Humanoid",
+            "duration": 0.5333333611488342,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "throw_right",
+            "source": "Assets/Mavuika/GeneratedMotions/Idle.anim",
+            "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_right.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 1.100000023841858,
+            "samples": 34,
+            "verified": true
+        },
+        {
+            "action": "throw_left",
+            "source": "Assets/Mavuika/GeneratedMotions/Idle.anim",
+            "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_left.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 1.100000023841858,
+            "samples": 34,
+            "verified": true
+        },
+        {
+            "action": "throw_dual",
+            "source": "Assets/Mavuika/GeneratedMotions/Idle.anim",
+            "asset": "Assets/RenderActors/Final/alys_native_archive03_20261109/BakedMotions/throw_dual.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 1.100000023841858,
+            "samples": 34,
+            "verified": true
+        }
+    ]
+}

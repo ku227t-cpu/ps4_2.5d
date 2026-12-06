@@ -1,0 +1,44 @@
+{
+  "outputs": [
+    {
+      "file": "Assets/Demo/Source/HD/TownObjects/quarter_0_hd.png",
+      "sha256": "ec7153020ec257865750118af08f27412a19817d96d16dd3f24eaa75eccf2fcc"
+    }
+  ],
+  "review": {
+    "reviewer": "Root",
+    "reviewedOn": "2026-11-11",
+    "approvedSlots": {
+      "0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "userVisualAccepted": false,
+    "notes": [
+      "Reviewed the native foreground sheet, original-aspect statue reference, both generated attempts, and final packed transparent props.",
+      "The first statue generation incorrectly invented bearded armored busts and ornate plinth carvings. Those two cells are rejected; the preserved aspect-correct refinement supplies complete slender robed figures, staff, head, feet and plain plinth.",
+      "Inn, item and weapon signs retain the native purple cross plaque and bed/pouch/weapon identities. Generated opaque-black background is removed within the source silhouettes, avoiding blocky black matte remnants.",
+      "Well uses the full crossbar/rope/water crop, excluding the unrelated upper grass block. The 3D cliff waterfall uses a complete opaque generated sheet rather than the original sparse FG alpha over an absent water background.",
+      "Ceramic RGB reuses the previously approved generated pottery fragment. Its connected warm-colour foreground mask removes grass instead of drawing a rectangular background in mid-air; no source RGB is enlarged into the runtime texture.",
+      "This is fragment/prop review for Player integration, not final user aesthetic acceptance."
+    ]
+  },
+  "sources": [
+    {
+      "file": "Evidence\\development29\\town_objects_generation\\generated.png",
+      "sha256": "c8d5cc248e8a13ff6a3fef8f2b4d54dd5facf6f963a741d3985544a0ba39f4f3"
+    },
+    {
+      "file": "Evidence\\development29\\statues_refinement\\generated.png",
+      "sha256": "b1758ae22a7794d3ff8477e8b54c310506670a33bef8e314ff58516b0ecff8ca"
+    }
+  ],
+  "processing": "Generated RGB only. Source/foreground-intersection masks for signs and refined statues; complete opaque waterfall; warm-ceramic connected foreground mask for the reused generated pot. Rejected busts, old candidates and all native references are preserved."
+}

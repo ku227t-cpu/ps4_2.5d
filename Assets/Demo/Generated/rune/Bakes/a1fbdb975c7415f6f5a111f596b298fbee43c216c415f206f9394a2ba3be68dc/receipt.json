@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "rune",
+    "sourceFingerprint": "a1fbdb975c7415f6f5a111f596b298fbee43c216c415f206f9394a2ba3be68dc",
+    "outputsFingerprint": "0E-C5-3B-2F-2C-9E-33-B5-27-A4-42-17-EA-58-90-D6-AB-C8-16-14-D9-21-82-8F-AD-A8-B7-0C-5A-62-73-67",
+    "motions": 13,
+    "baked": 5,
+    "bones": 208,
+    "renderers": 6,
+    "morphs": 47,
+    "floorLift": 0.011453109793365002
+}

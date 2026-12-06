@@ -1,0 +1,83 @@
+{
+  "outputs": [
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/quarter_0_candidate.png",
+      "sha256": "9715e6264fb71dd1c8d884f91ff945690480d5189eaa846d2401724eef8cc80b",
+      "raw": "Evidence/development29/hd_generation/quarter_0/generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "processing": "Generated RGB, Lanczos cell sampling, original alpha only. No original RGB enlarged into output."
+    },
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/quarter_1_candidate.png",
+      "sha256": "3a3eea5926558bf323a7cbe2b0264d4a3c384e428db81de487be283135e62eb8",
+      "raw": "Evidence/development29/hd_generation/quarter_1/generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "processing": "Generated RGB, Lanczos cell sampling, original alpha only. No original RGB enlarged into output."
+    },
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/quarter_2_candidate.png",
+      "sha256": "da26bea42d831539684867330543adef6d180f41c952bba6476edabad83fe205",
+      "raw": "Evidence/development29/hd_generation/quarter_2/generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "processing": "Generated RGB, Lanczos cell sampling, original alpha only. No original RGB enlarged into output."
+    },
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/quarter_3_candidate.png",
+      "sha256": "4fbb9782e19f22bf26ce92217d88778fdc1e33e8c8794926fc6579255dd70261",
+      "raw": "Evidence/development29/hd_generation/quarter_3/generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "processing": "Generated RGB, Lanczos cell sampling, original alpha only. No original RGB enlarged into output."
+    },
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/quarter_4_candidate.png",
+      "sha256": "1c34fb7ae274bb07562c7a4d5241e3eb5cdef93697b168697701669a36f0764c",
+      "raw": "Evidence/development29/hd_generation/quarter_4/generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "processing": "Generated RGB, Lanczos cell sampling, original alpha only. No original RGB enlarged into output."
+    },
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/quarter_5_candidate.png",
+      "sha256": "3977d4efb76ee3e89bbf36357f6795a7624f2581a222b9a3ef5b59bcd0ecc34b",
+      "raw": "Evidence/development29/hd_generation/quarter_5/generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "processing": "Generated RGB, Lanczos cell sampling, original alpha only. No original RGB enlarged into output."
+    },
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/quarter_6_candidate.png",
+      "sha256": "9044dbd99770512a3c5732a1493072e4af8af1d472ba0be8798efd4db9da2670",
+      "raw": "Evidence/development29/hd_generation/quarter_6/generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "processing": "Generated RGB, Lanczos cell sampling, original alpha only. No original RGB enlarged into output."
+    },
+    {
+      "file": "Assets/Demo/Source/HD/ExtensionQuarters/flat_colours.png",
+      "sha256": "9868f096e7b62a21138c5f488f6f3422f97bfb9d41b6901a5849704cafe85985",
+      "processing": "Uniform colour only, not an enlarged raster texture."
+    }
+  ],
+  "review": {
+    "approvedSlots": {},
+    "status": "candidates only"
+  }
+}

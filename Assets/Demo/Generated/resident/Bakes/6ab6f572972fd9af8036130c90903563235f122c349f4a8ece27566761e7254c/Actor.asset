@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa586fb5dd9787745878bbe09d2b47a8, type: 3}
+  m_Name: Actor
+  m_EditorClassIdentifier: Assembly-CSharp::PSIV25D.DemoAssets
+  party:
+  - id: resident
+    label: "\u5B66\u751F"
+    prefab: {fileID: 4436712493272369875, guid: d41af016e7b765b4ea883bf208d59f57, type: 3}
+    motions:
+    - id: idle
+      clip: {fileID: 7400000, guid: d694154b24ecbce408d1cd745e9643b6, type: 2}
+    - id: talk
+      clip: {fileID: 7400000, guid: 15b6e29dee7de2e4cb8b2a7af84a1de0, type: 2}
+    floorLift: -0.00000019650906
+    walkDistance: 0
+    runDistance: 0
+    sourceHeight: 0
+    walkPhase: []
+    runPhase: []
+  npcs: []
+  maps: []
+  academy: {fileID: 0}
+  town: {fileID: 0}
+  basement: {fileID: 0}
+  tree: {fileID: 0}
+  enemy: {fileID: 0}
+  battleWall: {fileID: 0}
+  bossIdle: {fileID: 0}
+  hdSurfaces: {fileID: 0}
+  worldParty: {fileID: 0}
+  nativeWorldShader: {fileID: 0}
+  stoneShader: {fileID: 0}
+  story:
+    records: []
+    bindings: []
+    panels: []
+    portraits: []
+    boss: []
+  enemyRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+  surfaceShader: {fileID: 0}
+  shadowShader: {fileID: 0}
+  gridShader: {fileID: 0}
+  architectureShader: {fileID: 0}
+  visibilityShader: {fileID: 0}

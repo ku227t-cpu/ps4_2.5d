@@ -1,0 +1,241 @@
+{
+  "schema": "psiv.complete-source-quarters.v1",
+  "grid": [
+    4,
+    4
+  ],
+  "patches": [
+    {
+      "quarter": 0,
+      "slot": 0,
+      "name": "inn_sign",
+      "width": 32,
+      "height": 24,
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "sha256_pixels": "9f21fcd5b95977658e7cb96111f216fc3d875e33455ee87e1889401ffa504619",
+      "source": {
+        "map": 29,
+        "plane": "fg",
+        "blocks": [
+          97,
+          98
+        ],
+        "rect": [
+          592,
+          648,
+          32,
+          24
+        ]
+      },
+      "kinds": [
+        "town_landmark"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 1,
+      "name": "item_sign",
+      "width": 32,
+      "height": 24,
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "sha256_pixels": "2abe97dc84a74fcace6617cec692aeaf7284e1dbebfff4b1886d4b918724ce12",
+      "source": {
+        "map": 29,
+        "plane": "fg",
+        "blocks": [
+          99,
+          100
+        ],
+        "rect": [
+          528,
+          488,
+          32,
+          24
+        ]
+      },
+      "kinds": [
+        "town_landmark"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 2,
+      "name": "weapon_sign",
+      "width": 32,
+      "height": 24,
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "sha256_pixels": "d4c0e4341d4bfbde9778e61548658fb13d0fbb32224086fcc9714cfa89f95ef4",
+      "source": {
+        "map": 29,
+        "plane": "fg",
+        "blocks": [
+          101,
+          102
+        ],
+        "rect": [
+          496,
+          328,
+          32,
+          24
+        ]
+      },
+      "kinds": [
+        "town_landmark"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 3,
+      "name": "statue_left",
+      "width": 17,
+      "height": 49,
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "sha256_pixels": "376d41fb2828e3645fb9bca340f5bede35cac8611419e8172bc14491e92a5ec8",
+      "source": {
+        "map": 36,
+        "plane": "composite",
+        "rect": [
+          463,
+          367,
+          17,
+          49
+        ],
+        "mask": "This specific native grey-stone statue palette, dilated by one source pixel to retain its dark contour; reviewed on the source contact sheet.",
+        "block": 165,
+        "sourceOffset": [
+          15,
+          15
+        ]
+      },
+      "kinds": [
+        "town_landmark"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 4,
+      "name": "statue_right",
+      "width": 17,
+      "height": 49,
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "sha256_pixels": "7028ac8a361eb6102d9c1d13c0bbd8d4469f17919af37353cc69fa17c4d4d64d",
+      "source": {
+        "map": 36,
+        "plane": "composite",
+        "rect": [
+          512,
+          367,
+          17,
+          49
+        ],
+        "mask": "This specific native grey-stone statue palette, dilated by one source pixel to retain its dark contour; reviewed on the source contact sheet.",
+        "block": 175,
+        "sourceOffset": [
+          0,
+          15
+        ]
+      },
+      "kinds": [
+        "town_landmark"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 5,
+      "name": "complete_well",
+      "width": 32,
+      "height": 36,
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "sha256_pixels": "8260e5caaca5fa2793479e33a4f2292c024de9a5c0737567364c866233bba85b",
+      "source": {
+        "map": 29,
+        "plane": "composite",
+        "rect": [
+          704,
+          412,
+          32,
+          36
+        ]
+      },
+      "kinds": [
+        "town_landmark"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 6,
+      "name": "vertical_waterfall",
+      "width": 32,
+      "height": 32,
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "sha256_pixels": "a9f8e75a06be55d000af786b4811eb5b1723a964674008b1f94061a43ac51664",
+      "source": {
+        "map": 36,
+        "plane": "fg",
+        "block": 167,
+        "rect": [
+          288,
+          0,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "town_landmark"
+      ]
+    },
+    {
+      "quarter": 0,
+      "slot": 7,
+      "name": "clay_pot",
+      "width": 16,
+      "height": 16,
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "sha256_pixels": "a108da966cb30d62ccb6513b6eb41bb8fcf69d8ea985407d9f2c8443a3c28d35",
+      "source": {
+        "map": 29,
+        "block": 150,
+        "mask": "Known brown pottery silhouette only, with one-source-pixel contour; grass is removed.",
+        "generatedRgbAtlas": "ExtensionQuarters/quarter_0_hd.png",
+        "generatedRgbSlot": 15,
+        "generatedRgbCrop": [
+          0,
+          0,
+          1,
+          0.5
+        ]
+      },
+      "kinds": [
+        "clay_pot"
+      ]
+    }
+  ],
+  "flatColours": [],
+  "outputs": [
+    "HD/TownObjects/quarter_0_hd.png"
+  ]
+}

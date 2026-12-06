@@ -1,0 +1,32 @@
+{
+  "outputs": [
+    {
+      "file": "Assets/Demo/Source/HD/SurfaceCorrections/quarter_0_hd.png",
+      "sha256": "2548cb116cbeb0380ff7a7f70f5489fbafa61e21313980be980a098b1a7ae47d"
+    }
+  ],
+  "raw": {
+    "file": "Evidence/development29/surface_corrections_generation/generated.png",
+    "sha256": "c7332d93d4c4d7ebed9654c7aa542c550811c8474340887805784f2dcad7bc42",
+    "size": [
+      1254,
+      1254
+    ]
+  },
+  "review": {
+    "reviewer": "Root",
+    "approvedSlots": {
+      "0": [
+        0,
+        1,
+        2
+      ]
+    },
+    "userVisualAccepted": false,
+    "notes": [
+      "Compared BG1/BG2 baked-shadow strips with the actual unshadowed BG8 in the light and dark home palettes. The selected generated floor crops contain no repeated black/dither shadow strips.",
+      "Reviewed the actual small BG67 window opening crop; the selected black arched aperture is visible, unlike the previously selected plain masonry quadrant.",
+      "Source RGB remains reference-only. Actual generation is 1254x1254, packed into 512px cells. Original blue-floor regions are kept separately from the new stone base."
+    ]
+  }
+}

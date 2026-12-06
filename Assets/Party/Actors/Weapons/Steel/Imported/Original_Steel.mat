@@ -1,0 +1,461 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Original_Steel
+  m_Shader: {fileID: 4800000, guid: d0271a626e9c59f885f52824b5c08d97, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - ENABLE_CHARACTER_WEAPON_EFFECTS_ON
+  - METAL_MAT
+  - TOON_LIGHTMAP_ON
+  - TOON_SPECULAR_ON
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CubeMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionADDMaskR:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionADDWarpR:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Emission_ADD_Noise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LightMapTex:
+        m_Texture: {fileID: 2800000, guid: b031b97c787588b47b54a837b7649c30, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MTMap:
+        m_Texture: {fileID: 2800000, guid: 69a59c890600db04d99061f5685e8382, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MTSpecularRamp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: c0a6bf72ba2e8474cab380924bb1acc3, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MatcapRamp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MatcapTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaterialMasksTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NbrRefTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PVMask1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PVMask2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WeaponDissolveTex:
+        m_Texture: {fileID: 2800000, guid: 4c945d115f06a154c88f0b5b8dbcf355, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WeaponPatternTex:
+        m_Texture: {fileID: 2800000, guid: 571fd6e276a362246a3a42ea71ff9188, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ASEHeader: 0
+    - _Alpha: 0
+    - _AmbientPointColorDensity: 0.5
+    - _AmbientPointFlatness: 1
+    - _AmbientPointRange: 0.85
+    - _AmbientPointSoftness: 0.3
+    - _AmbientPointStrength: 0.1
+    - _AmbientPointUtility: 0
+    - _AmbientPointYOffset: 0.37
+    - _AnimBoneOffset: 0
+    - _AnimFPS: 15
+    - _BackFaceAlphaClipWithUV1: 0
+    - _BumpScale: 1
+    - _CharacterAmbientSensorColorOn: 0
+    - _CharacterAmbientSensorForceShadowOn: 0
+    - _CharacterAmbientSensorOn: 0
+    - _CharacterAmbientSensorShadowOn: 0
+    - _CharacterEmission: 0
+    - _CharacterMainTex: 0
+    - _CharacterShadow: 0
+    - _ClipAlphaHighLightScale: 0
+    - _ClipAlphaThreshold: 0
+    - _ClipAlphaUVSet: 0
+    - _ClipBoxHighLightScale: 0.2
+    - _ClipDissolveDirection: 0
+    - _ClipDissolveHightlightScale: 1
+    - _ClipDissolveValue: 1
+    - _ClipMethod: 0
+    - _ClipPlaneWorld: 1
+    - _ColorBlendHDRProtect: 0
+    - _CrystalRotateWithObjectY: 0
+    - _CubeChannelSwitch: 0
+    - _CubeMapBrightness: 1
+    - _CubeMapUseLightDir: 0
+    - _CubeMap_SamplerType: 0
+    - _CullMode: 2
+    - _Density: 3
+    - _DesaturateScale: 0
+    - _DissolveDirection_Toggle: 0
+    - _DitherAlpha: 1
+    - _DrawBackFace: 0
+    - _DummyFixedForNormal: 0
+    - _DummyHitColor: 0
+    - _DummyMainSettings: 0
+    - _DummyMaterial2: 0
+    - _DummyMaterial3: 0
+    - _DummyMaterial4: 0
+    - _DummyMaterial5: 0
+    - _DummyOutline: 0
+    - _DummyUseDither: 0
+    - _Dx11ShaderPsScore: 0
+    - _Dx11ShaderScore: -2
+    - _Dx11ShaderVsScore: 0
+    - _ElementViewEleID: 0
+    - _EmissionADDWarpSoft: 1
+    - _EmissionMaskID2: 0
+    - _EmissionNoiseScale: 0
+    - _EmissionScaler: 8
+    - _EmissionScaler1: 1
+    - _EmissionScaler2: 1
+    - _EmissionScaler3: 1
+    - _EmissionScaler4: 1
+    - _EmissionScaler5: 1
+    - _EmissionStrengthLerp: 0
+    - _Emission_ADD_Scale: 1
+    - _Emission_ADD_USpeed: 0
+    - _Emission_ADD_VSpeed: 0
+    - _Emission_Noise_Uspeed: 0
+    - _Emission_Noise_Vspeed: 0
+    - _EnableCubeMap: 0
+    - _EnableCustomParams: 0
+    - _EnableDistanceLerp: 0
+    - _EnableFakeDiamondInternalLight: 0
+    - _EnableFresnel: 0
+    - _EnablePBRLighting: 0
+    - _EnableParallax: 0
+    - _F0: 0.04
+    - _FaceBlushStrength: 0
+    - _FaceMapRotateOffset: 0
+    - _FaceMapSoftness: 0.001
+    - _FixCrystalHighlightOnMobile: 0
+    - _FlareType: 0
+    - _FresnelAlpha: 0
+    - _FresnelColorAdditive: 0
+    - _FresnelInvert: 0
+    - _FresnelPower: 5
+    - _FresnelScale: 1
+    - _HitColorFresnelPower: 1.5
+    - _HitColorScaler: 6
+    - _InstanceData: 0
+    - _Intensity: 2
+    - _KeepWeaponEffectsOverEmission: 0
+    - _LightArea: 0.5
+    - _LightRadiusWS: 0.25
+    - _MHYZBias: 0
+    - _MTMapBrightness: 3
+    - _MTMapTileScale: 1
+    - _MTSharpLayerOffset: 1
+    - _MTShininess: 90
+    - _MTSpecularAttenInShadow: 0.2
+    - _MTSpecularOffset: 0
+    - _MTSpecularScale: 15
+    - _MTSpecularShadowScale: 0
+    - _MTUseSpecularRamp: 0
+    - _MainTexAlphaCutoff: 0
+    - _MainTexAlphaUse: 1
+    - _MainTexColoring: 0
+    - _MatcapAOByLightmapG: 0
+    - _MatcapAsEmission: 0
+    - _MatcapBlendMode: 0
+    - _MatcapBlendWeight: 0.5
+    - _MatcapChannelMode: 0
+    - _MatcapEmissionWeight: 0.5
+    - _MatcapFresnelIntensity: 1
+    - _MatcapFresnelPower: 5
+    - _MatcapIntensity: 1
+    - _MatcapLightMapMaskChannel: 0
+    - _MatcapRotation: 0
+    - _MatcapScale: 1
+    - _MatcapTexChannel: 0
+    - _MatcapUseFresnelMask: 0
+    - _MatcapUseLightMapMask: 0
+    - _MatcapUseRamp: 0
+    - _MaxOutlineZOffset: 1
+    - _MetalMaterial: 1
+    - _Metallic: 0
+    - _NbrBaseAOByLightmapG: 0
+    - _NbrRefBlur: 0.5
+    - _NbrRefScale: 0
+    - _NbrRefTiling: 1
+    - _NbrRoughness: 0.5
+    - _NbrScale: 0.5
+    - _NormalScale: 1
+    - _NormalTex_SamplerType: 0
+    - _Opacity: 1
+    - _OutLineIntensity: 0
+    - _OutLineIntensity2: 0
+    - _OutLineIntensity3: 0
+    - _OutLineIntensity4: 0
+    - _OutLineIntensity5: 0
+    - _OutLineZOffset: 0
+    - _OuterRadiusOS: 0.5
+    - _OutlineMotionVectorsCull: 1
+    - _OutlineOffsetBlockBChannel: 0
+    - _OutlinePolygonOffsetFactor: 0
+    - _OutlinePolygonOffsetUnit: 0
+    - _OutlineType: 2
+    - _OutlineWidth: 0.03
+    - _ParallaxBlendAmount: 0
+    - _ParallaxDispersion: 0
+    - _ParallaxHeight: 0.1
+    - _ParallaxTexColorChannelSwitch: 0
+    - _ParallaxTex_SamplerType: 0
+    - _ParallaxViewAngle: 0
+    - _ParallaxViewMask: 0
+    - _ParentScale: 1
+    - _Pattern_Speed: -0.033
+    - _PolygonOffsetFactor: 0
+    - _PolygonOffsetUnit: 0
+    - _PowerExponent: 1
+    - _RefractionIOR: 1.4
+    - _Roughness: 0.5
+    - _Scale: 0.01
+    - _ScanColorScaler: 0
+    - _ScanDirection_Switch: 0
+    - _ScanSpeed: 0.5
+    - _ShadowRampWidth: 1
+    - _ShadowTransitionRange: 0.02
+    - _ShadowTransitionRange2: 0.01
+    - _ShadowTransitionRange3: 0.01
+    - _ShadowTransitionRange4: 0.01
+    - _ShadowTransitionRange5: 0.01
+    - _ShadowTransitionSoftness: 0.5
+    - _ShadowTransitionSoftness2: 0.5
+    - _ShadowTransitionSoftness3: 0.5
+    - _ShadowTransitionSoftness4: 0.5
+    - _ShadowTransitionSoftness5: 0.5
+    - _Shininess: 10
+    - _Shininess2: 10
+    - _Shininess3: 10
+    - _Shininess4: 10
+    - _Shininess5: 10
+    - _SkillEmissionScaler: 3.2
+    - _SkillEmisssionPower: 0.6
+    - _SpecMulti: 0.1
+    - _SpecMulti2: 0.1
+    - _SpecMulti3: 0.1
+    - _SpecMulti4: 0.1
+    - _SpecMulti5: 0.1
+    - _SpecOpacity: 0
+    - _SpecOpacity2: 0
+    - _SpecOpacity3: 0
+    - _SpecOpacity4: 0
+    - _SpecOpacity5: 0
+    - _SpecualrInShaow: 0
+    - _SphereBlendMode: 0
+    - _TargetHue: 0
+    - _TargetSat: 0
+    - _TessEdgeLength: 10
+    - _TessOutlineZOffset: 0
+    - _TessPidStart: 0
+    - _TessStrength: 1
+    - _TessType: 0
+    - _TessellationCheckInflectionOn: 1
+    - _TessellationOn: 0
+    - _TexScale: 1
+    - _TextureBiasWhenDithering: -1
+    - _TextureLineSmoothness: 0.1
+    - _TextureLineThickness: 0.6
+    - _ToonPerspectiveBeginScale: 0.1
+    - _ToonPerspectiveCamBeginDistance: 1
+    - _ToonPerspectiveCamEndDistance: 2
+    - _ToonPerspectiveEnable: 0
+    - _ToonPerspectiveEndScale: 1
+    - _ToonPerspectiveRadius: 0.1
+    - _ToonPerspectiveRootPosIndex: 0
+    - _ToonPerspectiveScale: 0
+    - _ToonPerspectiveSmooth: 0.05
+    - _ToonPerspectiveUseCamDistScale: 1
+    - _UseAlphaTest: 0
+    - _UseAmbientPoint: 0
+    - _UseBackFaceUV2: 0
+    - _UseBumpMap: 0
+    - _UseCharacterMatcap: 0
+    - _UseCharacterNbrBase: 0
+    - _UseCharacterWeaponEffects: 1
+    - _UseCharacterWeaponEmission: 0
+    - _UseCharacterWeaponNoise: 0
+    - _UseClipPlane: 0
+    - _UseClipping: 0
+    - _UseCoolShadowColorOrTex: 1
+    - _UseCrystal: 0
+    - _UseFaceMapNew: 0
+    - _UseHueTint: 0
+    - _UseInnerBall: 0
+    - _UseInput: 0
+    - _UseLightMapColorAO: 0
+    - _UseMainTexAlphaEmission: 0
+    - _UseMaterial2: 1
+    - _UseMaterial3: 0
+    - _UseMaterial4: 0
+    - _UseMaterial5: 0
+    - _UseMaterialMasksTex: 0
+    - _UseMobileBumpCompressSmooth: 0
+    - _UsePVMask1: 0
+    - _UsePVMask2: 0
+    - _UseShadowRamp: 0
+    - _UseShadowTransition: 1
+    - _UseSkillEmisssion: 0
+    - _UseSpecular: 0
+    - _UseToonLightMap: 1
+    - _UseToonSpecular: 1
+    - _UseVertexColorAO: 0
+    - _UseVertexRampWidth: 0
+    - _UseWeaponBPDissolve: 0
+    - _UsingDitherAlpha: 0
+    - _UtilityDisplay1: 0
+    - _UtilityDisplay2: 0
+    - _VerColorTexMask: 0
+    - _VirtualCubeSize: 1
+    - _WeaponBPDissolveDensity: 1
+    - _WeaponBPDissolveEdgeWidth: 0.05
+    - _WeaponBPDissolveFillFrequency: 1
+    - _WeaponBPDissolveFillSpeed: 0
+    - _WeaponBPDissolveTriGridScale: 6
+    - _WeaponBPDissolveValue: 0
+    - _WeaponDissolveValue: 1
+    - _WeaponEffectsBloomOnMobile: 0
+    - _shadowSoftRange2: 0
+    - _shadowSoftRange3: 0
+    - _shadowSoftRange4: 0
+    - _shadowSoftRange5: 0
+    - _useShadowSoft2: 0
+    - _useShadowSoft3: 0
+    - _useShadowSoft4: 0
+    - _useShadowSoft5: 0
+    m_Colors:
+    - _CharacterCubeColor2: {r: 0, g: 0, b: 0, a: 0}
+    - _CharacterCubeColor3: {r: 0, g: 0, b: 0, a: 0}
+    - _CharacterCubeColor4: {r: 0, g: 0, b: 0, a: 0}
+    - _CharacterCubeColor5: {r: 0, g: 0, b: 0, a: 0}
+    - _ClipBoxPositionOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _ClipBoxScale: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _ClipHighLightColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ClipPlane: {r: 0, g: 0, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color2: {r: 1, g: 1, b: 1, a: 1}
+    - _Color3: {r: 1, g: 1, b: 1, a: 1}
+    - _Color4: {r: 1, g: 1, b: 1, a: 1}
+    - _Color5: {r: 1, g: 1, b: 1, a: 1}
+    - _CoolShadowMultColor: {r: 0.7298539, g: 0.7096129, b: 0.77205884, a: 1}
+    - _CoolShadowMultColor2: {r: 0.7298539, g: 0.7096129, b: 0.77205884, a: 1}
+    - _CoolShadowMultColor3: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _CoolShadowMultColor4: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _CoolShadowMultColor5: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _ElementRimColor: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor_MHY: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY1: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY2: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY3: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY4: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor_MHY5: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionScaler_LerpParam: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionScaler_State: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionScaler_Value1: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionScaler_Value2: {r: 0, g: 0, b: 0, a: 0}
+    - _Emission_ADD_Color: {r: 1, g: 1, b: 1, a: 0}
+    - _FaceBlushColor: {r: 1, g: 0.8, b: 0.7, a: 1}
+    - _FirstShadowMultColor: {r: 0.74264705, g: 0.6880407, b: 0.6880407, a: 1}
+    - _FirstShadowMultColor2: {r: 0.74264705, g: 0.6880407, b: 0.6880407, a: 1}
+    - _FirstShadowMultColor3: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _FirstShadowMultColor4: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _FirstShadowMultColor5: {r: 0.9, g: 0.7, b: 0.75, a: 1}
+    - _FresnelColor: {r: 1, g: 1, b: 1, a: 1}
+    - _HitColor: {r: 0, g: 0, b: 0, a: 0}
+    - _InternalLightColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MTMapDarkColor: {r: 0.64705884, g: 0.54714537, b: 0.54714537, a: 1}
+    - _MTMapLightColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MTShadowMultiColor: {r: 0.7298539, g: 0.7096129, b: 0.77205884, a: 1}
+    - _MTSharpLayerColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MTSpecularColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MainTexTintColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MatcapColor: {r: 1, g: 1, b: 1, a: 1}
+    - _NbrBaseColor: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineColor: {r: 0.2171581, g: 0.15327638, b: 0.25735295, a: 1}
+    - _OutlineColor2: {r: 0.32358342, g: 0.34796107, b: 0.4191176, a: 1}
+    - _OutlineColor3: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineColor4: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineColor5: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineWidthAdjustScales: {r: 0.105, g: 0.245, b: 0.6, a: 0}
+    - _OutlineWidthAdjustZs: {r: 0.01, g: 2, b: 6, a: 0}
+    - _ParallaxTint: {r: 1, g: 1, b: 1, a: 1}
+    - _ScanColor: {r: 0.8980392, g: 0.8980392, b: 0.8980392, a: 1}
+    - _SingleColorOutputColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SkillEmisssionColor: {r: 0, g: 0, b: 0, a: 0}
+    - _SpecCol: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor: {r: 1, g: 1, b: 1, a: 0}
+    - _SpecularColor2: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor3: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor4: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecularColor5: {r: 1, g: 1, b: 1, a: 1}
+    - _SphereCenterOS: {r: 0, g: 0, b: 0, a: 0}
+    - _SphereColor: {r: 1, g: 0.8, b: 0.29999998, a: 1}
+    - _TextureLineDistanceControl: {r: 0.1, g: 0.6, b: 1, a: 1}
+    - _TextureLineMultiplier: {r: 0, g: 0, b: 0, a: 1}
+    - _VirtualCubeOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _VirtualCubeRotation: {r: 0, g: 0, b: 0, a: 0}
+    - _VirtualCubeScale: {r: 1, g: 1, b: 1, a: 0}
+    - _WeaponBPDissolveEdgeColor: {r: 0.19999996, g: 0.8, b: 1, a: 1}
+    - _WeaponBPDissolveTriGridUVScale: {r: 1, g: 1, b: 0, a: 0}
+    - _WeaponBPDissolveTriGridUVSpeed: {r: 0, g: 0, b: 0, a: 0}
+    - _WeaponPatternColor: {r: 1.682, g: 1.568729, b: 0.6554853, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

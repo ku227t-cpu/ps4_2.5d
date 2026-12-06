@@ -1,0 +1,96 @@
+{
+  "outputs": [
+    {
+      "quarter": 0,
+      "raw": "Evidence\\development26\\hd_refinement\\quarter_0\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawSha256": "69ea03bbe28eea78680e11ea1d5dcc33a9efc1b67810f0b675443e9c6e00e8e9",
+      "candidate": "Assets\\Demo\\Source\\HD\\CompletionQuarters\\quarter_0_candidate.png",
+      "candidateSha256": "30aef52df4bce13a9c133e46519d8ef6ca48597e5782e88a97801e1640b1890e",
+      "sourceReceipt": "Evidence\\development26\\hd_refinement\\quarter_0\\generation.json",
+      "processing": "Generated RGB resampled into 512px cells; source alpha only, antialiased. No source RGB is sampled into the HD atlas."
+    },
+    {
+      "quarter": 1,
+      "raw": "Evidence\\development26\\hd_refinement\\quarter_1\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawSha256": "f10721f62d405b5979737df11d3f5c43ce684eb77871b8c292e309de1be98a99",
+      "candidate": "Assets\\Demo\\Source\\HD\\CompletionQuarters\\quarter_1_candidate.png",
+      "candidateSha256": "4b2b86099c4c4766a3aeb1a60e90a7004bd0194f14c02f401ae3c591f0b316f9",
+      "sourceReceipt": "Evidence\\development26\\hd_refinement\\quarter_1\\generation.json",
+      "processing": "Generated RGB resampled into 512px cells; source alpha only, antialiased. No source RGB is sampled into the HD atlas."
+    },
+    {
+      "quarter": 2,
+      "raw": "Evidence\\development26\\hd_generation\\quarter_2\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawSha256": "d9006e50043beb80e468919c302402bdde2e98939b1088ef5482cde86fb2c7ff",
+      "candidate": "Assets\\Demo\\Source\\HD\\CompletionQuarters\\quarter_2_candidate.png",
+      "candidateSha256": "70ebcd5a44978776e257b8675fddeb2b61410e56097743989173686e5e18e43d",
+      "sourceReceipt": "Evidence\\development26\\hd_generation\\quarter_2\\generation.json",
+      "processing": "Generated RGB resampled into 512px cells; source alpha only, antialiased. No source RGB is sampled into the HD atlas."
+    },
+    {
+      "quarter": 3,
+      "raw": "Evidence\\development26\\hd_generation\\quarter_3\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawSha256": "03d1259c65cd99a0b4e4340fa50581fc0ae9e102de219eadf2e42f0a3473efb4",
+      "candidate": "Assets\\Demo\\Source\\HD\\CompletionQuarters\\quarter_3_candidate.png",
+      "candidateSha256": "2d9b43ae7fe2538e8724b18eb7335a2e5e90bb4900d3928ac0bdb7652bef9cce",
+      "sourceReceipt": "Evidence\\development26\\hd_generation\\quarter_3\\generation.json",
+      "processing": "Generated RGB resampled into 512px cells; source alpha only, antialiased. No source RGB is sampled into the HD atlas."
+    },
+    {
+      "quarter": 4,
+      "raw": "Evidence\\development26\\hd_generation\\quarter_4\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawSha256": "6272e19e8ff5c744063cd54f9fb7b59be03fd932ec501c2d149ff578c7c1a924",
+      "candidate": "Assets\\Demo\\Source\\HD\\CompletionQuarters\\quarter_4_candidate.png",
+      "candidateSha256": "94d8dc9e536a99c516c312300275135679f909e500215744080feae0890caaab",
+      "sourceReceipt": "Evidence\\development26\\hd_generation\\quarter_4\\generation.json",
+      "processing": "Generated RGB resampled into 512px cells; source alpha only, antialiased. No source RGB is sampled into the HD atlas."
+    },
+    {
+      "quarter": 5,
+      "raw": "Evidence\\development26\\hd_refinement\\quarter_5\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawSha256": "98b80568931bf75455c4686c39cf346ac01a547b061d051e58b0dbbee2895a75",
+      "candidate": "Assets\\Demo\\Source\\HD\\CompletionQuarters\\quarter_5_candidate.png",
+      "candidateSha256": "34a25b213c49da23ff1b99a6c21310fe81f17db26aec93d6c7cdff63ea428d53",
+      "sourceReceipt": "Evidence\\development26\\hd_refinement\\quarter_5\\generation.json",
+      "processing": "Generated RGB resampled into 512px cells; source alpha only, antialiased. No source RGB is sampled into the HD atlas."
+    },
+    {
+      "quarter": 6,
+      "raw": "Evidence\\development26\\hd_generation\\quarter_6\\generated.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawSha256": "07d6336168b80424bd64409bec02b0a502150c60f81920543dca609dcf409079",
+      "candidate": "Assets\\Demo\\Source\\HD\\CompletionQuarters\\quarter_6_candidate.png",
+      "candidateSha256": "263b2442582f3669b5c5a619339558415383cd430fafb5735ff20d953d518dd3",
+      "sourceReceipt": "Evidence\\development26\\hd_generation\\quarter_6\\generation.json",
+      "processing": "Generated RGB resampled into 512px cells; source alpha only, antialiased. No source RGB is sampled into the HD atlas."
+    }
+  ],
+  "flatColourNote": "Uniform untextured colour swatches only, not enlarged pixel art."
+}

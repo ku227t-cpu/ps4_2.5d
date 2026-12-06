@@ -1,0 +1,4600 @@
+{
+  "schema": 2,
+  "assets": {
+    "chaz_face_02_hurt": {
+      "path": "res://assets/hd/chaz_face_02_hurt.png",
+      "sha256": "5c930bf87dbedfaf2b38d4081ad4365d715c6a9c8957e62c235f1052386b1d73",
+      "rect": [
+        28,
+        71,
+        1173,
+        1173
+      ],
+      "pivot": [
+        586.5,
+        1173
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/chaz_face_02_hurt.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "portrait_registration": "modular_20261107"
+    },
+    "xana_idle_02_contract": {
+      "path": "res://assets/hd/xana_idle_02_contract.png",
+      "sha256": "b6f677b5939c3370bae5dbc80279e81227684eee2ec52ebe8aba8d5ef099e52e",
+      "rect": [
+        74,
+        71,
+        1107,
+        1097
+      ],
+      "pivot": [
+        553.5,
+        1097
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/xana_idle_02_contract.png",
+      "raw_size": [
+        1254,
+        1254
+      ]
+    },
+    "chaz_face_00_neutral": {
+      "path": "res://assets/hd/chaz_face_00_neutral.png",
+      "sha256": "38a95b7904c443fd2218b636cd8feeb6c56adac39fd8754e464d1c79e2276374",
+      "rect": [
+        28,
+        71,
+        1173,
+        1173
+      ],
+      "pivot": [
+        586.5,
+        1173
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/chaz_face_00_neutral.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "portrait_registration": "modular_20261107"
+    },
+    "alys_face_01_smile": {
+      "path": "res://assets/hd/alys_face_01_smile.png",
+      "sha256": "6ed5d6991309215be04fe7fe4d9e1b6a1fe80f4627443ead1e2845d2e9a63b4a",
+      "rect": [
+        76,
+        22,
+        1129,
+        1129
+      ],
+      "pivot": [
+        564.5,
+        1129
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/alys_face_01_smile.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "portrait_registration": "modular_20261107"
+    },
+    "xana_front_v1": {
+      "path": "res://assets/hd/xana_front_v1.png",
+      "sha256": "05a7b84b546ca3851196afc4ea5b1bcc0f3d7fd687b519c6ba5669ba02a54585",
+      "rect": [
+        74,
+        71,
+        1107,
+        1097
+      ],
+      "pivot": [
+        553.5,
+        1097
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/xana_front_v1.png",
+      "raw_size": [
+        1254,
+        1254
+      ]
+    },
+    "alys_face_02_angry": {
+      "path": "res://assets/hd/alys_face_02_angry.png",
+      "sha256": "459e5fee691d3622405c87d808aace990d22bfef243a865138f9924867060023",
+      "rect": [
+        76,
+        22,
+        1129,
+        1129
+      ],
+      "pivot": [
+        564.5,
+        1129
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/alys_face_02_angry.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "portrait_registration": "modular_20261107"
+    },
+    "alys_face_00_neutral": {
+      "path": "res://assets/hd/alys_face_00_neutral.png",
+      "sha256": "263dc394616639e22eafec18957cfb899554d98919f9001dc64bbe98ea617ce1",
+      "rect": [
+        76,
+        22,
+        1129,
+        1129
+      ],
+      "pivot": [
+        564.5,
+        1129
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/alys_face_00_neutral.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "portrait_registration": "modular_20261107"
+    },
+    "xana_idle_01_expand": {
+      "path": "res://assets/hd/xana_idle_01_expand.png",
+      "sha256": "71c856fe47b818147fa12c340a805d5dd03bc61b317c9812276b017bb45048b6",
+      "rect": [
+        74,
+        71,
+        1107,
+        1097
+      ],
+      "pivot": [
+        553.5,
+        1097
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/xana_idle_01_expand.png",
+      "raw_size": [
+        1254,
+        1254
+      ]
+    },
+    "chaz_face_01_smile": {
+      "path": "res://assets/hd/chaz_face_01_smile.png",
+      "sha256": "8f433218a683fc24010bb281542ce73082c87e19446cb575afcf292e02ca02cb",
+      "rect": [
+        28,
+        71,
+        1173,
+        1173
+      ],
+      "pivot": [
+        586.5,
+        1173
+      ],
+      "source": "art/hd_remaster/imagegen_trials_20261106/assets/chaz_face_01_smile.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "portrait_registration": "modular_20261107"
+    },
+    "alys_walk_front_key0_v1": {
+      "path": "res://assets/hd/alys_walk_front_key0_v1.png",
+      "sha256": "864c10b3bbe932bf938f8a7a54bf371141f948b7f37060bedda48018556c7367",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_key0_v1.png",
+      "rect": [
+        392,
+        44,
+        427,
+        1179
+      ],
+      "pivot": [
+        208.75,
+        477.5
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026178284589367426,
+      "source_frame": "alys_walk_front_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_front_between0_v1": {
+      "path": "res://assets/hd/alys_walk_front_between0_v1.png",
+      "sha256": "937a2654c4b5fc1876e7a386e3ec8dc145c864473eb5e1b85b39c655704f4afa",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_between0_v1.png",
+      "rect": [
+        396,
+        25,
+        517,
+        1197
+      ],
+      "pivot": [
+        215,
+        484.79
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026080056057064902,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_front_key1_v2": {
+      "path": "res://assets/hd/alys_walk_front_key1_v2.png",
+      "sha256": "5486017cc196db43c15f04ee4d55f1aefe41889a5672f61c7aab8ef79657c989",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_key1_v2.png",
+      "rect": [
+        425,
+        17,
+        506,
+        1224
+      ],
+      "pivot": [
+        194.75,
+        495.72
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025064470736493188,
+      "source_frame": "alys_walk_front_source1",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_front_between1_v1": {
+      "path": "res://assets/hd/alys_walk_front_between1_v1.png",
+      "sha256": "2cb6ac81805d27a85f542c73327a8182c7f9fd2bff00c330c2eba61dbf2e31e2",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_between1_v1.png",
+      "rect": [
+        414,
+        19,
+        506,
+        1203
+      ],
+      "pivot": [
+        205.5,
+        487.22
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025674538891983113,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_front_key2_v2": {
+      "path": "res://assets/hd/alys_walk_front_key2_v2.png",
+      "sha256": "1c183c68f3520722bc3d4dd50acefd6bbc0e00ff33a88dd0c44c2ac3a67362f8",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_key2_v2.png",
+      "rect": [
+        429,
+        43,
+        478,
+        1181
+      ],
+      "pivot": [
+        220.25,
+        478.30999999999995
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026116519972789447,
+      "source_frame": "alys_walk_front_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_front_between2_v1": {
+      "path": "res://assets/hd/alys_walk_front_between2_v1.png",
+      "sha256": "f3b8470b12b1e218bfe76aba87a6a6ed1832173b0c22d0606c8cc7476e8ba368",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_between2_v1.png",
+      "rect": [
+        349,
+        44,
+        485,
+        1177
+      ],
+      "pivot": [
+        280.5,
+        476.69000000000005
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026240342040616763,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_front_key3_v1": {
+      "path": "res://assets/hd/alys_walk_front_key3_v1.png",
+      "sha256": "ad210325b4b0d4eba8d8c3630d0829e5bc975421885c4c82c62e4210509c4267",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_key3_v1.png",
+      "rect": [
+        332,
+        52,
+        493,
+        1182
+      ],
+      "pivot": [
+        298,
+        478.71000000000004
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026086126303739614,
+      "source_frame": "alys_walk_front_source3",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_front_between3_v1": {
+      "path": "res://assets/hd/alys_walk_front_between3_v1.png",
+      "sha256": "752a41a70717219ac31c8920813873f947e0245e43c73aa7c4ab97769d5e5664",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_front_between3_v1.png",
+      "rect": [
+        356,
+        53,
+        471,
+        1174
+      ],
+      "pivot": [
+        276,
+        475.47
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026334368584187574,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_key0_v1": {
+      "path": "res://assets/hd/alys_walk_back_key0_v1.png",
+      "sha256": "b290add3281f5f1c7b73dae78f2f33cb537841d8cdf553dd22cc472ab12b3982",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_key0_v1.png",
+      "rect": [
+        405,
+        52,
+        402,
+        1173
+      ],
+      "pivot": [
+        200.75,
+        475.07000000000005
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026311957013318295,
+      "source_frame": "alys_walk_back_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_between0_v1": {
+      "path": "res://assets/hd/alys_walk_back_between0_v1.png",
+      "sha256": "a0f81de54ca48e955cc42b3821352e9a525a29c4cb659005d6789045c70336ab",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_between0_v1.png",
+      "rect": [
+        384,
+        51,
+        496,
+        1176
+      ],
+      "pivot": [
+        225.75,
+        476.28
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026245718845086186,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_key1_v2": {
+      "path": "res://assets/hd/alys_walk_back_key1_v2.png",
+      "sha256": "b0e7c9705776930333dd647daa332e5b15446850edd181d4dd006f249a46ce4c",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_key1_v2.png",
+      "rect": [
+        379,
+        52,
+        538,
+        1187
+      ],
+      "pivot": [
+        234.5,
+        480.74
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026002153215759938,
+      "source_frame": "alys_walk_back_source1",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_between1_v1": {
+      "path": "res://assets/hd/alys_walk_back_between1_v1.png",
+      "sha256": "de822fb54d1eafc80de53c47b5f55ebd60a811b1b31af764593816277afa709a",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_between1_v1.png",
+      "rect": [
+        377,
+        51,
+        497,
+        1181
+      ],
+      "pivot": [
+        228,
+        478.30999999999995
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026134028424444285,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_key2_v2": {
+      "path": "res://assets/hd/alys_walk_back_key2_v2.png",
+      "sha256": "b2143ae648e5bb2adb1f524fda01c1b43ec06eaa043f29b6a51f7a0aa640bcc3",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_key2_v2.png",
+      "rect": [
+        418,
+        51,
+        441,
+        1165
+      ],
+      "pivot": [
+        194,
+        471.83000000000004
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02649310779735349,
+      "source_frame": "alys_walk_back_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_between2_v1": {
+      "path": "res://assets/hd/alys_walk_back_between2_v1.png",
+      "sha256": "11c88dc1c7a19c1a09b4ece3bc9bf991e5861ac5e368321c886265375192c846",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_between2_v1.png",
+      "rect": [
+        357,
+        36,
+        496,
+        1190
+      ],
+      "pivot": [
+        262.75,
+        481.95000000000005
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025936713448055607,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_key3_v1": {
+      "path": "res://assets/hd/alys_walk_back_key3_v1.png",
+      "sha256": "a54347108569b9de7c718407ef67040540407eb76900abd53ac7ee5de54d862e",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_key3_v1.png",
+      "rect": [
+        347,
+        33,
+        498,
+        1200
+      ],
+      "pivot": [
+        272.75,
+        486
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02572020215679387,
+      "source_frame": "alys_walk_back_source3",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_back_between3_v1": {
+      "path": "res://assets/hd/alys_walk_back_between3_v1.png",
+      "sha256": "5b3078397a5ed6c869fbc3e1e319cd9b46a59e2ed743723cd33fa532514f37f2",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_back_between3_v1.png",
+      "rect": [
+        376,
+        37,
+        467,
+        1191
+      ],
+      "pivot": [
+        246.75,
+        482.36
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.0259142243182125,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_key0_v1": {
+      "path": "res://assets/hd/alys_walk_right_key0_v1.png",
+      "sha256": "cb414d6ecae5905f93dfbe80d8c9f5ee7c990b9f20d764758930c29174d71023",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_key0_v1.png",
+      "rect": [
+        411,
+        84,
+        373,
+        1123
+      ],
+      "pivot": [
+        229,
+        431
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.029886874906194474,
+      "source_frame": "alys_walk_right_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_between0_v1": {
+      "path": "res://assets/hd/alys_walk_right_between0_v1.png",
+      "sha256": "400aba42131b8fc12fcb1bb1cacdbde5a467c0e337afe66035aacaba6943f89b",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_between0_v1.png",
+      "rect": [
+        320,
+        75,
+        628,
+        1140
+      ],
+      "pivot": [
+        330,
+        465
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.028562927380744355,
+      "rotation": -0.0036909929933928165,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_key1_v2": {
+      "path": "res://assets/hd/alys_walk_right_key1_v2.png",
+      "sha256": "37d9697ee5da6449aa8e71abef977c4997a87acd7e78d338c870f473ebe2e629",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_key1_v2.png",
+      "rect": [
+        165,
+        74,
+        807,
+        1291
+      ],
+      "pivot": [
+        448,
+        531
+      ],
+      "raw_size": [
+        1133,
+        1388
+      ],
+      "logical_scale": 0.024525204654182647,
+      "source_frame": "alys_walk_right_source1",
+      "rotation": -0.014941156596643967,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_between1_v1": {
+      "path": "res://assets/hd/alys_walk_right_between1_v1.png",
+      "sha256": "5e36439d2123175c4f064b7b47773a303ed6d926320df9ea0f5ce9485ebb4832",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_between1_v1.png",
+      "rect": [
+        301,
+        78,
+        619,
+        1135
+      ],
+      "pivot": [
+        346,
+        462
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.028205866158892465,
+      "rotation": -0.004686245309668324,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_key2_v2": {
+      "path": "res://assets/hd/alys_walk_right_key2_v2.png",
+      "sha256": "3c3d060fb76855578b037b42e38762846eba8120c6179230c67339559c23cec5",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_key2_v2.png",
+      "rect": [
+        374,
+        81,
+        411,
+        1126
+      ],
+      "pivot": [
+        268,
+        434
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.029576342111800605,
+      "source_frame": "alys_walk_right_source2",
+      "rotation": 0.00573294292466664,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_between2_v1": {
+      "path": "res://assets/hd/alys_walk_right_between2_v1.png",
+      "sha256": "426e852987a2c26a75ec70c347e3ea88ce9adc20fe90d40d8a179a01a6a9b9c7",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_between2_v1.png",
+      "rect": [
+        331,
+        85,
+        572,
+        1118
+      ],
+      "pivot": [
+        345,
+        444
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02931240171692225,
+      "rotation": -0.004870091367163321,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_key3_v1": {
+      "path": "res://assets/hd/alys_walk_right_key3_v1.png",
+      "sha256": "4f2b4b44530a79113e34dd8af05c86d79c6ff130cb4fae6170123ca738168c87",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_key3_v1.png",
+      "rect": [
+        300,
+        85,
+        661,
+        1136
+      ],
+      "pivot": [
+        391,
+        445
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02895022355936582,
+      "source_frame": "alys_walk_right_source3",
+      "rotation": -0.012292272343831456,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_right_between3_v1": {
+      "path": "res://assets/hd/alys_walk_right_between3_v1.png",
+      "sha256": "ae2ed884c0e0fa9c0d37365b8293750efd5a3dd102efefe6bfb42ebe21bd93b6",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_right_between3_v1.png",
+      "rect": [
+        361,
+        87,
+        528,
+        1127
+      ],
+      "pivot": [
+        328,
+        443
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.029123213919914036,
+      "rotation": -0.005376292285708795,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_left_key2_v1": {
+      "path": "res://assets/hd/alys_walk_left_key2_v1.png",
+      "sha256": "e1280b79259945c6c5579d253d35d9accde2ab699665b5c4283dfea868717276",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_left_key2_v1.png",
+      "rect": [
+        453,
+        56,
+        425,
+        1163
+      ],
+      "pivot": [
+        172,
+        444
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.029016383404072307,
+      "source_frame": "alys_walk_left_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_left_between0_v1": {
+      "path": "res://assets/hd/alys_walk_left_between0_v1.png",
+      "sha256": "03deb84538b89ae9531b7971e7883429d248cf51087d93ef6b15e2aa83828236",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_left_between0_v1.png",
+      "rect": [
+        279,
+        106,
+        641,
+        1100
+      ],
+      "pivot": [
+        318,
+        452
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.029209238426551324,
+      "rotation": 0.01617981773963839,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_left_key1_v2": {
+      "path": "res://assets/hd/alys_walk_left_key1_v2.png",
+      "sha256": "2fa30ea8bf57911790521967f42f9ad67290fea831c50e9dad7f6b7350f5addb",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_left_key1_v2.png",
+      "rect": [
+        229,
+        110,
+        686,
+        1096
+      ],
+      "pivot": [
+        373,
+        452
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.028800077858945023,
+      "source_frame": "alys_walk_left_source1",
+      "rotation": 0.06437398112999504,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_left_between1_v1": {
+      "path": "res://assets/hd/alys_walk_left_between1_v1.png",
+      "sha256": "f1c1ea874a147283050802447ec25be491a209408e4821c9f591792715081d69",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_left_between1_v1.png",
+      "rect": [
+        313,
+        105,
+        591,
+        1099
+      ],
+      "pivot": [
+        294,
+        454
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.028919196576813785,
+      "rotation": 0.03875662622649956,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_left_between2_v1": {
+      "path": "res://assets/hd/alys_walk_left_between2_v1.png",
+      "sha256": "67045c80ed87939c67d5d7b237b46ae6d46fa3c05c279c5e94413525f6f803f3",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_left_between2_v1.png",
+      "rect": [
+        316,
+        107,
+        591,
+        1095
+      ],
+      "pivot": [
+        270,
+        438
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.030449940964159795,
+      "rotation": -0.0415789963333546,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_left_key3_v1": {
+      "path": "res://assets/hd/alys_walk_left_key3_v1.png",
+      "sha256": "78389a62ceb4d112add233803db12ef69058f7d2ce8ec603ffcd9cbab0151654",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_left_key3_v1.png",
+      "rect": [
+        221,
+        113,
+        682,
+        1094
+      ],
+      "pivot": [
+        368,
+        438
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.03007091702523232,
+      "source_frame": "alys_walk_left_source3",
+      "rotation": -0.020716182459119103,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "alys_walk_left_between3_v1": {
+      "path": "res://assets/hd/alys_walk_left_between3_v1.png",
+      "sha256": "46fafea162e70eedc03918f3f760eed4dc24b87645d6d0893cb22ef47304437c",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_walk_left_between3_v1.png",
+      "rect": [
+        286,
+        106,
+        611,
+        1095
+      ],
+      "pivot": [
+        302,
+        445
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.029930388145371137,
+      "rotation": -0.04728000791191134,
+      "anchor_offset": [
+        0,
+        -18.364066639441248
+      ]
+    },
+    "chaz_walk_front_key0_v1": {
+      "path": "res://assets/hd/chaz_walk_front_key0_v1.png",
+      "sha256": "d8ecb930271441d5e8b9653648d79ac967494532905265d1a4ee5c931cab8a67",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_key0_v1.png",
+      "rect": [
+        378,
+        60,
+        456,
+        1156
+      ],
+      "pivot": [
+        244.25,
+        468.17999999999995
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026548290253905437,
+      "source_frame": "chaz_walk_front_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_front_between0_v1": {
+      "path": "res://assets/hd/chaz_walk_front_between0_v1.png",
+      "sha256": "c0684e16c3a88dad4490b37839fb724c2fe4bc64d411a3a277111d1a4ad071eb",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_between0_v1.png",
+      "rect": [
+        374,
+        55,
+        472,
+        1154
+      ],
+      "pivot": [
+        248.5,
+        467.37
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026867000232376554,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_front_key1_v1": {
+      "path": "res://assets/hd/chaz_walk_front_key1_v1.png",
+      "sha256": "9f3c2fbd34f44a93b244af3bc63e3aa4be56a5dd6e13b273fd7c068665f9b90e",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_key1_v1.png",
+      "rect": [
+        365,
+        31,
+        493,
+        1193
+      ],
+      "pivot": [
+        259.5,
+        483.15999999999997
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02559364828835799,
+      "source_frame": "chaz_walk_front_source1",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_front_between1_v1": {
+      "path": "res://assets/hd/chaz_walk_front_between1_v1.png",
+      "sha256": "ab9cc18dd64113a8a451072d698ffffee0f885166ace0136b231f479cce833f3",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_between1_v1.png",
+      "rect": [
+        389,
+        38,
+        452,
+        1165
+      ],
+      "pivot": [
+        234,
+        471.83
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026998004824587113,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_front_key2_v1": {
+      "path": "res://assets/hd/chaz_walk_front_key2_v1.png",
+      "sha256": "cd1de35f602935786983e713c84d1022877020b6bbe94444d5d9083c1afa2c5b",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_key2_v1.png",
+      "rect": [
+        401,
+        43,
+        420,
+        1177
+      ],
+      "pivot": [
+        220.25,
+        476.69000000000005
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026100523014935706,
+      "source_frame": "chaz_walk_front_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_front_between2_v1": {
+      "path": "res://assets/hd/chaz_walk_front_between2_v1.png",
+      "sha256": "a4c7b524742a74d3896be1e95eae678ea2161ffe5c961cb97c2c1838b8e96395",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_between2_v1.png",
+      "rect": [
+        391,
+        37,
+        439,
+        1183
+      ],
+      "pivot": [
+        230,
+        479.12
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02663619849977929,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_front_key3_v2": {
+      "path": "res://assets/hd/chaz_walk_front_key3_v2.png",
+      "sha256": "bde6ac9db33ba95f3eca7d39a8e25b45cdb39386ad4ca7408ec3e85e39ec9a30",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_key3_v2.png",
+      "rect": [
+        381,
+        27,
+        489,
+        1204
+      ],
+      "pivot": [
+        244.5,
+        487.62
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025481979151722393,
+      "source_frame": "chaz_walk_front_source3",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_front_between3_v1": {
+      "path": "res://assets/hd/chaz_walk_front_between3_v1.png",
+      "sha256": "35220a8dcddfaef48a4aaaab77e0ae31a6c587d977297e233c1dae2c4f0799df",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_front_between3_v1.png",
+      "rect": [
+        384,
+        30,
+        480,
+        1196
+      ],
+      "pivot": [
+        244,
+        484.38
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02596619728287151,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_key0_v1": {
+      "path": "res://assets/hd/chaz_walk_back_key0_v1.png",
+      "sha256": "37ad5a442d27ad0a4a0d5a84b8867268456c960042ae27b896bfba589928e39b",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_key0_v1.png",
+      "rect": [
+        394,
+        62,
+        450,
+        1150
+      ],
+      "pivot": [
+        234.75,
+        465.75
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026687051622012917,
+      "source_frame": "chaz_walk_back_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_between0_v1": {
+      "path": "res://assets/hd/chaz_walk_back_between0_v1.png",
+      "sha256": "a952683f06ac931c233d2861b12e99ae70255875cd0215ea9d9684574a4378fe",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_between0_v1.png",
+      "rect": [
+        371,
+        55,
+        482,
+        1149
+      ],
+      "pivot": [
+        257.5,
+        465.35
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02670962242748198,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_key1_v1": {
+      "path": "res://assets/hd/chaz_walk_back_key1_v1.png",
+      "sha256": "03ef2a005e83c090d4e42d96d15fe8252f9300b05d08df1385ca4e06a7a0a0ee",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_key1_v1.png",
+      "rect": [
+        365,
+        53,
+        485,
+        1177
+      ],
+      "pivot": [
+        257.5,
+        476.69000000000005
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026074184648490442,
+      "source_frame": "chaz_walk_back_source1",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_between1_v1": {
+      "path": "res://assets/hd/chaz_walk_back_between1_v1.png",
+      "sha256": "b323d46fe95a19c71043bbfb01ecd9c1a8aa655fc2b4f046f87c291d72b57728",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_between1_v1.png",
+      "rect": [
+        364,
+        60,
+        486,
+        1167
+      ],
+      "pivot": [
+        260,
+        472.63
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026298553075746682,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_key2_v1": {
+      "path": "res://assets/hd/chaz_walk_back_key2_v1.png",
+      "sha256": "3b0a429f31cfa4d2a8451f2111681aa1f1c7982f5074d31e6ac57662b3085984",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_key2_v1.png",
+      "rect": [
+        385,
+        67,
+        460,
+        1165
+      ],
+      "pivot": [
+        241.25,
+        471.83000000000004
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026342425974695993,
+      "source_frame": "chaz_walk_back_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_between2_v1": {
+      "path": "res://assets/hd/chaz_walk_back_between2_v1.png",
+      "sha256": "a49a0aafdfb4f1112b0af4d7b7f8120328ec2cc4105d999625cf89c6c9173578",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_between2_v1.png",
+      "rect": [
+        372,
+        59,
+        510,
+        1164
+      ],
+      "pivot": [
+        250.25,
+        471.41999999999996
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026366047816169906,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_key3_v1": {
+      "path": "res://assets/hd/chaz_walk_back_key3_v1.png",
+      "sha256": "e9d220d2b22f480e494eb0b6e315201161a963b584eb3cac1ad8675198a66651",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_key3_v1.png",
+      "rect": [
+        376,
+        55,
+        515,
+        1174
+      ],
+      "pivot": [
+        248,
+        475.47
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026141332588599377,
+      "source_frame": "chaz_walk_back_source3",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_back_between3_v1": {
+      "path": "res://assets/hd/chaz_walk_back_between3_v1.png",
+      "sha256": "3109f90dcced39ee673a401e3b8bd7468e2c3e1a44e06df9d3566bb358e4ca57",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_back_between3_v1.png",
+      "rect": [
+        368,
+        56,
+        497,
+        1149
+      ],
+      "pivot": [
+        256,
+        465.35
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02670962242748198,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_key0_v1": {
+      "path": "res://assets/hd/chaz_walk_right_key0_v1.png",
+      "sha256": "f5b18805c7c1a5c14a23f6fab2af345e84f4762b10f382d8b56ed88be6b6109d",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_key0_v1.png",
+      "rect": [
+        464,
+        66,
+        282,
+        1139
+      ],
+      "pivot": [
+        169,
+        464
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.027329422640222267,
+      "source_frame": "chaz_walk_right_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_between0_v1": {
+      "path": "res://assets/hd/chaz_walk_right_between0_v1.png",
+      "sha256": "4607f9cecd32a1e1f0d1a6ea4777913e23232a27ae053dc361d2521f1415fce1",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_between0_v1.png",
+      "rect": [
+        316,
+        68,
+        573,
+        1137
+      ],
+      "pivot": [
+        322,
+        482
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025967956203183446,
+      "rotation": -0.02047564573922056,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_key1_v1": {
+      "path": "res://assets/hd/chaz_walk_right_key1_v1.png",
+      "sha256": "087f26605525261f5b511723aede82cbe046f661a342760e9567a09c0a95e425",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_key1_v1.png",
+      "rect": [
+        187,
+        68,
+        783,
+        1154
+      ],
+      "pivot": [
+        476,
+        498
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025054259870443667,
+      "source_frame": "chaz_walk_right_source1",
+      "rotation": -0.0205375920935984,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_between1_v1": {
+      "path": "res://assets/hd/chaz_walk_right_between1_v1.png",
+      "sha256": "75e5090b176489de142306094c733c4c854d8d9c0d6d8de32a43a10d25e53ac4",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_between1_v1.png",
+      "rect": [
+        285,
+        65,
+        572,
+        1145
+      ],
+      "pivot": [
+        370,
+        489
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025676517526534205,
+      "rotation": -0.030442936756403194,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_key2_v1": {
+      "path": "res://assets/hd/chaz_walk_right_key2_v1.png",
+      "sha256": "59cc79c28a85cb1266b715da0b548e3e623eabb038d1972142c160664eee9e06",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_key2_v1.png",
+      "rect": [
+        407,
+        68,
+        393,
+        1152
+      ],
+      "pivot": [
+        237,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.027166115886155476,
+      "source_frame": "chaz_walk_right_source2",
+      "rotation": -0.0038172378818648323,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_between2_v1": {
+      "path": "res://assets/hd/chaz_walk_right_between2_v1.png",
+      "sha256": "3475214eeca86fd5e22b295a0a2c12106627d8b52d25cff5df8abe26bb0fc201",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_between2_v1.png",
+      "rect": [
+        317,
+        27,
+        578,
+        1188
+      ],
+      "pivot": [
+        323,
+        494
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026310949111814762,
+      "rotation": 0.0022299778182075514,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_key3_v1": {
+      "path": "res://assets/hd/chaz_walk_right_key3_v1.png",
+      "sha256": "d7e40d9cb0d85322a2a57904f436b38b2f80f4c2935717d5b9675b9911cae568",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_key3_v1.png",
+      "rect": [
+        238,
+        43,
+        775,
+        1177
+      ],
+      "pivot": [
+        421,
+        484
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026544933704439822,
+      "source_frame": "chaz_walk_right_source3",
+      "rotation": 0.0063054226509569045,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_right_between3_v1": {
+      "path": "res://assets/hd/chaz_walk_right_between3_v1.png",
+      "sha256": "83d39743616d5ce464cc62d9234d3d622b9dafa619ce54717f4836bbac19becf",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_right_between3_v1.png",
+      "rect": [
+        330,
+        50,
+        580,
+        1163
+      ],
+      "pivot": [
+        318,
+        479
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026845991225489658,
+      "rotation": 0.01703581022537559,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_left_key0_v2": {
+      "path": "res://assets/hd/chaz_walk_left_key0_v2.png",
+      "sha256": "7a65dc7e00973a4158b085d8c8291c6aa663c9085f7bff30a2ee49f88e5b3df8",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_left_key0_v2.png",
+      "rect": [
+        454,
+        105,
+        296,
+        1112
+      ],
+      "pivot": [
+        154,
+        453
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.027865293672383492,
+      "source_frame": "chaz_walk_left_source0",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_left_between0_v1": {
+      "path": "res://assets/hd/chaz_walk_left_between0_v1.png",
+      "sha256": "a114cbe2c739fe2c85c943ab50861295453719134378a58e3136bdc37603dd33",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_left_between0_v1.png",
+      "rect": [
+        322,
+        78,
+        603,
+        1126
+      ],
+      "pivot": [
+        298,
+        490
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02555312305903425,
+      "rotation": 0.06068869314995884,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_left_key1_v1": {
+      "path": "res://assets/hd/chaz_walk_left_key1_v1.png",
+      "sha256": "44b25b23c665f626896b20177ad913c24e2ceee9b35845f7cd84b4d8076986fd",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_left_key1_v1.png",
+      "rect": [
+        237,
+        78,
+        783,
+        1132
+      ],
+      "pivot": [
+        394,
+        497
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.024643316888264103,
+      "source_frame": "chaz_walk_left_source1",
+      "rotation": 0.09192960642911308,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_left_between1_v1": {
+      "path": "res://assets/hd/chaz_walk_left_between1_v1.png",
+      "sha256": "c58ab66a0b30db2fc944e394e32e2b51161e297ac1850c08204652a136c83194",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_left_between1_v1.png",
+      "rect": [
+        317,
+        74,
+        621,
+        1128
+      ],
+      "pivot": [
+        310,
+        498
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025089376431561814,
+      "rotation": 0.08099922498987966,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_left_between2_v1": {
+      "path": "res://assets/hd/chaz_walk_left_between2_v1.png",
+      "sha256": "4f3d18f22b8309c5ddb3c8ba42e3273b373e1d952678224d29e8c397266f85f5",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_left_between2_v1.png",
+      "rect": [
+        269,
+        63,
+        644,
+        1153
+      ],
+      "pivot": [
+        343,
+        481
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02591374889630848,
+      "rotation": -0.002874181861323599,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_left_key3_v1": {
+      "path": "res://assets/hd/chaz_walk_left_key3_v1.png",
+      "sha256": "a0daf026818420a12efa2828c4ac20801ac5e059a7675aada77e91191cd87c92",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_left_key3_v1.png",
+      "rect": [
+        206,
+        60,
+        782,
+        1156
+      ],
+      "pivot": [
+        419,
+        490
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026019120787958597,
+      "source_frame": "chaz_walk_left_source3",
+      "rotation": 0.02742910843946822,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "chaz_walk_left_between3_v1": {
+      "path": "res://assets/hd/chaz_walk_left_between3_v1.png",
+      "sha256": "22c8e75cc8a58aeb8f7cd7b5185d07d157f354e3966097aab284f3b141a80b5d",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_walk_left_between3_v1.png",
+      "rect": [
+        327,
+        64,
+        573,
+        1142
+      ],
+      "pivot": [
+        286,
+        486
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026173154674930827,
+      "rotation": 0.01811940002897794,
+      "anchor_offset": [
+        0,
+        -18.260445002441237
+      ]
+    },
+    "alys_battle_idle_stronger": {
+      "path": "res://assets/hd/alys_back_fuller_v1.png",
+      "sha256": "955b3af7983890a609c2c0988c0dd369f9601d674e143aa7b405fc2199a10f32",
+      "source": "art/hd_remaster/character_design_20261107/assets/alys_back_fuller_v1.png",
+      "rect": [
+        400,
+        24,
+        444,
+        689
+      ],
+      "pivot": [
+        222.5,
+        689
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.35874439461883406,
+      "source_frame": "alys_idle"
+    },
+    "alys_cast_prepare_motion_v1": {
+      "path": "res://assets/hd/alys_cast_prepare_motion_v1.png",
+      "sha256": "494aa729c77c4650f28693979c888cfacac762a927d99e47b52bcfb0cf71e159",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_cast_prepare_motion_v1.png",
+      "rect": [
+        397,
+        95,
+        490,
+        651
+      ],
+      "pivot": [
+        219.75,
+        651
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3803486529318542
+    },
+    "alys_cast_raised_motion_v2": {
+      "path": "res://assets/hd/alys_cast_raised_motion_v2.png",
+      "sha256": "4fd35edacf9187d928bc28fb77f91a778c6d4928364142a3a5c4d9ed43a9f0a7",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_cast_raised_motion_v2.png",
+      "rect": [
+        416,
+        84,
+        434,
+        679
+      ],
+      "pivot": [
+        201.5,
+        679
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.42328042328042326
+    },
+    "alys_cast_release_motion_v1": {
+      "path": "res://assets/hd/alys_cast_release_motion_v1.png",
+      "sha256": "bc1fdafb69c0cc09c5560d60c44a29e8b4132dd01a2611056dab67e7336c6b51",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_cast_release_motion_v1.png",
+      "rect": [
+        386,
+        32,
+        531,
+        729
+      ],
+      "pivot": [
+        232.5,
+        729
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.39279869067103107
+    },
+    "alys_single_prepare_motion_v1": {
+      "path": "res://assets/hd/alys_single_prepare_motion_v1.png",
+      "sha256": "9af0a64336309495ea000fd9bc2a79d44d2ebef58c23385ab9e70164e3cbc74d",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_single_prepare_motion_v1.png",
+      "rect": [
+        272,
+        105,
+        572,
+        642
+      ],
+      "pivot": [
+        348.5,
+        642
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3870967741935484
+    },
+    "alys_single_ready_motion_v1": {
+      "path": "res://assets/hd/alys_single_ready_motion_v1.png",
+      "sha256": "d1ac69d643aa68bc6d2beda314e6b97cb874a06a22a168bbb74e48fe382fec76",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_single_ready_motion_v1.png",
+      "rect": [
+        325,
+        18,
+        526,
+        730
+      ],
+      "pivot": [
+        295.5,
+        730
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3883495145631068
+    },
+    "alys_single_throw_motion_v1": {
+      "path": "res://assets/hd/alys_single_throw_motion_v1.png",
+      "sha256": "695fce13d2d1767aae3297bc30c5469b6e6ebde90bc7850fba31cbd0dc73f63b",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_single_throw_motion_v1.png",
+      "rect": [
+        390,
+        53,
+        635,
+        674
+      ],
+      "pivot": [
+        216,
+        674
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3669724770642202
+    },
+    "alys_single_recover_motion_v1": {
+      "path": "res://assets/hd/alys_single_recover_motion_v1.png",
+      "sha256": "4215e3e5dc69a01cc5e6432972f984b6adab67f2d7cdc7283b9149817ccb55e7",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_single_recover_motion_v1.png",
+      "rect": [
+        391,
+        52,
+        525,
+        675
+      ],
+      "pivot": [
+        221.5,
+        675
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.366412213740458
+    },
+    "alys_dual_prepare_motion_v1": {
+      "path": "res://assets/hd/alys_dual_prepare_motion_v1.png",
+      "sha256": "321ee24faaf1dda91f26c491b5e21fcd018be943ce06ded6921f182874557868",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_dual_prepare_motion_v1.png",
+      "rect": [
+        335,
+        55,
+        574,
+        668
+      ],
+      "pivot": [
+        288.5,
+        668
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.37037037037037035
+    },
+    "alys_dual_ready_motion_v1": {
+      "path": "res://assets/hd/alys_dual_ready_motion_v1.png",
+      "sha256": "01b3d9c76aa79d70244b8437e382b0beb786ba24b7959f166a389e4bd045a42b",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_dual_ready_motion_v1.png",
+      "rect": [
+        337,
+        35,
+        578,
+        689
+      ],
+      "pivot": [
+        286.25,
+        689
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.37094281298299847
+    },
+    "alys_dual_throw_motion_v1": {
+      "path": "res://assets/hd/alys_dual_throw_motion_v1.png",
+      "sha256": "324ff04a6d4e512ed028fd7ea225568720c3fe1efd8ed4d285e1778314c70816",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_dual_throw_motion_v1.png",
+      "rect": [
+        238,
+        65,
+        773,
+        670
+      ],
+      "pivot": [
+        378.25,
+        670
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.37383177570093457
+    },
+    "alys_dual_recover_motion_v1": {
+      "path": "res://assets/hd/alys_dual_recover_motion_v1.png",
+      "sha256": "6ffd206c4ea84721c2686992f657024b1c7a07205e82136fc43259ec01448c32",
+      "source": "art/hd_remaster/motion_20261107/assets/alys_dual_recover_motion_v1.png",
+      "rect": [
+        332,
+        63,
+        582,
+        669
+      ],
+      "pivot": [
+        284.25,
+        669
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.37094281298299847
+    },
+    "chaz_battle_idle_stronger": {
+      "path": "res://assets/hd/chaz_back_stronger_v1.png",
+      "sha256": "07dc24f49e5dace02814f22b4a7f0b2ae3ed6c2794acd22c05b5213904667e9a",
+      "source": "art/hd_remaster/character_design_20261107/assets/chaz_back_stronger_v1.png",
+      "rect": [
+        367,
+        15,
+        519,
+        689
+      ],
+      "pivot": [
+        259,
+        689
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3556543484301195,
+      "source_frame": "chaz_idle"
+    },
+    "chaz_cast_prepare_motion_v1": {
+      "path": "res://assets/hd/chaz_cast_prepare_motion_v1.png",
+      "sha256": "091018d0f981476f5c76ae8ffc78d98280873a18cc9a6c525c39b4ea80653b74",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_cast_prepare_motion_v1.png",
+      "rect": [
+        368,
+        129,
+        554,
+        627
+      ],
+      "pivot": [
+        257,
+        627
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.39445300462249616
+    },
+    "chaz_cast_raised_motion_v1": {
+      "path": "res://assets/hd/chaz_cast_raised_motion_v1.png",
+      "sha256": "a05a805ad1e2e222330e311311acb48768fe81f481fbdc8a25310f10b98d305e",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_cast_raised_motion_v1.png",
+      "rect": [
+        353,
+        48,
+        523,
+        708
+      ],
+      "pivot": [
+        272.5,
+        708
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.39510607251094404
+    },
+    "chaz_cast_release_motion_v1": {
+      "path": "res://assets/hd/chaz_cast_release_motion_v1.png",
+      "sha256": "27d37271c4bcc93e0ccf2e7306fec7b027e6a04f6ff660fb47cf2a06b60c0290",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_cast_release_motion_v1.png",
+      "rect": [
+        352,
+        57,
+        571,
+        705
+      ],
+      "pivot": [
+        275,
+        705
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3997388070294978
+    },
+    "chaz_sword_key0_motion_v1": {
+      "path": "res://assets/hd/chaz_sword_key0_motion_v1.png",
+      "sha256": "65e7586613eda94294006f450ecc513679c056dfb7d3ee53870aa6fa0445e38d",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_sword_key0_motion_v1.png",
+      "rect": [
+        274,
+        9,
+        721,
+        1234
+      ],
+      "pivot": [
+        359.5,
+        1234
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.23830763349050593,
+      "source_frame": "chaz_sword_source0"
+    },
+    "chaz_sword_key1_motion_v2": {
+      "path": "res://assets/hd/chaz_sword_key1_motion_v2.png",
+      "sha256": "b5be35e94885db144441d6d3c9bf245ccb32812c6e01358e42234065a465da9e",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_sword_key1_motion_v2.png",
+      "rect": [
+        271,
+        6,
+        722,
+        1239
+      ],
+      "pivot": [
+        363.75,
+        1239
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.24593532689999836,
+      "source_frame": "chaz_sword_source1"
+    },
+    "chaz_sword_key2_motion_v2": {
+      "path": "res://assets/hd/chaz_sword_key2_motion_v2.png",
+      "sha256": "10b4025d3d61672e9f69e405cb207f70223103539fd8ef16f5a26623ab22e282",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_sword_key2_motion_v2.png",
+      "rect": [
+        83,
+        33,
+        1007,
+        1206
+      ],
+      "pivot": [
+        713.75,
+        1229.7814171122996
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.2102481940579588,
+      "source_frame": "chaz_sword_source2"
+    },
+    "chaz_knife_key0_motion_v1": {
+      "path": "res://assets/hd/chaz_knife_key0_motion_v1.png",
+      "sha256": "d845eb68d0ceb08626f46978f5178d155d52cf11721c744bc50bd71f70a5be33",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_knife_key0_motion_v1.png",
+      "rect": [
+        149,
+        64,
+        924,
+        1152
+      ],
+      "pivot": [
+        547.5,
+        1152
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.22359728574417842,
+      "source_frame": "chaz_knife_source0"
+    },
+    "chaz_knife_key1_motion_v1": {
+      "path": "res://assets/hd/chaz_knife_key1_motion_v1.png",
+      "sha256": "3cca091868541b540ec87075519dd9f8153ad6f5320616c6c8a6ec4608edc2f9",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_knife_key1_motion_v1.png",
+      "rect": [
+        319,
+        45,
+        727,
+        1184
+      ],
+      "pivot": [
+        384,
+        1184
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.23262323122375994,
+      "source_frame": "chaz_knife_source1"
+    },
+    "chaz_knife_key2_motion_v1": {
+      "path": "res://assets/hd/chaz_knife_key2_motion_v1.png",
+      "sha256": "cfb683493481ff3eb99db4a5974da0ffdcbba02f1c80f5f8097e4d7e80f45cd6",
+      "source": "art/hd_remaster/motion_20261107/assets/chaz_knife_key2_motion_v1.png",
+      "rect": [
+        86,
+        119,
+        1128,
+        1110
+      ],
+      "pivot": [
+        408,
+        1110
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.23262323122375994,
+      "source_frame": "chaz_knife_source2"
+    },
+    "hahn_front_base_v1": {
+      "path": "res://assets/hd/hahn_front_base_v1.png",
+      "sha256": "5fc45f41a3e533c50f4817aab03953aa6dd552ea8f9006604cf96626e62f4a0f",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_front_base_v1.png",
+      "rect": [
+        406,
+        14,
+        430,
+        1215
+      ],
+      "pivot": [
+        216,
+        461
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02554614940593721,
+      "source_frame": "hahn_walk_front_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_front_between0_v1": {
+      "path": "res://assets/hd/hahn_walk_front_between0_v1.png",
+      "sha256": "fe56dc8159061bda1e7470c54196a1d6afab6b9ac974483a9b6eb9ec9c1a3c33",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_front_between0_v1.png",
+      "rect": [
+        401,
+        16,
+        437,
+        1207
+      ],
+      "pivot": [
+        214,
+        461
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025392256939636385,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_front_key1_v2": {
+      "path": "res://assets/hd/hahn_walk_front_key1_v2.png",
+      "sha256": "ed7d924e09409c89c5658ab6ff592331b81514400c585a609634729db8c0e1ae",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_front_key1_v2.png",
+      "rect": [
+        404,
+        11,
+        430,
+        1221
+      ],
+      "pivot": [
+        212,
+        465
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02546897070682562,
+      "source_frame": "hahn_walk_front_source1",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_front_between1_v1": {
+      "path": "res://assets/hd/hahn_walk_front_between1_v1.png",
+      "sha256": "7f9ca669bd799e8cc8cf25f482097cf63c979e8c3b299260808ab6b46af5a1dc",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_front_between1_v1.png",
+      "rect": [
+        405,
+        16,
+        431,
+        1206
+      ],
+      "pivot": [
+        215,
+        471
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02554614940593721,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_front_between2_v1": {
+      "path": "res://assets/hd/hahn_walk_front_between2_v1.png",
+      "sha256": "5d9b83d89da08098ae4d0d525c04bf7c1e52afedfbd8ef772257728ddddf448e",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_front_between2_v1.png",
+      "rect": [
+        407,
+        13,
+        435,
+        1214
+      ],
+      "pivot": [
+        213,
+        467
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025164863593908297,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_front_key3_v1": {
+      "path": "res://assets/hd/hahn_walk_front_key3_v1.png",
+      "sha256": "f493e30af92498509ffe4d0aef1492e4010469effe77388303bb05d73c101376",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_front_key3_v1.png",
+      "rect": [
+        406,
+        11,
+        435,
+        1221
+      ],
+      "pivot": [
+        212,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02546897070682562,
+      "source_frame": "hahn_walk_front_source3",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_front_between3_v1": {
+      "path": "res://assets/hd/hahn_walk_front_between3_v1.png",
+      "sha256": "e647bb481d84684675ac2ed70c66f36f637a8520200c8af4c1dc379b013721dc",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_front_between3_v1.png",
+      "rect": [
+        400,
+        14,
+        441,
+        1209
+      ],
+      "pivot": [
+        222,
+        464
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02554614940593721,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_back_base_v1": {
+      "path": "res://assets/hd/hahn_back_base_v1.png",
+      "sha256": "76785a2481222780aea082777f54ca091282f1ff3a8999338b3c02d71f845793",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_back_base_v1.png",
+      "rect": [
+        410,
+        12,
+        431,
+        1216
+      ],
+      "pivot": [
+        215,
+        462
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025623797276471974,
+      "source_frame": "hahn_walk_back_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_back_between0_v1": {
+      "path": "res://assets/hd/hahn_walk_back_between0_v1.png",
+      "sha256": "aec0634b65056f7f0bd1c94df361624128e283d8377b95c07c5cdbb3899a9cdc",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_back_between0_v1.png",
+      "rect": [
+        395,
+        11,
+        443,
+        1217
+      ],
+      "pivot": [
+        237,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025392256939636385,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_back_key1_v1": {
+      "path": "res://assets/hd/hahn_walk_back_key1_v1.png",
+      "sha256": "62b44db939610f6535e5364dc79e2b494df5d3a88c4d37c0a84d88b1142fa70c",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_back_key1_v1.png",
+      "rect": [
+        392,
+        10,
+        447,
+        1219
+      ],
+      "pivot": [
+        233,
+        467
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025392256939636385,
+      "source_frame": "hahn_walk_back_source1",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_back_between1_v1": {
+      "path": "res://assets/hd/hahn_walk_back_between1_v1.png",
+      "sha256": "4695c8c6530c3da459c620e01048929c7098cda6170ae74f8bd0567f231052e0",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_back_between1_v1.png",
+      "rect": [
+        394,
+        12,
+        446,
+        1216
+      ],
+      "pivot": [
+        229,
+        465
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02554614940593721,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_back_between2_v1": {
+      "path": "res://assets/hd/hahn_walk_back_between2_v1.png",
+      "sha256": "0cdb3a0897c7300e2970d9350b519e6b4fd04a3c6d169c9574a71f7ee44986a7",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_back_between2_v1.png",
+      "rect": [
+        393,
+        11,
+        457,
+        1217
+      ],
+      "pivot": [
+        245,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025392256939636385,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_back_key3_v1": {
+      "path": "res://assets/hd/hahn_walk_back_key3_v1.png",
+      "sha256": "09c90337bf18b0ef8fe41866d8ca554b0b4a86ee10aeb738cd3440246b1da59c",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_back_key3_v1.png",
+      "rect": [
+        398,
+        11,
+        438,
+        1216
+      ],
+      "pivot": [
+        228,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025392256939636385,
+      "source_frame": "hahn_walk_back_source3",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_back_between3_v1": {
+      "path": "res://assets/hd/hahn_walk_back_between3_v1.png",
+      "sha256": "2b725054b5b26600759d0d27cb2bfb930a8bd3717bd9b072909f2c70173c73be",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_back_between3_v1.png",
+      "rect": [
+        399,
+        11,
+        436,
+        1211
+      ],
+      "pivot": [
+        225,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025392256939636385,
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_right_base_v1": {
+      "path": "res://assets/hd/hahn_right_base_v1.png",
+      "sha256": "23231b0647f8715802d9c171a2e3bb2475f33c0f96dc4ad797492ca028848410",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_right_base_v1.png",
+      "rect": [
+        508,
+        7,
+        212,
+        1216
+      ],
+      "pivot": [
+        122,
+        468
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02593916708910548,
+      "source_frame": "hahn_walk_right_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_right_between0_v1": {
+      "path": "res://assets/hd/hahn_walk_right_between0_v1.png",
+      "sha256": "9c81a45af222d0fa8e62b338460eaa2db7cf0770101a9b2d2d55945cb449db32",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_right_between0_v1.png",
+      "rect": [
+        298,
+        13,
+        589,
+        1201
+      ],
+      "pivot": [
+        335,
+        487
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.0251909997417376,
+      "rotation": -0.014252509149457193,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_right_key1_v2": {
+      "path": "res://assets/hd/hahn_walk_right_key1_v2.png",
+      "sha256": "6517fb985c17335ba92191fe0a25476ab2f7b77c3a7c7460835b691e85e33d41",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_right_key1_v2.png",
+      "rect": [
+        230,
+        8,
+        653,
+        1194
+      ],
+      "pivot": [
+        402,
+        472
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025529378665804865,
+      "source_frame": "hahn_walk_right_source1",
+      "rotation": 0.007823624674693885,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_right_between1_v1": {
+      "path": "res://assets/hd/hahn_walk_right_between1_v1.png",
+      "sha256": "014fecab616626d8aa263663ef1054d6a0fdd4f005c21ef4d2c748d82132acc0",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_right_between1_v1.png",
+      "rect": [
+        308,
+        17,
+        552,
+        1174
+      ],
+      "pivot": [
+        328,
+        476
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025313813931616955,
+      "rotation": 0.0010741134429932409,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_right_between2_v1": {
+      "path": "res://assets/hd/hahn_walk_right_between2_v1.png",
+      "sha256": "364b318135bff574f419eef46313f3636957ea8bddf6df20e08b26a8512ef926",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_right_between2_v1.png",
+      "rect": [
+        333,
+        7,
+        569,
+        1209
+      ],
+      "pivot": [
+        301,
+        470
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025888924097354337,
+      "rotation": 0.021361662859990194,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_right_key3_v2": {
+      "path": "res://assets/hd/hahn_walk_right_key3_v2.png",
+      "sha256": "dae7b25bc9dc7d2a721ca62fdb3852af479bf3817b343f1695862770107e26cb",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_right_key3_v2.png",
+      "rect": [
+        309,
+        7,
+        603,
+        1212
+      ],
+      "pivot": [
+        328,
+        471
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025942706048258296,
+      "source_frame": "hahn_walk_right_source3",
+      "rotation": 0.03082723546165833,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_right_between3_v1": {
+      "path": "res://assets/hd/hahn_walk_right_between3_v1.png",
+      "sha256": "84857fc0d89dd171ff4791221ae261beb025178b4e105762d589e1c54d1b0fb4",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_right_between3_v1.png",
+      "rect": [
+        337,
+        13,
+        534,
+        1202
+      ],
+      "pivot": [
+        296,
+        469
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02615860702626395,
+      "rotation": 0.009989800874049548,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_left_base_v1": {
+      "path": "res://assets/hd/hahn_left_base_v1.png",
+      "sha256": "9e119b382211420b38d9ffe99a771e00a0133bcd4aaa3948793165079d9fd111",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_left_base_v1.png",
+      "rect": [
+        500,
+        12,
+        225,
+        1215
+      ],
+      "pivot": [
+        117,
+        463
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02593916708910548,
+      "source_frame": "hahn_walk_left_source2",
+      "rotation": 0.0,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_left_between0_v1": {
+      "path": "res://assets/hd/hahn_walk_left_between0_v1.png",
+      "sha256": "8147f6876729048a1876161161f446872c5bc5117dfa79819e74ce0ec7e39253",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_left_between0_v1.png",
+      "rect": [
+        356,
+        22,
+        560,
+        1194
+      ],
+      "pivot": [
+        261,
+        463
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.026126438040373966,
+      "rotation": 0.036833457380142764,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_left_key1_v2": {
+      "path": "res://assets/hd/hahn_walk_left_key1_v2.png",
+      "sha256": "a1cc763fbea988d35abe70a203c25fba8685fc08fc895e5db01b449686e0e0f2",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_left_key1_v2.png",
+      "rect": [
+        288,
+        10,
+        691,
+        1201
+      ],
+      "pivot": [
+        333,
+        467
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025806031049603252,
+      "source_frame": "hahn_walk_left_source1",
+      "rotation": 0.03388931017788077,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_left_between1_v1": {
+      "path": "res://assets/hd/hahn_walk_left_between1_v1.png",
+      "sha256": "c04edb9b1b3138d914a1985a316e17ee692b9b0bde8d078ac3b117d2eb7a97f3",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_left_between1_v1.png",
+      "rect": [
+        364,
+        9,
+        561,
+        1195
+      ],
+      "pivot": [
+        254,
+        470
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025804945259611273,
+      "rotation": 0.030831787610872796,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_left_between2_v1": {
+      "path": "res://assets/hd/hahn_walk_left_between2_v1.png",
+      "sha256": "79e815cc6f2d526cb05f0a2d43ca8fefb366c612633b8f2835557081de087390",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_left_between2_v1.png",
+      "rect": [
+        335,
+        11,
+        546,
+        1197
+      ],
+      "pivot": [
+        285,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025966288242411657,
+      "rotation": 0.039967347540587284,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_left_key3_v1": {
+      "path": "res://assets/hd/hahn_walk_left_key3_v1.png",
+      "sha256": "94897e63cbfcbaccf20301702ff49343986a90c24eac11294f113a11a56eabdd",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_left_key3_v1.png",
+      "rect": [
+        318,
+        11,
+        595,
+        1203
+      ],
+      "pivot": [
+        307,
+        466
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.02580796168138844,
+      "source_frame": "hahn_walk_left_source3",
+      "rotation": 0.04612111601451119,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_walk_left_between3_v1": {
+      "path": "res://assets/hd/hahn_walk_left_between3_v1.png",
+      "sha256": "5e8ba8a0687c9aad4fc3e2d21bc58ab339020c4719efcb0ec6ce95917e7a4fd4",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_walk_left_between3_v1.png",
+      "rect": [
+        332,
+        11,
+        549,
+        1197
+      ],
+      "pivot": [
+        297,
+        468
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.025729159294590694,
+      "rotation": 0.04307234497285539,
+      "anchor_offset": [
+        0,
+        -19.261796652076658
+      ]
+    },
+    "hahn_battle_idle_v1": {
+      "path": "res://assets/hd/hahn_back_base_v1.png",
+      "sha256": "76785a2481222780aea082777f54ca091282f1ff3a8999338b3c02d71f845793",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_back_base_v1.png",
+      "rect": [
+        410,
+        12,
+        431,
+        688
+      ],
+      "pivot": [
+        214.5,
+        688
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.35916061339790156,
+      "source_frame": "hahn_idle"
+    },
+    "hahn_cast_prepare_v2": {
+      "path": "res://assets/hd/hahn_cast_prepare_v2.png",
+      "sha256": "88a4b9d190e846957099473b067742a3f988f5248248b9bb9cc368b6b7726ce2",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_cast_prepare_v2.png",
+      "rect": [
+        400,
+        11,
+        524,
+        684
+      ],
+      "pivot": [
+        224.25,
+        684
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3559822008899555
+    },
+    "hahn_cast_raised_v1": {
+      "path": "res://assets/hd/hahn_cast_raised_v1.png",
+      "sha256": "92fd08c62d3d823fd531cb21b67870f26ca6fb27f95e82738706b897ba341a89",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_cast_raised_v1.png",
+      "rect": [
+        412,
+        26,
+        463,
+        715
+      ],
+      "pivot": [
+        212.0,
+        715
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.38371372369378354
+    },
+    "hahn_cast_release_v1": {
+      "path": "res://assets/hd/hahn_cast_release_v1.png",
+      "sha256": "b1d284d05d1346cbe367c6afe92852ff43bf460b4ce6820c25a1bd2fd64cfebb",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_cast_release_v1.png",
+      "rect": [
+        394,
+        19,
+        564,
+        681
+      ],
+      "pivot": [
+        229.25,
+        681
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3586269423527338
+    },
+    "alys_hurt_impact_v1": {
+      "path": "res://assets/hd/alys_hurt_impact_v1.png",
+      "sha256": "88fd320a3542df7d1dacade3ea3f65dafe7972a6d5abb54e7228af7f915170a6",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/alys_hurt_impact_v1.png",
+      "rect": [
+        325,
+        77,
+        595,
+        654
+      ],
+      "pivot": [
+        298.0,
+        654
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.35874439461883406,
+      "source_frame": "alys_hurt"
+    },
+    "alys_hurt_recover_v1": {
+      "path": "res://assets/hd/alys_hurt_recover_v1.png",
+      "sha256": "565377ddff804d0be6c436bf3dc2ba3d08513cbc0ef79851a04c8c0f4becfa2f",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/alys_hurt_recover_v1.png",
+      "rect": [
+        361,
+        24,
+        519,
+        689
+      ],
+      "pivot": [
+        262.25,
+        689
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.35874439461883406,
+      "source_frame": "alys_hurt"
+    },
+    "chaz_hurt_impact_v1": {
+      "path": "res://assets/hd/chaz_hurt_impact_v1.png",
+      "sha256": "034a51cbe94c21a6b7d2d6622190d56b834a266fe375f84742ecfa26cbcc204a",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/chaz_hurt_impact_v1.png",
+      "rect": [
+        306,
+        66,
+        647,
+        657
+      ],
+      "pivot": [
+        321.25,
+        657
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3556543484301195,
+      "source_frame": "chaz_hurt"
+    },
+    "chaz_hurt_recover_v1": {
+      "path": "res://assets/hd/chaz_hurt_recover_v1.png",
+      "sha256": "1d347a32bf2e568d2e365094d8999c9f0450f429cc8ae9085617d1ae321e283d",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/chaz_hurt_recover_v1.png",
+      "rect": [
+        343,
+        60,
+        565,
+        659
+      ],
+      "pivot": [
+        284.5,
+        659
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.3556543484301195,
+      "source_frame": "chaz_hurt"
+    },
+    "hahn_hurt_impact_v1": {
+      "path": "res://assets/hd/hahn_hurt_impact_v1.png",
+      "sha256": "14be23f5a93b1e7b9e71b53a065b72f608f9f1bb67defacb8edafadac28eddd1",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_hurt_impact_v1.png",
+      "rect": [
+        371,
+        71,
+        515,
+        653
+      ],
+      "pivot": [
+        253.5,
+        653
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.35916061339790156,
+      "source_frame": "hahn_hurt"
+    },
+    "hahn_hurt_recover_v1": {
+      "path": "res://assets/hd/hahn_hurt_recover_v1.png",
+      "sha256": "7db2b55d5fdefdeeb4c45fdb686513b058488322a43529abb3f346df2c019643",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_hurt_recover_v1.png",
+      "rect": [
+        385,
+        21,
+        483,
+        678
+      ],
+      "pivot": [
+        241.5,
+        678
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.35916061339790156,
+      "source_frame": "hahn_hurt"
+    },
+    "hahn_portrait_neutral_v1": {
+      "path": "res://assets/hd/hahn_portrait_neutral_v1.png",
+      "sha256": "5c1df2675ea8bf904311b5e3f4b86aa873f348e5054fccd7a11c53e75c2bc9fd",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_portrait_neutral_v1.png",
+      "rect": [
+        90,
+        31,
+        1164,
+        1223
+      ],
+      "pivot": [
+        529.0,
+        1223
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 1.0,
+      "source_frame": "hahn_portrait"
+    },
+    "hahn_knife_key0_v1": {
+      "path": "res://assets/hd/hahn_knife_key0_v1.png",
+      "sha256": "8057676974e5aa8da83f29a9df0b2c3f95dca3cc9011f62bd3a9a1f435dc5bd5",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_knife_key0_v1.png",
+      "rect": [
+        234,
+        47,
+        832,
+        1191
+      ],
+      "pivot": [
+        471.25,
+        1191.0
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.2137005649717514,
+      "source_frame": "hahn_knife_source0"
+    },
+    "hahn_knife_key1_v1": {
+      "path": "res://assets/hd/hahn_knife_key1_v1.png",
+      "sha256": "fde0b4222729794818be874a3907de691a6d8637b487e5119ad8b59cc2bac43f",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_knife_key1_v1.png",
+      "rect": [
+        349,
+        59,
+        671,
+        1154
+      ],
+      "pivot": [
+        276.0,
+        1154.0
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.2137005649717514,
+      "source_frame": "hahn_knife_source1"
+    },
+    "hahn_knife_key2_v1": {
+      "path": "res://assets/hd/hahn_knife_key2_v1.png",
+      "sha256": "0fb466384e41a11448c1605ebc34d8d6e8a1596f007a2d3d3064e9a98b762e10",
+      "source": "art/hd_remaster/hahn_stability_20261107/assets/hahn_knife_key2_v1.png",
+      "rect": [
+        139,
+        131,
+        1049,
+        1046
+      ],
+      "pivot": [
+        365.5,
+        1046.0
+      ],
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "logical_scale": 0.2137005649717514,
+      "source_frame": "hahn_knife_source2"
+    },
+    "hahn_portrait_chest_v2": {
+      "path": "res://assets/hd/hahn_portrait_chest_v2.png",
+      "source": "art/hd_remaster/modular_20261107/assets/hahn_portrait_chest_v2.png",
+      "sha256": "1d8a85ead95bbdaa560ba0e17320a117ebfe84eb13f01a1bc061c04bb8ba02c0",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "rect": [
+        48,
+        44,
+        1137,
+        1137
+      ],
+      "pivot": [
+        568.5,
+        1137
+      ],
+      "portrait_registration": "modular_20261107"
+    },
+    "alys_native_neutral_20261108": {
+      "path": "res://assets/hd/alys_native_neutral_20261108.png",
+      "sha256": "6c08af8fac6c83d94c30f6cd3bcab17d2a200fc32621729f2444df122b5ffdf8",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/alys_native_portraits01_20261108/neutral.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        90,
+        131,
+        831,
+        831
+      ],
+      "pivot": [
+        415.5,
+        831
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "alys_native_smile_20261108": {
+      "path": "res://assets/hd/alys_native_smile_20261108.png",
+      "sha256": "ccaf99a59b60465d78faece5d0a1b1339fa55d32a556656f923ab3c4e8684ed8",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/alys_native_portraits01_20261108/smile.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        90,
+        131,
+        831,
+        831
+      ],
+      "pivot": [
+        415.5,
+        831
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "alys_native_angry_20261108": {
+      "path": "res://assets/hd/alys_native_angry_20261108.png",
+      "sha256": "acadaa881050ea28e99cb75d4b1a58883c1301912d5ace126a409b9e3fa278ae",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/alys_native_portraits01_20261108/angry.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        90,
+        131,
+        831,
+        831
+      ],
+      "pivot": [
+        415.5,
+        831
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "chaz_native_neutral_20261109": {
+      "path": "res://assets/hd/chaz_native_neutral_20261109.png",
+      "sha256": "970409ab30a8595072efa9bc32de50ae0581030a58b267ec9ba86199bcf0913d",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/chaz_native_portraits03_20261109/neutral.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        96,
+        118,
+        831,
+        831
+      ],
+      "pivot": [
+        415.5,
+        831
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "chaz_native_smile_20261109": {
+      "path": "res://assets/hd/chaz_native_smile_20261109.png",
+      "sha256": "d6325a575b7f09b9f2ee8920475617e7ed388f5c466cdd80c5a0729c69e76c70",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/chaz_native_portraits03_20261109/smile.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        96,
+        118,
+        831,
+        831
+      ],
+      "pivot": [
+        415.5,
+        831
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "chaz_native_angry_20261109": {
+      "path": "res://assets/hd/chaz_native_angry_20261109.png",
+      "sha256": "30899739144659ba5336db2aaaa34768105d59d30433b5b125c5fd6b1ea21a75",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/chaz_native_portraits03_20261109/angry.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        96,
+        118,
+        831,
+        831
+      ],
+      "pivot": [
+        415.5,
+        831
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rika_native_neutral_20261109": {
+      "path": "res://assets/hd/rika_native_neutral_20261109.png",
+      "sha256": "20f8c407e1915f94169f13f21b3d20d703da608bd17f684f644730fdea3899e5",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rika_native_portraits05_20261109/neutral.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        116,
+        150,
+        787,
+        787
+      ],
+      "pivot": [
+        393.5,
+        787
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rika_native_smile_20261109": {
+      "path": "res://assets/hd/rika_native_smile_20261109.png",
+      "sha256": "5c1bcf654fbb8b98abc2940b11cc2634a6c52c2b9b4f620f73dc137f99ff61a7",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rika_native_portraits05_20261109/smile.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        116,
+        150,
+        787,
+        787
+      ],
+      "pivot": [
+        393.5,
+        787
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rika_native_angry_20261109": {
+      "path": "res://assets/hd/rika_native_angry_20261109.png",
+      "sha256": "d08e46a4f95b19a1520d25ab4c484a8905186bacc9d1e1ec1828ea36b82dc791",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rika_native_portraits05_20261109/angry.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        116,
+        150,
+        787,
+        787
+      ],
+      "pivot": [
+        393.5,
+        787
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rune_native_neutral_20261109": {
+      "path": "res://assets/hd/rune_native_neutral_20261109.png",
+      "sha256": "600e257782d2230c774b04ead0720f2d1e05a9c923eb029083d24c43f6b60f34",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rune_native_portraits03_20261109/neutral.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        104,
+        141,
+        777,
+        777
+      ],
+      "pivot": [
+        388.5,
+        777
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rune_native_smile_20261109": {
+      "path": "res://assets/hd/rune_native_smile_20261109.png",
+      "sha256": "8b72f0e02ab253f570d55023fafc345bf75d705dd4a42442a591779395541a04",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rune_native_portraits03_20261109/smile.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        104,
+        141,
+        777,
+        777
+      ],
+      "pivot": [
+        388.5,
+        777
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rune_native_angry_20261109": {
+      "path": "res://assets/hd/rune_native_angry_20261109.png",
+      "sha256": "ad76176f8a55426c34f94e3a3de339b6033e708adb54a43ebc69210a7ec1e258",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rune_native_portraits03_20261109/angry.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        104,
+        141,
+        777,
+        777
+      ],
+      "pivot": [
+        388.5,
+        777
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "demi_native_neutral_20261109": {
+      "path": "res://assets/hd/demi_native_neutral_20261109.png",
+      "sha256": "d459eb2f6e566c074b29e69b89ab53ebabdeae1a73fdfeb84e1a5f65187b628b",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/demi_native_portraits02_20261109/neutral.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        154,
+        189,
+        715,
+        715
+      ],
+      "pivot": [
+        357.5,
+        715
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "demi_native_smile_20261109": {
+      "path": "res://assets/hd/demi_native_smile_20261109.png",
+      "sha256": "57058d10beab61d4e26caf5ce832310cb67516c3635b8177296ea9c7474d4739",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/demi_native_portraits02_20261109/smile.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        154,
+        189,
+        715,
+        715
+      ],
+      "pivot": [
+        357.5,
+        715
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "demi_native_angry_20261109": {
+      "path": "res://assets/hd/demi_native_angry_20261109.png",
+      "sha256": "54361f1f2e68baa18d7def045b453c582ce64f7d8c6ce65eb22d6089a706550d",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/demi_native_portraits02_20261109/angry.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        154,
+        189,
+        715,
+        715
+      ],
+      "pivot": [
+        357.5,
+        715
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rika_native_neutral_identity_v4_20261109": {
+      "path": "res://assets/hd/rika_native_neutral_identity_v4_20261109.png",
+      "sha256": "cf696dafc28c1701cabdb7a81a338c33c94554d3deb7f5b836f2e32e40962d24",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rika_native_identity_portraits01_20261109/neutral.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        51,
+        47,
+        918,
+        918
+      ],
+      "pivot": [
+        459.0,
+        918
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rika_native_smile_identity_v4_20261109": {
+      "path": "res://assets/hd/rika_native_smile_identity_v4_20261109.png",
+      "sha256": "3cf383126bd03952ef86b78ae2b9ad89a2acb9849dfe9e13a0918eec498b9c70",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rika_native_identity_portraits01_20261109/smile.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        51,
+        47,
+        918,
+        918
+      ],
+      "pivot": [
+        459.0,
+        918
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rika_native_angry_identity_v4_20261109": {
+      "path": "res://assets/hd/rika_native_angry_identity_v4_20261109.png",
+      "sha256": "1c96440ade7ee943042d0df2359e8598757103439b31a006f3466df20b9bab0a",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rika_native_identity_portraits01_20261109/angry.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        51,
+        47,
+        918,
+        918
+      ],
+      "pivot": [
+        459.0,
+        918
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rune_native_neutral_identity_v4_20261109": {
+      "path": "res://assets/hd/rune_native_neutral_identity_v4_20261109.png",
+      "sha256": "a726777fa11d53707b42121e0ec0f44029e1689c62963999f598e7b3d9370d8d",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rune_native_identity_portraits01_20261109/neutral.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        30,
+        77,
+        926,
+        926
+      ],
+      "pivot": [
+        463.0,
+        926
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rune_native_smile_identity_v4_20261109": {
+      "path": "res://assets/hd/rune_native_smile_identity_v4_20261109.png",
+      "sha256": "5fbb3d0526a286cad600cac151117db7aecf9c6b51ede1805185a057ef15b818",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rune_native_identity_portraits01_20261109/smile.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        30,
+        77,
+        926,
+        926
+      ],
+      "pivot": [
+        463.0,
+        926
+      ],
+      "portrait_registration": "native_face_20261108"
+    },
+    "rune_native_angry_identity_v4_20261109": {
+      "path": "res://assets/hd/rune_native_angry_identity_v4_20261109.png",
+      "sha256": "2f3fd2944f1eaa9921528992352a8113798f7b93da51a98deac2745f871a3625",
+      "source": "analysis/hd_runtime/unity_render_20261107/runs/rune_native_identity_portraits01_20261109/angry.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "rect": [
+        30,
+        77,
+        926,
+        926
+      ],
+      "pivot": [
+        463.0,
+        926
+      ],
+      "portrait_registration": "native_face_20261108"
+    }
+  },
+  "portraits": {
+    "alys": {
+      "neutral": "alys_native_neutral_20261108",
+      "smile": "alys_native_smile_20261108",
+      "angry": "alys_native_angry_20261108"
+    },
+    "chaz": {
+      "neutral": "chaz_native_neutral_20261109",
+      "smile": "chaz_native_smile_20261109",
+      "hurt": "chaz_face_02_hurt",
+      "angry": "chaz_native_angry_20261109"
+    },
+    "hahn": {
+      "neutral": "hahn_portrait_chest_v2"
+    },
+    "rika": {
+      "neutral": "rika_native_neutral_identity_v4_20261109",
+      "smile": "rika_native_smile_identity_v4_20261109",
+      "angry": "rika_native_angry_identity_v4_20261109"
+    },
+    "rune": {
+      "neutral": "rune_native_neutral_identity_v4_20261109",
+      "smile": "rune_native_smile_identity_v4_20261109",
+      "angry": "rune_native_angry_identity_v4_20261109"
+    },
+    "demi": {
+      "neutral": "demi_native_neutral_20261109",
+      "smile": "demi_native_smile_20261109",
+      "angry": "demi_native_angry_20261109"
+    }
+  },
+  "enemy": {
+    "id": "xana",
+    "logical_bounds": [
+      2,
+      7,
+      44,
+      41
+    ],
+    "frames": [
+      "xana_front_v1",
+      "xana_idle_01_expand",
+      "xana_idle_02_contract"
+    ]
+  },
+  "walks": {
+    "alys": {
+      "front": {
+        "frames": [
+          "alys_walk_front_key0_v1",
+          "alys_walk_front_between0_v1",
+          "alys_walk_front_key1_v2",
+          "alys_walk_front_between1_v1",
+          "alys_walk_front_key2_v2",
+          "alys_walk_front_between2_v1",
+          "alys_walk_front_key3_v1",
+          "alys_walk_front_between3_v1"
+        ],
+        "source_ticks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "display_ticks": [
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 177,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.364066639441248
+        ],
+        "head_anchor": [
+          0,
+          -27.33012911129959
+        ]
+      },
+      "back": {
+        "frames": [
+          "alys_walk_back_key0_v1",
+          "alys_walk_back_between0_v1",
+          "alys_walk_back_key1_v2",
+          "alys_walk_back_between1_v1",
+          "alys_walk_back_key2_v2",
+          "alys_walk_back_between2_v1",
+          "alys_walk_back_key3_v1",
+          "alys_walk_back_between3_v1"
+        ],
+        "source_ticks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "display_ticks": [
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 177,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.364066639441248
+        ],
+        "head_anchor": [
+          0,
+          -27.33012911129959
+        ]
+      },
+      "right": {
+        "frames": [
+          "alys_walk_right_key0_v1",
+          "alys_walk_right_between0_v1",
+          "alys_walk_right_key1_v2",
+          "alys_walk_right_between1_v1",
+          "alys_walk_right_key2_v2",
+          "alys_walk_right_between2_v1",
+          "alys_walk_right_key3_v1",
+          "alys_walk_right_between3_v1"
+        ],
+        "source_ticks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "display_ticks": [
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 177,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.364066639441248
+        ],
+        "head_anchor": [
+          -0.747171872654862,
+          -27.33012911129959
+        ]
+      },
+      "left": {
+        "frames": [
+          "alys_walk_left_key2_v1",
+          "alys_walk_left_between0_v1",
+          "alys_walk_left_key1_v2",
+          "alys_walk_left_between1_v1",
+          "alys_walk_left_key2_v1",
+          "alys_walk_left_between2_v1",
+          "alys_walk_left_key3_v1",
+          "alys_walk_left_between3_v1"
+        ],
+        "source_ticks": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "display_ticks": [
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 177,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.364066639441248
+        ],
+        "head_anchor": [
+          0.14508191702036155,
+          -27.33012911129959
+        ]
+      }
+    },
+    "chaz": {
+      "front": {
+        "frames": [
+          "chaz_walk_front_key0_v1",
+          "chaz_walk_front_between0_v1",
+          "chaz_walk_front_key1_v1",
+          "chaz_walk_front_between1_v1",
+          "chaz_walk_front_key2_v1",
+          "chaz_walk_front_between2_v1",
+          "chaz_walk_front_key3_v2",
+          "chaz_walk_front_between3_v1"
+        ],
+        "source_ticks": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "display_ticks": [
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 176,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.260445002441237
+        ],
+        "head_anchor": [
+          0,
+          -26.787224866190584
+        ]
+      },
+      "back": {
+        "frames": [
+          "chaz_walk_back_key0_v1",
+          "chaz_walk_back_between0_v1",
+          "chaz_walk_back_key1_v1",
+          "chaz_walk_back_between1_v1",
+          "chaz_walk_back_key2_v1",
+          "chaz_walk_back_between2_v1",
+          "chaz_walk_back_key3_v1",
+          "chaz_walk_back_between3_v1"
+        ],
+        "source_ticks": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "display_ticks": [
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 176,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.260445002441237
+        ],
+        "head_anchor": [
+          0,
+          -26.787224866190584
+        ]
+      },
+      "right": {
+        "frames": [
+          "chaz_walk_right_key0_v1",
+          "chaz_walk_right_between0_v1",
+          "chaz_walk_right_key1_v1",
+          "chaz_walk_right_between1_v1",
+          "chaz_walk_right_key2_v1",
+          "chaz_walk_right_between2_v1",
+          "chaz_walk_right_key3_v1",
+          "chaz_walk_right_between3_v1"
+        ],
+        "source_ticks": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "display_ticks": [
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 176,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.260445002441237
+        ],
+        "head_anchor": [
+          -0.9018709471273348,
+          -26.787224866190584
+        ]
+      },
+      "left": {
+        "frames": [
+          "chaz_walk_left_key0_v2",
+          "chaz_walk_left_between0_v1",
+          "chaz_walk_left_key1_v1",
+          "chaz_walk_left_between1_v1",
+          "chaz_walk_left_key0_v2",
+          "chaz_walk_left_between2_v1",
+          "chaz_walk_left_key3_v1",
+          "chaz_walk_left_between3_v1"
+        ],
+        "source_ticks": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "display_ticks": [
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "foot_anchor": "native offset + size/bottom",
+        "height_cm": 176,
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -18.260445002441237
+        ],
+        "head_anchor": [
+          0.3901141114133688,
+          -26.787224866190584
+        ]
+      }
+    },
+    "hahn": {
+      "front": {
+        "frames": [
+          "hahn_front_base_v1",
+          "hahn_walk_front_between0_v1",
+          "hahn_walk_front_key1_v2",
+          "hahn_walk_front_between1_v1",
+          "hahn_front_base_v1",
+          "hahn_walk_front_between2_v1",
+          "hahn_walk_front_key3_v1",
+          "hahn_walk_front_between3_v1"
+        ],
+        "source_ticks": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "display_ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "height_cm": 178,
+        "foot_anchor": "native offset + size/bottom; head/torso registration applied separately",
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -19.261796652076658
+        ],
+        "head_anchor": [
+          0,
+          -27.692025956035938
+        ]
+      },
+      "back": {
+        "frames": [
+          "hahn_back_base_v1",
+          "hahn_walk_back_between0_v1",
+          "hahn_walk_back_key1_v1",
+          "hahn_walk_back_between1_v1",
+          "hahn_back_base_v1",
+          "hahn_walk_back_between2_v1",
+          "hahn_walk_back_key3_v1",
+          "hahn_walk_back_between3_v1"
+        ],
+        "source_ticks": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "display_ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "height_cm": 178,
+        "foot_anchor": "native offset + size/bottom; head/torso registration applied separately",
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -19.261796652076658
+        ],
+        "head_anchor": [
+          0,
+          -27.692025956035938
+        ]
+      },
+      "right": {
+        "frames": [
+          "hahn_right_base_v1",
+          "hahn_walk_right_between0_v1",
+          "hahn_walk_right_key1_v2",
+          "hahn_walk_right_between1_v1",
+          "hahn_right_base_v1",
+          "hahn_walk_right_between2_v1",
+          "hahn_walk_right_key3_v2",
+          "hahn_walk_right_between3_v1"
+        ],
+        "source_ticks": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "display_ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "height_cm": 178,
+        "foot_anchor": "native offset + size/bottom; head/torso registration applied separately",
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -19.261796652076658
+        ],
+        "head_anchor": [
+          -0.6744183443167424,
+          -27.692025956035938
+        ]
+      },
+      "left": {
+        "frames": [
+          "hahn_left_base_v1",
+          "hahn_walk_left_between0_v1",
+          "hahn_walk_left_key1_v2",
+          "hahn_walk_left_between1_v1",
+          "hahn_left_base_v1",
+          "hahn_walk_left_between2_v1",
+          "hahn_walk_left_key3_v1",
+          "hahn_walk_left_between3_v1"
+        ],
+        "source_ticks": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "display_ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "source_to_display": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "height_cm": 178,
+        "foot_anchor": "native offset + size/bottom; head/torso registration applied separately",
+        "registration": "head_and_torso",
+        "body_anchor": [
+          0,
+          -19.261796652076658
+        ],
+        "head_anchor": [
+          0.3890875063365821,
+          -27.692025956035938
+        ]
+      }
+    }
+  },
+  "battle": {
+    "alys": {
+      "idle": "alys_battle_idle_stronger",
+      "cast": [
+        "alys_battle_idle_stronger",
+        "alys_cast_prepare_motion_v1",
+        "alys_cast_raised_motion_v2",
+        "alys_cast_release_motion_v1",
+        "alys_cast_prepare_motion_v1"
+      ],
+      "single": [
+        "alys_single_prepare_motion_v1",
+        "alys_single_ready_motion_v1",
+        "alys_single_throw_motion_v1",
+        "alys_single_recover_motion_v1",
+        "alys_battle_idle_stronger"
+      ],
+      "dual": [
+        "alys_dual_prepare_motion_v1",
+        "alys_dual_ready_motion_v1",
+        "alys_dual_throw_motion_v1",
+        "alys_dual_recover_motion_v1",
+        "alys_battle_idle_stronger"
+      ],
+      "single_art_hands": [
+        "left",
+        "left",
+        "right",
+        "right",
+        ""
+      ],
+      "hurt": [
+        "alys_hurt_impact_v1",
+        "alys_hurt_recover_v1"
+      ]
+    },
+    "chaz": {
+      "idle": "chaz_battle_idle_stronger",
+      "cast": [
+        "chaz_battle_idle_stronger",
+        "chaz_cast_prepare_motion_v1",
+        "chaz_cast_raised_motion_v1",
+        "chaz_cast_release_motion_v1",
+        "chaz_cast_prepare_motion_v1"
+      ],
+      "hurt": [
+        "chaz_hurt_impact_v1",
+        "chaz_hurt_recover_v1"
+      ]
+    },
+    "hahn": {
+      "idle": "hahn_battle_idle_v1",
+      "cast": [
+        "hahn_battle_idle_v1",
+        "hahn_cast_prepare_v2",
+        "hahn_cast_raised_v1",
+        "hahn_cast_release_v1",
+        "hahn_cast_prepare_v2"
+      ],
+      "hurt": [
+        "hahn_hurt_impact_v1",
+        "hahn_hurt_recover_v1"
+      ]
+    }
+  },
+  "sequences": {
+    "chaz_sword": {
+      "frames": [
+        {
+          "asset": "chaz_sword_key0_motion_v1",
+          "mirror": false
+        },
+        {
+          "asset": "chaz_sword_key1_motion_v2",
+          "mirror": false
+        },
+        {
+          "asset": "chaz_sword_key2_motion_v2",
+          "mirror": false
+        }
+      ],
+      "source_steps": [
+        {
+          "frame": 0,
+          "ticks": 10,
+          "source": "0x25F7D6"
+        },
+        {
+          "frame": 1,
+          "ticks": 5,
+          "source": "0x25F7F4"
+        },
+        {
+          "frame": 2,
+          "ticks": 20,
+          "source": "0x25F812"
+        }
+      ]
+    },
+    "chaz_knife": {
+      "frames": [
+        {
+          "asset": "chaz_knife_key0_motion_v1",
+          "mirror": false
+        },
+        {
+          "asset": "chaz_knife_key1_motion_v1",
+          "mirror": false
+        },
+        {
+          "asset": "chaz_knife_key2_motion_v1",
+          "mirror": false
+        }
+      ],
+      "source_steps": [
+        {
+          "frame": 0,
+          "ticks": 10,
+          "source": "0x25F830"
+        },
+        {
+          "frame": 1,
+          "ticks": 5,
+          "source": "0x25F848"
+        },
+        {
+          "frame": 2,
+          "ticks": 20,
+          "source": "0x25F860"
+        }
+      ]
+    },
+    "chaz_knife_left": {
+      "frames": [
+        {
+          "asset": "chaz_knife_key0_motion_v1",
+          "mirror": true
+        },
+        {
+          "asset": "chaz_knife_key1_motion_v1",
+          "mirror": true
+        },
+        {
+          "asset": "chaz_knife_key2_motion_v1",
+          "mirror": true
+        }
+      ],
+      "source_steps": [
+        {
+          "frame": 0,
+          "ticks": 10,
+          "source": "0x25F830"
+        },
+        {
+          "frame": 1,
+          "ticks": 5,
+          "source": "0x25F848"
+        },
+        {
+          "frame": 2,
+          "ticks": 20,
+          "source": "0x25F860"
+        }
+      ]
+    },
+    "chaz_knives": {
+      "frames": [
+        {
+          "asset": "chaz_knife_key0_motion_v1",
+          "mirror": false
+        },
+        {
+          "asset": "chaz_knife_key1_motion_v1",
+          "mirror": false
+        },
+        {
+          "asset": "chaz_knife_key2_motion_v1",
+          "mirror": false
+        },
+        {
+          "asset": "chaz_knife_key0_motion_v1",
+          "mirror": true
+        },
+        {
+          "asset": "chaz_knife_key1_motion_v1",
+          "mirror": true
+        },
+        {
+          "asset": "chaz_knife_key2_motion_v1",
+          "mirror": true
+        }
+      ],
+      "source_steps": [
+        {
+          "frame": 0,
+          "ticks": 10,
+          "source": "0x25F830"
+        },
+        {
+          "frame": 1,
+          "ticks": 5,
+          "source": "0x25F848"
+        },
+        {
+          "frame": 2,
+          "ticks": 10,
+          "source": "0x25F860"
+        },
+        {
+          "frame": 3,
+          "ticks": 10,
+          "source": "0x25F830"
+        },
+        {
+          "frame": 4,
+          "ticks": 5,
+          "source": "0x25F848"
+        },
+        {
+          "frame": 5,
+          "ticks": 20,
+          "source": "0x25F860"
+        }
+      ]
+    },
+    "hahn_knife": {
+      "frames": [
+        {
+          "asset": "hahn_knife_key0_v1",
+          "mirror": false
+        },
+        {
+          "asset": "hahn_knife_key1_v1",
+          "mirror": false
+        },
+        {
+          "asset": "hahn_knife_key2_v1",
+          "mirror": false
+        }
+      ],
+      "source_steps": [
+        {
+          "frame": 0,
+          "ticks": 10,
+          "source": "0x25F8E2"
+        },
+        {
+          "frame": 1,
+          "ticks": 5,
+          "source": "0x25F8FA"
+        },
+        {
+          "frame": 2,
+          "ticks": 20,
+          "source": "0x25F918"
+        }
+      ]
+    },
+    "hahn_knife_left": {
+      "frames": [
+        {
+          "asset": "hahn_knife_key0_v1",
+          "mirror": true
+        },
+        {
+          "asset": "hahn_knife_key1_v1",
+          "mirror": true
+        },
+        {
+          "asset": "hahn_knife_key2_v1",
+          "mirror": true
+        }
+      ],
+      "source_steps": [
+        {
+          "frame": 0,
+          "ticks": 10,
+          "source": "0x25F8E2"
+        },
+        {
+          "frame": 1,
+          "ticks": 5,
+          "source": "0x25F8FA"
+        },
+        {
+          "frame": 2,
+          "ticks": 20,
+          "source": "0x25F918"
+        }
+      ]
+    },
+    "hahn_knives": {
+      "frames": [
+        {
+          "asset": "hahn_knife_key0_v1",
+          "mirror": false
+        },
+        {
+          "asset": "hahn_knife_key1_v1",
+          "mirror": false
+        },
+        {
+          "asset": "hahn_knife_key2_v1",
+          "mirror": false
+        },
+        {
+          "asset": "hahn_knife_key0_v1",
+          "mirror": true
+        },
+        {
+          "asset": "hahn_knife_key1_v1",
+          "mirror": true
+        },
+        {
+          "asset": "hahn_knife_key2_v1",
+          "mirror": true
+        }
+      ],
+      "source_steps": [
+        {
+          "frame": 0,
+          "ticks": 10,
+          "source": "0x25F8E2"
+        },
+        {
+          "frame": 1,
+          "ticks": 5,
+          "source": "0x25F8FA"
+        },
+        {
+          "frame": 2,
+          "ticks": 10,
+          "source": "0x25F918"
+        },
+        {
+          "frame": 3,
+          "ticks": 10,
+          "source": "0x25F8E2"
+        },
+        {
+          "frame": 4,
+          "ticks": 5,
+          "source": "0x25F8FA"
+        },
+        {
+          "frame": 5,
+          "ticks": 20,
+          "source": "0x25F918"
+        }
+      ]
+    }
+  },
+  "motion_source": "motion_20261107",
+  "feedback_source": "hahn_stability_20261107"
+}

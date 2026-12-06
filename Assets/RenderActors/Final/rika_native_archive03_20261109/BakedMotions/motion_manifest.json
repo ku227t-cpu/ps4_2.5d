@@ -1,0 +1,124 @@
+{
+    "ok": true,
+    "fps": 30,
+    "rootMotion": "in-place adapted captures; original source root-motion clips also retained",
+    "motions": [
+        {
+            "action": "locomotion_idle",
+            "source": "Assets/Overworld/PartyExpansion/Lynette/Motions/Idle.anim",
+            "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Idle.anim",
+            "kind": "original Humanoid",
+            "duration": 2.0,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "locomotion_walk",
+            "source": "Assets/Overworld/PartyExpansion/Lynette/Motions/Walk.anim",
+            "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Walk.anim",
+            "kind": "original Humanoid",
+            "duration": 1.3333334922790527,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "locomotion_run",
+            "source": "Assets/Overworld/PartyExpansion/Lynette/Motions/Run.anim",
+            "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Run.anim",
+            "kind": "original Humanoid",
+            "duration": 0.6666666865348816,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "battle_hit",
+            "source": "Assets/Overworld/PartyExpansion/Lynette/Motions/Hit.anim",
+            "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Hit.anim",
+            "kind": "original Humanoid",
+            "duration": 0.5,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "battle_hitheavy",
+            "source": "Assets/Overworld/PartyExpansion/Lynette/Motions/HitHeavy.anim",
+            "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/HitHeavy.anim",
+            "kind": "original Humanoid",
+            "duration": 1.0000001192092896,
+            "samples": 0,
+            "verified": true
+        },
+        {
+            "action": "attack1",
+            "source": "Assets/AcademySlice/Actors/Lynette/Motions/Attack1.anim",
+            "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack1.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 2.0833334922790527,
+            "samples": 64,
+            "verified": true
+        },
+        {
+            "action": "attack2",
+            "source": "Assets/AcademySlice/Actors/Lynette/Motions/Attack2.anim",
+            "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack2.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 2.3333334922790527,
+            "samples": 71,
+            "verified": true
+        },
+        {
+            "action": "attack3",
+            "source": "Assets/AcademySlice/Actors/Lynette/Motions/Attack3.anim",
+            "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack3.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 2.9166667461395264,
+            "samples": 89,
+            "verified": true
+        },
+        {
+            "action": "attack4",
+            "source": "Assets/AcademySlice/Actors/Lynette/Motions/Attack4.anim",
+            "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/attack4.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 3.066666841506958,
+            "samples": 93,
+            "verified": true
+        },
+        {
+            "action": "heavy",
+            "source": "Assets/AcademySlice/Actors/Lynette/Motions/Heavy.anim",
+            "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/heavy.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 0.5,
+            "samples": 16,
+            "verified": true
+        },
+        {
+            "action": "heavyend",
+            "source": "Assets/AcademySlice/Actors/Lynette/Motions/HeavyEnd.anim",
+            "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/heavyend.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 1.8333334922790527,
+            "samples": 56,
+            "verified": true
+        },
+        {
+            "action": "cast",
+            "source": "Assets/Overworld/PartyExpansion/Lynette/Motions/Idle.anim",
+            "asset": "Assets/RenderActors/Final/rika_native_archive03_20261109/BakedMotions/cast.anim",
+            "kind": "adapted full-body native-skeleton Legacy Transform curves with props and morphs; original Humanoid source retained separately",
+            "duration": 1.7999999523162842,
+            "samples": 55,
+            "verified": true
+        },
+        {
+            "action": "battle_idle",
+            "source": "Assets/Overworld/PartyExpansion/Lynette/Motions/Idle.anim",
+            "asset": "Assets/Overworld/PartyExpansion/Lynette/Motions/Idle.anim",
+            "kind": "original Humanoid",
+            "duration": 2.0,
+            "samples": 0,
+            "verified": true
+        }
+    ]
+}

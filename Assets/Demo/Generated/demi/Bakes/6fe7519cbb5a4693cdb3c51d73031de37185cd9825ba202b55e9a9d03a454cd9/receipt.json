@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "demi",
+    "sourceFingerprint": "6fe7519cbb5a4693cdb3c51d73031de37185cd9825ba202b55e9a9d03a454cd9",
+    "outputsFingerprint": "01-D3-41-54-C5-7D-8E-F6-2E-66-E5-31-C9-F8-54-7A-15-40-8F-49-87-21-28-4F-19-C6-4E-14-45-53-EE-D5",
+    "motions": 10,
+    "baked": 5,
+    "bones": 252,
+    "renderers": 16,
+    "morphs": 47,
+    "floorLift": 0.07286088168621063
+}

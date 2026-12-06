@@ -1,0 +1,400 @@
+{
+  "ok": true,
+  "errors": [],
+  "maps": [
+    {
+      "map": 16,
+      "surfaceCount": 6389,
+      "area": 8055.362,
+      "overlapCount": 0,
+      "nativeMaterials": 3,
+      "sourceQuarterMaterials": 110
+    },
+    {
+      "map": 17,
+      "surfaceCount": 10731,
+      "area": 4617.175,
+      "overlapCount": 0,
+      "nativeMaterials": 0,
+      "sourceQuarterMaterials": 20
+    },
+    {
+      "map": 18,
+      "surfaceCount": 3187,
+      "area": 1350.75,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 10
+    },
+    {
+      "map": 19,
+      "surfaceCount": 11717,
+      "area": 4963.575,
+      "overlapCount": 0,
+      "nativeMaterials": 0,
+      "sourceQuarterMaterials": 17
+    },
+    {
+      "map": 20,
+      "surfaceCount": 3070,
+      "area": 1401.725,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 17
+    },
+    {
+      "map": 21,
+      "surfaceCount": 13108,
+      "area": 5483.275,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 9
+    },
+    {
+      "map": 22,
+      "surfaceCount": 10024,
+      "area": 4183.75,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 9
+    },
+    {
+      "map": 23,
+      "surfaceCount": 2832,
+      "area": 1287.0,
+      "overlapCount": 0,
+      "nativeMaterials": 2,
+      "sourceQuarterMaterials": 11
+    },
+    {
+      "map": 24,
+      "surfaceCount": 13433,
+      "area": 6078.744,
+      "overlapCount": 0,
+      "nativeMaterials": 2,
+      "sourceQuarterMaterials": 38
+    },
+    {
+      "map": 25,
+      "surfaceCount": 8092,
+      "area": 3560.29,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 34
+    },
+    {
+      "map": 26,
+      "surfaceCount": 4572,
+      "area": 2020.376,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 32
+    },
+    {
+      "map": 27,
+      "surfaceCount": 3076,
+      "area": 1365.25,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 27
+    },
+    {
+      "map": 28,
+      "surfaceCount": 3197,
+      "area": 1408.663,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 20
+    },
+    {
+      "map": 29,
+      "surfaceCount": 2083,
+      "area": 2112.724,
+      "overlapCount": 0,
+      "nativeMaterials": 0,
+      "sourceQuarterMaterials": 34
+    },
+    {
+      "map": 31,
+      "surfaceCount": 4309,
+      "area": 1961.8,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 39
+    },
+    {
+      "map": 32,
+      "surfaceCount": 2440,
+      "area": 1075.5,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 26
+    },
+    {
+      "map": 33,
+      "surfaceCount": 3011,
+      "area": 1346.3,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 32
+    },
+    {
+      "map": 34,
+      "surfaceCount": 3167,
+      "area": 1386.9,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 28
+    },
+    {
+      "map": 35,
+      "surfaceCount": 8273,
+      "area": 3682.752,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 39
+    },
+    {
+      "map": 36,
+      "surfaceCount": 5296,
+      "area": 12218.788,
+      "overlapCount": 0,
+      "nativeMaterials": 0,
+      "sourceQuarterMaterials": 62
+    },
+    {
+      "map": 37,
+      "surfaceCount": 6004,
+      "area": 2582.626,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 31
+    },
+    {
+      "map": 38,
+      "surfaceCount": 4270,
+      "area": 1848.675,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 43
+    },
+    {
+      "map": 39,
+      "surfaceCount": 6588,
+      "area": 2912.048,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 30
+    },
+    {
+      "map": 40,
+      "surfaceCount": 6053,
+      "area": 2664.461,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 38
+    },
+    {
+      "map": 41,
+      "surfaceCount": 2478,
+      "area": 1035.5,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 14
+    },
+    {
+      "map": 42,
+      "surfaceCount": 4499,
+      "area": 1978.625,
+      "overlapCount": 0,
+      "nativeMaterials": 1,
+      "sourceQuarterMaterials": 33
+    }
+  ],
+  "hdComplete": true,
+  "hdMaps": [
+    {
+      "map": 16,
+      "usedMaterials": 109,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 17,
+      "usedMaterials": 21,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 18,
+      "usedMaterials": 12,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 19,
+      "usedMaterials": 18,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 20,
+      "usedMaterials": 19,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 21,
+      "usedMaterials": 9,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 22,
+      "usedMaterials": 9,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 23,
+      "usedMaterials": 10,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 24,
+      "usedMaterials": 40,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 631,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 25,
+      "usedMaterials": 35,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 321,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 26,
+      "usedMaterials": 33,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 202,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 27,
+      "usedMaterials": 27,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 62,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 28,
+      "usedMaterials": 21,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 132,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 29,
+      "usedMaterials": 34,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 31,
+      "usedMaterials": 39,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 220,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 32,
+      "usedMaterials": 25,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 88,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 33,
+      "usedMaterials": 32,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 62,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 34,
+      "usedMaterials": 28,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 152,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 35,
+      "usedMaterials": 40,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 330,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 36,
+      "usedMaterials": 61,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 0,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 37,
+      "usedMaterials": 30,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 247,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 38,
+      "usedMaterials": 42,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 219,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 39,
+      "usedMaterials": 30,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 216,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 40,
+      "usedMaterials": 39,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 257,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 41,
+      "usedMaterials": 12,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 87,
+      "transparentWalkableFloorCells": 0
+    },
+    {
+      "map": 42,
+      "usedMaterials": 34,
+      "nativeFallbacks": 0,
+      "walkableFloorCellsChecked": 202,
+      "transparentWalkableFloorCells": 0
+    }
+  ],
+  "scope": "Geometric/material consistency, complete HD scene bindings, opaque active home floors and listed native object counts. Does not certify every source object is semantically understood or every camera view visually accepted."
+}

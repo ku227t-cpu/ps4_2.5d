@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa586fb5dd9787745878bbe09d2b47a8, type: 3}
+  m_Name: Actor
+  m_EditorClassIdentifier: Assembly-CSharp::PSIV25D.DemoAssets
+  party:
+  - id: resident
+    label: "\u5B66\u751F"
+    prefab: {fileID: 2837560269031505166, guid: fff10e9be29bb654a837bb19289fc659, type: 3}
+    motions:
+    - id: idle
+      clip: {fileID: 7400000, guid: df5e66f2c149e23439ac0315c00ffb81, type: 2}
+    - id: talk
+      clip: {fileID: 7400000, guid: 3385ed0dfd3a46f4aab5e42814a695ae, type: 2}
+    floorLift: -0.00000019650906
+    walkDistance: 0
+    runDistance: 0
+    sourceHeight: 0
+    walkPhase: []
+    runPhase: []
+  npcs: []
+  academy: {fileID: 0}
+  town: {fileID: 0}
+  basement: {fileID: 0}
+  tree: {fileID: 0}
+  enemy: {fileID: 0}
+  surfaceShader: {fileID: 0}
+  shadowShader: {fileID: 0}

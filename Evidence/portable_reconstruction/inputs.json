@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "Assets\\Demo\\Source\\architecture_rules.json": "86ee6e23c0468bf589c863ceddc2fc998af239d091b420504ee6ced6b976abbc",
+    "Assets\\Demo\\Source\\spatial_annotations.json": "bf3e4b80a4d2ee1ec036519ba4307977da8e0e3763007039f2e2bc59a0cef634",
+    "Assets\\Demo\\Source\\town_projection.json": "fc784eaf2ac686152783a9451b2fe9dcf28564e0773589b0db3ad8a94431f4a5",
+    "Assets\\Demo\\Source\\maps.json": "9d7e1ad9d5f1fbb92b1b0a61f9b3ad59b25b7180522b2abe858e10c74e7ca0db",
+    "Tools\\reconstruct_scene.py": "8e7d25a3055582ee8043a4d452df66cff86b993deea7ce281c6bdb6938d7ae98",
+    "Tools\\build_architecture.py": "f6938986ae6ae995fc50c0935b5caf37fd9ea8b49ebf1f748061d1aee5ac749c"
+  },
+  "review": "Visual semantics assigned by Root; no colour-average material classifier or external LLM service is used."
+}

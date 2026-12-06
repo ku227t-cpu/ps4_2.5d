@@ -1,0 +1,2681 @@
+{
+  "schema": "psiv.complete-source-quarters.v1",
+  "grid": [
+    4,
+    4
+  ],
+  "selection": "All remaining nonempty, nonconstant source patches used by scene geometry. Empty void and flat colours are classified separately.",
+  "patches": [
+    {
+      "quarter": 0,
+      "slot": 0,
+      "sha256_pixels": "fec9d04c57432293a7636cd9041e5aaae341924c88e4bed93839c3eb8ce24d1d",
+      "map": 24,
+      "maps": [
+        24,
+        31,
+        33,
+        34,
+        35,
+        40,
+        42
+      ],
+      "name": "complete_window",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "bg",
+        "block": 14,
+        "rect": [
+          224,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "home_window"
+      ],
+      "uses": 20
+    },
+    {
+      "quarter": 0,
+      "slot": 1,
+      "sha256_pixels": "f83fd8514ba1691212778f9e5465f0aa57bb7e0ec4d8ae1ff95f3b8f46f36024",
+      "map": 25,
+      "maps": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "name": "complete_window",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 25,
+        "plane": "bg",
+        "block": 185,
+        "rect": [
+          288,
+          320,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "home_window"
+      ],
+      "uses": 9
+    },
+    {
+      "quarter": 0,
+      "slot": 2,
+      "sha256_pixels": "4960c5002904cfdcd713d2d8bc5e4327b6c6866cb1a4863687da068dd4b361ca",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "name": "house_masonry",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 29,
+        "plane": "bg",
+        "block": 91,
+        "rect": [
+          640,
+          640,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "house_core",
+        "house_flat_roof",
+        "statue_plinth",
+        "town_boundary",
+        "town_boundary_pillar",
+        "well_base"
+      ],
+      "uses": 189
+    },
+    {
+      "quarter": 0,
+      "slot": 3,
+      "sha256_pixels": "a2daa42548e5dcd72a573e98346cf63640db9b5c0053ba1ade93026b9051a2ed",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "name": "roof_stone",
+      "width": 64,
+      "height": 64,
+      "source": {
+        "map": 29,
+        "recipe": "roof_stone"
+      },
+      "kinds": [
+        "curved",
+        "house_core",
+        "house_flat_roof",
+        "town_boundary",
+        "town_boundary_pillar"
+      ],
+      "uses": 119
+    },
+    {
+      "quarter": 0,
+      "slot": 4,
+      "sha256_pixels": "ff268438fc6389bd85be8cd8f921193dd3d896f8724426666b9bba91d060d6da",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "sand_ridge",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "bg",
+        "block": 144,
+        "rect": [
+          320,
+          160,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "sand_ridge"
+      ],
+      "uses": 17
+    },
+    {
+      "quarter": 0,
+      "slot": 5,
+      "sha256_pixels": "9f5622ba02d79d9dd5216d04bc7a1cf7931ee54861d003dae53079a3a11af033",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_19_0",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          608,
+          0,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 14
+    },
+    {
+      "quarter": 0,
+      "slot": 6,
+      "sha256_pixels": "fc5ee69f91998a8a1b7bda2ffc197dffcb202bf362d69c7842c1b60768f251b1",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_18_3",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          576,
+          96,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 12
+    },
+    {
+      "quarter": 0,
+      "slot": 7,
+      "sha256_pixels": "72e43e66c0787673447a9824bcf8636c6539740b217c8c2021e7f80827145e83",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_19_4",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          608,
+          128,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 12
+    },
+    {
+      "quarter": 0,
+      "slot": 8,
+      "sha256_pixels": "31c0e9c3ff5188e9d1e8fc78cbc5afd192dca02d925a8b38c2f92a077cd66fb0",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "name": "door",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "bg",
+        "block": 90,
+        "rect": [
+          512,
+          352,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "house_door"
+      ],
+      "uses": 10
+    },
+    {
+      "quarter": 0,
+      "slot": 9,
+      "sha256_pixels": "c1b7afe1458889233ffc0dbb3598f2773d951d3ef6f9259f58a6e102cbd8b094",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "name": "floor_24_4",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          768,
+          128,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 9
+    },
+    {
+      "quarter": 0,
+      "slot": 10,
+      "sha256_pixels": "a65c5bdc6abe8aed68e6f3425d44b6b88f83c602a741a5778d38734378404cd9",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_17_5",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          160,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 8
+    },
+    {
+      "quarter": 0,
+      "slot": 11,
+      "sha256_pixels": "e1e944858532a1fe58a3ce0296a72ba0115cb671ed985e14238aa34a3c9d1713",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_23_0",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          736,
+          0,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 8
+    },
+    {
+      "quarter": 0,
+      "slot": 12,
+      "sha256_pixels": "edd7074381b55af3a9e3fbe772e21ece1ebee27ffca17f46752ad6ca9bc8dd68",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_18_5",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          576,
+          160,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 7
+    },
+    {
+      "quarter": 0,
+      "slot": 13,
+      "sha256_pixels": "546b861a517da80c665bfa45983c7d6630bbc5b913deaeb97fe2c298eaf56c1a",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "name": "floor_19_12",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          608,
+          384,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 7
+    },
+    {
+      "quarter": 0,
+      "slot": 14,
+      "sha256_pixels": "5fe0fd21fd1663b5586adc325aca7b25d38478942ad141e6f26a82047529b4b2",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "name": "floor_15_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 6
+    },
+    {
+      "quarter": 0,
+      "slot": 15,
+      "sha256_pixels": "ada77a15e9fc82dfe635ec2bb88da5ec6ccfed2f126043ea474089b23e00a8d6",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "clay_pot_150",
+      "width": 16,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "bg",
+        "block": 150,
+        "rect": [
+          640,
+          352,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "clay_pot"
+      ],
+      "uses": 5
+    },
+    {
+      "quarter": 1,
+      "slot": 0,
+      "sha256_pixels": "f999c197a2db6f2d3e5217c175a873d321bac9fc0a07cd7a8ce2c6ee7ff52163",
+      "map": 29,
+      "maps": [
+        29,
+        36
+      ],
+      "name": "floor_18_1",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          576,
+          32,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 5
+    },
+    {
+      "quarter": 1,
+      "slot": 1,
+      "sha256_pixels": "91bea8b2a9c594ed1566b9469535007e2036772aef9344c1708aa53255a258f2",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_16_27",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          512,
+          864,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 4
+    },
+    {
+      "quarter": 1,
+      "slot": 2,
+      "sha256_pixels": "79727f76c4b72dc4e195eab4d9ba9a4e956e3c36f29e665b301d9bae3449ae59",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "floor_15_7",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          224,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 1,
+      "slot": 3,
+      "sha256_pixels": "fcade4ce967e344b6b47994e7cd38138062319969507614cd5ba5263283cee5d",
+      "map": 29,
+      "maps": [
+        29
+      ],
+      "name": "native_well",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 29,
+        "plane": "bg",
+        "block": 146,
+        "rect": [
+          704,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "well_front"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 1,
+      "slot": 4,
+      "sha256_pixels": "38e4a559ee69566acecb9a2dff6a9390fac59ec59a98e96c130da2b577a83397",
+      "map": 31,
+      "maps": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        39,
+        40
+      ],
+      "name": "floor_7_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          224,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 46
+    },
+    {
+      "quarter": 1,
+      "slot": 5,
+      "sha256_pixels": "03091fa2c344fa5e8a569463acc8e9cd5fb266ad6838d0697a5b32e486b31cd3",
+      "map": 31,
+      "maps": [
+        31,
+        33,
+        34,
+        35,
+        39
+      ],
+      "name": "floor_14_8",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          256,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 26
+    },
+    {
+      "quarter": 1,
+      "slot": 6,
+      "sha256_pixels": "77fddae51dafa50a1cdfd5bf7cd2b83e1d2e6bebedafe620564001f2d321473e",
+      "map": 31,
+      "maps": [
+        31,
+        33,
+        35,
+        39
+      ],
+      "name": "floor_13_11",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          352,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 12
+    },
+    {
+      "quarter": 1,
+      "slot": 7,
+      "sha256_pixels": "3355e37bb783bb507c115202dc16e343323b6eaeafa65bda4601403d80a7e337",
+      "map": 31,
+      "maps": [
+        31,
+        37,
+        38,
+        39
+      ],
+      "name": "floor_12_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          384,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 8
+    },
+    {
+      "quarter": 1,
+      "slot": 8,
+      "sha256_pixels": "a939a6690a6f1e4da51ac85484ffae3e3f517b12cb069d35bf69ed1009754c1a",
+      "map": 31,
+      "maps": [
+        31,
+        38
+      ],
+      "name": "floor_17_14",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 6
+    },
+    {
+      "quarter": 1,
+      "slot": 9,
+      "sha256_pixels": "08745210629fb3f67744b3b52e338faad89e5be13e5f0d17fedbbbe0a8be73fc",
+      "map": 31,
+      "maps": [
+        31,
+        38
+      ],
+      "name": "floor_14_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 4
+    },
+    {
+      "quarter": 1,
+      "slot": 10,
+      "sha256_pixels": "e90ab271112e55c7a023b1dabceeea67880a77d41f310128434faaf2f2185d95",
+      "map": 31,
+      "maps": [
+        31,
+        38
+      ],
+      "name": "floor_14_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 1,
+      "slot": 11,
+      "sha256_pixels": "d26a7a367724cff8b358fde941142d8f963c82e770a28c882573ab39851b19b6",
+      "map": 31,
+      "maps": [
+        31,
+        38
+      ],
+      "name": "floor_14_14",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 1,
+      "slot": 12,
+      "sha256_pixels": "b0d90abd2fa29f0cbec1ae24b9544369f9d7acf9aac912d9a5690dc408f1ea39",
+      "map": 31,
+      "maps": [
+        31,
+        35
+      ],
+      "name": "floor_15_17",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          544,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 1,
+      "slot": 13,
+      "sha256_pixels": "9c287aead13f1b7b608b389edd54f64d970e56c7012db26eb1e3f18409468b3b",
+      "map": 31,
+      "maps": [
+        31,
+        38
+      ],
+      "name": "floor_17_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 1,
+      "slot": 14,
+      "sha256_pixels": "bc0863baad40e303df8dc47e5ffbcacf5e4a9121ecc616cbfe6be8d5b73a1703",
+      "map": 31,
+      "maps": [
+        31,
+        38
+      ],
+      "name": "floor_17_16",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 31,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          512,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 1,
+      "slot": 15,
+      "sha256_pixels": "88e321f7fc44ecb4f2029d698a91d53c4d68685bc90ad1d72c86734b859adaa9",
+      "map": 32,
+      "maps": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "name": "floor_11_20",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 32,
+        "plane": "clean_bg",
+        "rect": [
+          352,
+          640,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 20
+    },
+    {
+      "quarter": 2,
+      "slot": 0,
+      "sha256_pixels": "c76482eab5f763a117febfa95439e9d503c7f46c3c8055eb36ac1546c0c4abce",
+      "map": 32,
+      "maps": [
+        32,
+        34,
+        40
+      ],
+      "name": "floor_10_8",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 32,
+        "plane": "clean_bg",
+        "rect": [
+          320,
+          256,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 17
+    },
+    {
+      "quarter": 2,
+      "slot": 1,
+      "sha256_pixels": "4d4650cad8d70130a85df4b449abb425960b9457b83bf1709abf1fb015d97a2d",
+      "map": 32,
+      "maps": [
+        32,
+        33,
+        34
+      ],
+      "name": "floor_8_19",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 32,
+        "plane": "clean_bg",
+        "rect": [
+          256,
+          608,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 14
+    },
+    {
+      "quarter": 2,
+      "slot": 2,
+      "sha256_pixels": "f5d567876b9d38ff21c3a44e483ec238c4f07053cd79ae80f92f0e2490f6a882",
+      "map": 32,
+      "maps": [
+        32,
+        34,
+        35,
+        42
+      ],
+      "name": "floor_14_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 32,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 5
+    },
+    {
+      "quarter": 2,
+      "slot": 3,
+      "sha256_pixels": "9382b7249f8657f2c2d9c415a2ae373f2e3844601e827736ee7b4c61d4a360f8",
+      "map": 33,
+      "maps": [
+        33,
+        40
+      ],
+      "name": "floor_13_6",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 33,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 4
+    },
+    {
+      "quarter": 2,
+      "slot": 4,
+      "sha256_pixels": "3ad68b8e38836d8f35484f5352707fa23749fef29df2cd49b9e918454e58e905",
+      "map": 33,
+      "maps": [
+        33
+      ],
+      "name": "floor_17_11",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 33,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          352,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 2,
+      "slot": 5,
+      "sha256_pixels": "24f5b753b43e7bdb35f564b57b9befdcc2bd9790562ca26bfa1fc8f68021d982",
+      "map": 34,
+      "maps": [
+        34,
+        42
+      ],
+      "name": "floor_13_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 34,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 2,
+      "slot": 6,
+      "sha256_pixels": "49046317cbc86e35f5e8cb953e2809993977b5cb4f301b0faf01a74c47243990",
+      "map": 35,
+      "maps": [
+        35,
+        40,
+        42
+      ],
+      "name": "floor_14_18",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 35,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          576,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 3
+    },
+    {
+      "quarter": 2,
+      "slot": 7,
+      "sha256_pixels": "2f568adc3bc9f94272c4f4f0d01f926589e4e4d41be7084a567a488f53f1ef9e",
+      "map": 35,
+      "maps": [
+        35,
+        40,
+        42
+      ],
+      "name": "floor_23_18",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 35,
+        "plane": "clean_bg",
+        "rect": [
+          736,
+          576,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 3
+    },
+    {
+      "quarter": 2,
+      "slot": 8,
+      "sha256_pixels": "290ea56f61ab4886f57917ca002acee6d82542449a070bbe8d8ec8eb28d88ba2",
+      "map": 35,
+      "maps": [
+        35,
+        40
+      ],
+      "name": "floor_2_10",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 35,
+        "plane": "clean_bg",
+        "rect": [
+          64,
+          320,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 3
+    },
+    {
+      "quarter": 2,
+      "slot": 9,
+      "sha256_pixels": "74b766ed4788dc0ff123c0f8aed98823ef1b8a1f24d43536c33346648ed5f878",
+      "map": 35,
+      "maps": [
+        35
+      ],
+      "name": "floor_9_20",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 35,
+        "plane": "clean_bg",
+        "rect": [
+          288,
+          640,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 2,
+      "slot": 10,
+      "sha256_pixels": "3ee3308c52bf9d2512d31d08e6b9c2f98861e7c6faa5dca2e33806a974417e73",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "cliff",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "bg",
+        "block": 142,
+        "rect": [
+          0,
+          0,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground",
+        "north_cliff"
+      ],
+      "uses": 192
+    },
+    {
+      "quarter": 2,
+      "slot": 11,
+      "sha256_pixels": "bb11c59b82dc2b8826cbf9f4ed29a8440183507ff67caf617a295985348ea6c8",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_6_6",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          192,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 27
+    },
+    {
+      "quarter": 2,
+      "slot": 12,
+      "sha256_pixels": "35b8927f0ae9e0e54d46c435d4ff6d79fa34dd04c09f283fc4e625a018ab98b7",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_0_8",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          0,
+          256,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 22
+    },
+    {
+      "quarter": 2,
+      "slot": 13,
+      "sha256_pixels": "f85433f14447a82c0d1defe443050e55c5e181adccd8b99edbd8fb869ca085b6",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_0_6",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          0,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 18
+    },
+    {
+      "quarter": 2,
+      "slot": 14,
+      "sha256_pixels": "b054792b4377a4038e7e3ebfc9bc2b5c3b9ba2cd7b647657a82dd335cef6a880",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_7_7",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          224,
+          224,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 10
+    },
+    {
+      "quarter": 2,
+      "slot": 15,
+      "sha256_pixels": "b21b5a0207ed8f6b0a165a6dec750337a33897771d061855c535ac537442f93e",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_6_9",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          192,
+          288,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 7
+    },
+    {
+      "quarter": 3,
+      "slot": 0,
+      "sha256_pixels": "75290dbdb0b264ee0ee4e15b0feb91de745d17d621f60cec32bc517cb8639f34",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_5_7",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          160,
+          224,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 6
+    },
+    {
+      "quarter": 3,
+      "slot": 1,
+      "sha256_pixels": "778548fb12af2c120c74ac1354398daab5a0cc064916555c86aee344916714c6",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_6_7",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          192,
+          224,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 6
+    },
+    {
+      "quarter": 3,
+      "slot": 2,
+      "sha256_pixels": "bf5196f2589c0acfc54eb4bd6c40e04e6d3c19f782f65e068544e32bdfa61bab",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_15_6",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 4
+    },
+    {
+      "quarter": 3,
+      "slot": 3,
+      "sha256_pixels": "6b8ee6c982ec129fd725ee1950d2be0d2bc466c72597f28f3e0cf1a118273e63",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_23_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          736,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 3
+    },
+    {
+      "quarter": 3,
+      "slot": 4,
+      "sha256_pixels": "3c8a48629e48221baec53e38e555e9362387800b8ed0163ac3eabdf185ba4dab",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_6_20",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          192,
+          640,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 3
+    },
+    {
+      "quarter": 3,
+      "slot": 5,
+      "sha256_pixels": "d53c77c7887fe34264d409303441c5b6f0916d1067fae6ff7529255ae639efc9",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_10_14",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          320,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 6,
+      "sha256_pixels": "2aadd52bcdd6063327d1e55341a0ad42bbab6f09fb17a91a360db6103f73f2fc",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_10_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          320,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 7,
+      "sha256_pixels": "946b3fcb77f49bbebaaf439f98ecd7571b443aa6f11f23fa6527823dc1592b56",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_14_12",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          384,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 8,
+      "sha256_pixels": "a9a505cb987fa1813307341a6ab357e54ace2b522f59190dc58f4f80b11f91f6",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_14_20",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          640,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 9,
+      "sha256_pixels": "4e9e5eb4af6b46b85b8ac9e63e90841df012326d0739670d5dbbe5ba71bebdc9",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_14_6",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 10,
+      "sha256_pixels": "eefc06d741260e859d1ce129e8f31bbe5be415e432621bdb87b534d87bf8877c",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_16_20",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          512,
+          640,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 11,
+      "sha256_pixels": "138fb3dc1cd62c4dc984e50bab5b41f97144533e05ce595b361e7875577e80f1",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_17_11",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          352,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 12,
+      "sha256_pixels": "a1ba4a8940eaf3f47772ab7e6aab2761225108dab8e45a8df33dab7026a14b06",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_9_9",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          288,
+          288,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 13,
+      "sha256_pixels": "4a3f1d79a0ae511ee716305bf956b1a5315b1ad0954202e2d65f27b1138676b9",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "statue",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "bg",
+        "block": 174,
+        "rect": [
+          512,
+          384,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "statue_front"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 14,
+      "sha256_pixels": "622790f6753e4b1d9807c960dd0132d3434fcbf4c71df6d48a9f9e06c4d5be88",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "valley_entrance",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "bg",
+        "block": 147,
+        "rect": [
+          480,
+          160,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground",
+        "valley_entrance"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 3,
+      "slot": 15,
+      "sha256_pixels": "cce99ad3c9d314c26d5b40c0d6d17638d5cd29498f539fe7c4cf7f7ab24513fc",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_10_8",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          320,
+          256,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 0,
+      "sha256_pixels": "383bf5177b2b98b7398d7442f4995e1b0efc08fd55beb57f0f56b09b4262b5b3",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_11_6",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          352,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 1,
+      "sha256_pixels": "64e0c4e58666e5b26b356870698931bd5fd2db0428cb74ab7504ccb6e58ba96e",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_14_4",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          128,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 2,
+      "sha256_pixels": "c08866c0f2a6d8b52ba3f5843b3e966d6f6091da9bc77c639453a237af1c7861",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_14_5",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          160,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 3,
+      "sha256_pixels": "4527b8f024f6d91579c97aabb9c137de6232959f1c90f4aa162837bcbbb63fd2",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_15_4",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          128,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 4,
+      "sha256_pixels": "9fa2503a32d5c8dfdc89d4b1404ff3dfe8499f281d1419687d53b06c3d2efe63",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_16_4",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          512,
+          128,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 5,
+      "sha256_pixels": "6b7c4c583d6045fa258697759ffd0dab4eacf0cb705d873a18d870ca72a7d249",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_16_5",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          512,
+          160,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 6,
+      "sha256_pixels": "5ee40127d5fb09fe20aa76ceeb08a6c13da1c2368fbf8a2f0218172bd187dfdc",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_5_6",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          160,
+          192,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 7,
+      "sha256_pixels": "e0c25080c93d5c9d740f38d6d8f5427d5f67d34e547c8c4361d843604bbf3798",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_6_19",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          192,
+          608,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 8,
+      "sha256_pixels": "e258e8f5fcfec2b6d55b44d55c80c96291d2f5353a7835acbd6fa2424a0c6521",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_7_17",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          224,
+          544,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 9,
+      "sha256_pixels": "481648fbb3a9a414cc34a6491493329c2a8a7949cf2cd1b4440c62ec48e015dc",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "floor_8_9",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "clean_bg",
+        "rect": [
+          256,
+          288,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 10,
+      "sha256_pixels": "13b87ee4d8e0b582b9bff45372d247fb68bbbb09331b0966297fc81b55973ebc",
+      "map": 36,
+      "maps": [
+        36
+      ],
+      "name": "statue",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 36,
+        "plane": "bg",
+        "block": 166,
+        "rect": [
+          480,
+          672,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "statue_front"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 11,
+      "sha256_pixels": "a4b4ad1dda6e52f7b472da6dc3e906543620ce28a76f772ec6c8b6e52dc0f1a0",
+      "map": 37,
+      "maps": [
+        37,
+        40
+      ],
+      "name": "floor_19_11",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 37,
+        "plane": "clean_bg",
+        "rect": [
+          608,
+          352,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 46
+    },
+    {
+      "quarter": 4,
+      "slot": 12,
+      "sha256_pixels": "a3d26c65f8513319b386754540c064914caba08863e41cd3f6abbc5290ae06e9",
+      "map": 37,
+      "maps": [
+        37,
+        38,
+        39
+      ],
+      "name": "floor_16_8",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 37,
+        "plane": "clean_bg",
+        "rect": [
+          512,
+          256,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 11
+    },
+    {
+      "quarter": 4,
+      "slot": 13,
+      "sha256_pixels": "6d1e2c18083613e7b6dffde954781119ce0003a2a5167c454bd9e5dd95f54a99",
+      "map": 37,
+      "maps": [
+        37,
+        40
+      ],
+      "name": "floor_17_17",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 37,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          544,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 2
+    },
+    {
+      "quarter": 4,
+      "slot": 14,
+      "sha256_pixels": "4e749fda79818a99bbae8a95f6370ace49f283839cf5dc38cf23ac0d60054dd5",
+      "map": 37,
+      "maps": [
+        37
+      ],
+      "name": "floor_15_11",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 37,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          352,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 4,
+      "slot": 15,
+      "sha256_pixels": "fa2a9737df93667b0244fb891730be56a25ff3634681288021daa64f7829e385",
+      "map": 37,
+      "maps": [
+        37
+      ],
+      "name": "floor_15_12",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 37,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          384,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 0,
+      "sha256_pixels": "a8f450e15c3f47f3f8019bd36d37c2e86f2088ac7798e39973787dac68058dd1",
+      "map": 38,
+      "maps": [
+        38
+      ],
+      "name": "floor_14_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 38,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 4
+    },
+    {
+      "quarter": 5,
+      "slot": 1,
+      "sha256_pixels": "a425eeb1843ecc8908c12e8832197d7ea175732f86aaf05904df9bd576d53b45",
+      "map": 38,
+      "maps": [
+        38
+      ],
+      "name": "floor_11_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 38,
+        "plane": "clean_bg",
+        "rect": [
+          352,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 2,
+      "sha256_pixels": "f07eb86eddd45a4674072c182c2c07a24a195e0ce3cc2e01cd3b03945a654133",
+      "map": 38,
+      "maps": [
+        38
+      ],
+      "name": "floor_12_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 38,
+        "plane": "clean_bg",
+        "rect": [
+          384,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 3,
+      "sha256_pixels": "35714cc6577bafadf0108a6c5a09a590673052a4a77efd20ecc351fb00035540",
+      "map": 38,
+      "maps": [
+        38
+      ],
+      "name": "floor_14_14",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 38,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 4,
+      "sha256_pixels": "2a82f90b7c9dabf758e217ccc69f42cfc1700a2d472727ba11b6a5cfcd8093c7",
+      "map": 40,
+      "maps": [
+        40
+      ],
+      "name": "foundation",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 40,
+        "plane": "bg",
+        "block": 9,
+        "rect": [
+          544,
+          328,
+          16,
+          16
+        ]
+      },
+      "kinds": [
+        "stairs_down"
+      ],
+      "uses": 12
+    },
+    {
+      "quarter": 5,
+      "slot": 5,
+      "sha256_pixels": "df64da636e15d078246a2f5c7ffb6f67bc74446d0b63521b0eca7e3aa0471adf",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "brick",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "bg",
+        "block": 10,
+        "rect": [
+          480,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "wall"
+      ],
+      "uses": 1640
+    },
+    {
+      "quarter": 5,
+      "slot": 6,
+      "sha256_pixels": "1055c07586c0d2a67a13af78675f09fc2bb2c28172ca40eca653a8c45db8b235",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "cap",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 41,
+        "plane": "bg",
+        "block": 10,
+        "rect": [
+          480,
+          464,
+          32,
+          16
+        ]
+      },
+      "kinds": [
+        "stairs_up",
+        "wall"
+      ],
+      "uses": 826
+    },
+    {
+      "quarter": 5,
+      "slot": 7,
+      "sha256_pixels": "964531a4eb3db11621f988a8bd7f7271648e8ddbeff55ec03f7dc81a29683c41",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "floor_13_14",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 27
+    },
+    {
+      "quarter": 5,
+      "slot": 8,
+      "sha256_pixels": "25e3814e24c2b0c21a94ee6bff66eb12250883c9a4521e4e96a451287ec5e95a",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "foundation",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 41,
+        "plane": "bg",
+        "block": 10,
+        "rect": [
+          480,
+          456,
+          16,
+          16
+        ]
+      },
+      "kinds": [
+        "stairs_up"
+      ],
+      "uses": 12
+    },
+    {
+      "quarter": 5,
+      "slot": 9,
+      "sha256_pixels": "7fc6f554388a561bb292e5fd867013095403b844232d276454badf3ddae5e12b",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "floor_14_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 3
+    },
+    {
+      "quarter": 5,
+      "slot": 10,
+      "sha256_pixels": "d7fffe063f81995e6a9b9eed8166559169f499cc987da5fb367b507405ff578f",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "floor_13_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 11,
+      "sha256_pixels": "b4e7ac5cab60c575b4e8ac22af37f7f4421fe7e24f8e1fee02f8bcdaae362456",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "floor_14_14",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 12,
+      "sha256_pixels": "11495bc626cdd6b02c77072f4eeb6acc047157d9a7390e2b7558c7ee1261a262",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "floor_14_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          448,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 13,
+      "sha256_pixels": "cb5625b7413fa0bb9a376f7acd64246b5e44ab6175f6e2b54fadb4f3127be893",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "floor_17_13",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          416,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 14,
+      "sha256_pixels": "4f70e0980716df921862fb992f073d3b9af0c72104c8e4202679b8e03129eac2",
+      "map": 41,
+      "maps": [
+        41
+      ],
+      "name": "floor_17_16",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          512,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 5,
+      "slot": 15,
+      "sha256_pixels": "bb35405e02bbecbe3fe3e6cff2b91dd2ed0446cbbfb786511c4b3927581f4889",
+      "map": 42,
+      "maps": [
+        42
+      ],
+      "name": "floor_13_14",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 42,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          448,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 6,
+      "slot": 0,
+      "sha256_pixels": "bdd980e64662a4495285469b625d8c32763dc381c89f47f432d13fa00f478956",
+      "map": 42,
+      "maps": [
+        42
+      ],
+      "name": "floor_15_15",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 42,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          480,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    },
+    {
+      "quarter": 6,
+      "slot": 1,
+      "sha256_pixels": "238258162edfc68185e26c9e7027405194d1f1553af25cf06f070d809bb7d7fe",
+      "map": 42,
+      "maps": [
+        42
+      ],
+      "name": "floor_15_16",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 42,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          512,
+          32,
+          32
+        ]
+      },
+      "kinds": [
+        "ground"
+      ],
+      "uses": 1
+    }
+  ],
+  "flatColours": [
+    {
+      "name": "floor_13_19",
+      "x": 960,
+      "y": 0,
+      "width": 32,
+      "height": 32,
+      "hdAtlas": 0,
+      "hdTile": 0,
+      "hdRect": {},
+      "source": {
+        "map": 41,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          608,
+          32,
+          32
+        ]
+      },
+      "hdSource": {},
+      "pixelSha256": "b095d97f5188ee8a5eef52a3738de5b49557850f03a7232428df33ac222d07df",
+      "empty": false,
+      "opaque": true,
+      "map": 41,
+      "rgba": [
+        0,
+        0,
+        0,
+        255
+      ]
+    }
+  ],
+  "outputs": [
+    "HD/ExtensionQuarters/quarter_0_hd.png",
+    "HD/ExtensionQuarters/quarter_1_hd.png",
+    "HD/ExtensionQuarters/quarter_2_hd.png",
+    "HD/ExtensionQuarters/quarter_3_hd.png",
+    "HD/ExtensionQuarters/quarter_4_hd.png",
+    "HD/ExtensionQuarters/quarter_5_hd.png",
+    "HD/ExtensionQuarters/quarter_6_hd.png"
+  ]
+}

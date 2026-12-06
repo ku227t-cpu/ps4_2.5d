@@ -1,0 +1,911 @@
+{
+  "schema": "psiv.source-quarters.v1",
+  "grid": [
+    4,
+    4
+  ],
+  "patches": [
+    {
+      "quarter": 0,
+      "slot": 0,
+      "map": 16,
+      "plane": "bg",
+      "block": 1,
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "sha256_pixels": "f9380769af92da06272e8d6d9f820249c0ea3b25e78201a31d4ce19026928864"
+    },
+    {
+      "quarter": 0,
+      "slot": 1,
+      "map": 16,
+      "plane": "bg",
+      "block": 8,
+      "rect": [
+        544,
+        768,
+        32,
+        32
+      ],
+      "sha256_pixels": "4002fa2dd76a5c83f157c98b8c53604d6a461daabedec3fa8fad6679186fc4ff"
+    },
+    {
+      "quarter": 0,
+      "slot": 2,
+      "map": 16,
+      "plane": "bg",
+      "block": 11,
+      "rect": [
+        480,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "63092779623179d4f0771411bf4a9c35bb7ec55929727968a26467b8a9cc0799"
+    },
+    {
+      "quarter": 0,
+      "slot": 3,
+      "map": 16,
+      "plane": "bg",
+      "block": 12,
+      "rect": [
+        320,
+        352,
+        32,
+        32
+      ],
+      "sha256_pixels": "f95e02a6c95672fb0e92bdf1307031fa6ba67bd54486318cdc6bbd32ebf96f8f"
+    },
+    {
+      "quarter": 0,
+      "slot": 4,
+      "map": 16,
+      "plane": "bg",
+      "block": 13,
+      "rect": [
+        352,
+        352,
+        32,
+        32
+      ],
+      "sha256_pixels": "bc548218fd3df89be2ec1203254063403d8e6c6a666217587d2d68e28713601f"
+    },
+    {
+      "quarter": 0,
+      "slot": 5,
+      "map": 16,
+      "plane": "bg",
+      "block": 14,
+      "rect": [
+        320,
+        576,
+        32,
+        32
+      ],
+      "sha256_pixels": "8090d6249dcad652656ec4739447391edf7aab2e81f406a59993137ee8b75afa"
+    },
+    {
+      "quarter": 0,
+      "slot": 6,
+      "map": 16,
+      "plane": "bg",
+      "block": 88,
+      "rect": [
+        384,
+        352,
+        32,
+        32
+      ],
+      "sha256_pixels": "44ca380b7926f4a8becc52892a356c5f92323fcb2f4d453ec780a3b1c72ffd5f"
+    },
+    {
+      "quarter": 0,
+      "slot": 7,
+      "map": 16,
+      "plane": "bg",
+      "block": 131,
+      "rect": [
+        256,
+        256,
+        32,
+        32
+      ],
+      "sha256_pixels": "fb78291205fd67977544c803e26ce16e5d833059cc776f02f6d087097b06ca51"
+    },
+    {
+      "quarter": 0,
+      "slot": 8,
+      "map": 16,
+      "plane": "bg",
+      "block": 136,
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "sha256_pixels": "a64503729649bbc53cce1cee92296fdee7ae155dfb59b2e0ab5b1abeed1f9153"
+    },
+    {
+      "quarter": 0,
+      "slot": 9,
+      "map": 16,
+      "plane": "bg",
+      "block": 142,
+      "rect": [
+        288,
+        0,
+        32,
+        32
+      ],
+      "sha256_pixels": "c780cd74ae54e4e0ddf5e9a64cd6f082a26743a8d61a6ce41a90d108a2afed06"
+    },
+    {
+      "quarter": 0,
+      "slot": 10,
+      "map": 16,
+      "plane": "bg",
+      "block": 143,
+      "rect": [
+        448,
+        32,
+        32,
+        32
+      ],
+      "sha256_pixels": "1dadbd4dac84a49a9ebcd3861389fc96afe3bee86153bb671680a7dbccd64600"
+    },
+    {
+      "quarter": 0,
+      "slot": 11,
+      "map": 16,
+      "plane": "bg",
+      "block": 152,
+      "rect": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "sha256_pixels": "4b7c785f3e22b3038cb65d1e8476958cdc9bf4d1a61c26b8fabf55b9fda961f8"
+    },
+    {
+      "quarter": 0,
+      "slot": 12,
+      "map": 16,
+      "plane": "bg",
+      "block": 153,
+      "rect": [
+        224,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "565307e776c50fa5eea4d7b573f51b4597586d54d4dd04541361e52ed155f054"
+    },
+    {
+      "quarter": 0,
+      "slot": 13,
+      "map": 16,
+      "plane": "bg",
+      "block": 169,
+      "rect": [
+        416,
+        0,
+        32,
+        32
+      ],
+      "sha256_pixels": "5cb44fabfc96bfc66ed4ff72819b08b3abaa455abebc5429da328ddac094cf75"
+    },
+    {
+      "quarter": 0,
+      "slot": 14,
+      "map": 19,
+      "plane": "bg",
+      "block": 165,
+      "rect": [
+        416,
+        288,
+        32,
+        32
+      ],
+      "sha256_pixels": "e30bdf968252b00b8d806763355eb379c0b9f610f22bc0b43f59a2efe2755dcd"
+    },
+    {
+      "quarter": 0,
+      "slot": 15,
+      "map": 17,
+      "plane": "bg",
+      "block": 1,
+      "rect": [
+        224,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "12df2b9f3e63eea71b9fce7d38180d14096a3ca70173493f2b9993f186e3a93a"
+    },
+    {
+      "quarter": 1,
+      "slot": 0,
+      "map": 17,
+      "plane": "bg",
+      "block": 62,
+      "rect": [
+        640,
+        96,
+        32,
+        32
+      ],
+      "sha256_pixels": "18cbdf9a77a2052495520ac4aebf60b9fd46634e720215d9805e09bd065a21f5"
+    },
+    {
+      "quarter": 1,
+      "slot": 1,
+      "map": 17,
+      "plane": "bg",
+      "block": 64,
+      "rect": [
+        704,
+        96,
+        32,
+        32
+      ],
+      "sha256_pixels": "67433c676451e239cebd53bdb7211734af645a65bf2eb39a4b157a067a477df2"
+    },
+    {
+      "quarter": 1,
+      "slot": 2,
+      "map": 17,
+      "plane": "bg",
+      "block": 69,
+      "rect": [
+        320,
+        96,
+        32,
+        32
+      ],
+      "sha256_pixels": "9d194ce3b9865e26484be6e4da947f703fbb375f5b805c1f0f9f51b99ff1a7e6"
+    },
+    {
+      "quarter": 1,
+      "slot": 3,
+      "map": 17,
+      "plane": "bg",
+      "block": 73,
+      "rect": [
+        224,
+        96,
+        32,
+        32
+      ],
+      "sha256_pixels": "9319f87270681d0731a411f8401096fecc8c1ff995cb2705b727b3ca30c80ca0"
+    },
+    {
+      "quarter": 1,
+      "slot": 4,
+      "map": 17,
+      "plane": "bg",
+      "block": 74,
+      "rect": [
+        352,
+        96,
+        32,
+        32
+      ],
+      "sha256_pixels": "8903b9e762e59e494127317715e05cf6054b2090591311e5684fb0814590d93f"
+    },
+    {
+      "quarter": 1,
+      "slot": 5,
+      "map": 17,
+      "plane": "bg",
+      "block": 81,
+      "rect": [
+        768,
+        160,
+        32,
+        32
+      ],
+      "sha256_pixels": "ce850f5dc648c5dcc00548d60874777f4c0f4a4af275fce970383b509e299827"
+    },
+    {
+      "quarter": 1,
+      "slot": 6,
+      "map": 17,
+      "plane": "bg",
+      "block": 82,
+      "rect": [
+        640,
+        160,
+        32,
+        32
+      ],
+      "sha256_pixels": "4db3ac02f55fdfda3c7811ea98e0051fc0121530a071c3282f34d45d55fea8ee"
+    },
+    {
+      "quarter": 1,
+      "slot": 7,
+      "map": 17,
+      "plane": "bg",
+      "block": 84,
+      "rect": [
+        640,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "ed78b6bb5167f5018983065f14e12d66516744cfc253b5e2092ec439815d41a7"
+    },
+    {
+      "quarter": 1,
+      "slot": 8,
+      "map": 17,
+      "plane": "bg",
+      "block": 85,
+      "rect": [
+        384,
+        160,
+        32,
+        32
+      ],
+      "sha256_pixels": "ffe6a45f7b574b9c5a9d412d486b9eb3879b62e75423d6f0b92b0ab3457b4831"
+    },
+    {
+      "quarter": 1,
+      "slot": 9,
+      "map": 17,
+      "plane": "bg",
+      "block": 88,
+      "rect": [
+        768,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "d3229d71d01be0ab758cbd64e907248ba9df5ea8269715ab6f16122601cd62a1"
+    },
+    {
+      "quarter": 1,
+      "slot": 10,
+      "map": 17,
+      "plane": "bg",
+      "block": 90,
+      "rect": [
+        768,
+        288,
+        32,
+        32
+      ],
+      "sha256_pixels": "6892607b8de52bd20f6afa8256cad083013776dc947c67452d968d6f4d29c8a1"
+    },
+    {
+      "quarter": 1,
+      "slot": 11,
+      "map": 17,
+      "plane": "bg",
+      "block": 95,
+      "rect": [
+        352,
+        160,
+        32,
+        32
+      ],
+      "sha256_pixels": "48e2b430d260c7628f025846a8d0cf67e7c8bb3205f61a70f2c63dbbfbca1a45"
+    },
+    {
+      "quarter": 1,
+      "slot": 12,
+      "map": 17,
+      "plane": "bg",
+      "block": 126,
+      "rect": [
+        288,
+        96,
+        32,
+        32
+      ],
+      "sha256_pixels": "22586fa5acbf4dc4ec7a5a7a176b667162c43112828037c7f2f394f9aa96cbfc"
+    },
+    {
+      "quarter": 1,
+      "slot": 13,
+      "map": 20,
+      "plane": "bg",
+      "block": 98,
+      "rect": [
+        224,
+        224,
+        32,
+        32
+      ],
+      "sha256_pixels": "c3ce50c3e5f2e5484a363efdaa2e7ad811b11282340750e0a212acfc21fb23b6"
+    },
+    {
+      "quarter": 1,
+      "slot": 14,
+      "map": 20,
+      "plane": "bg",
+      "block": 99,
+      "rect": [
+        256,
+        224,
+        32,
+        32
+      ],
+      "sha256_pixels": "0c7e1472c4a9371cd095e4edec3ae2e0c3ce4bdb708fc32632885e18c32906ac"
+    },
+    {
+      "quarter": 1,
+      "slot": 15,
+      "map": 20,
+      "plane": "bg",
+      "block": 96,
+      "rect": [
+        224,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "a605dbeb72ab28097dbb37c32b7cdc69eff2b910ab0c8394ecc5fd6df0bf7d67"
+    },
+    {
+      "quarter": 2,
+      "slot": 0,
+      "map": 16,
+      "plane": "bg",
+      "block": 64,
+      "rect": [
+        320,
+        288,
+        32,
+        32
+      ],
+      "sha256_pixels": "8c30ce961c6cd89a8fdfaf0548a4c0be1a3e06faa20382d2ef45a3a9795b7131"
+    },
+    {
+      "quarter": 2,
+      "slot": 1,
+      "map": 16,
+      "plane": "bg",
+      "block": 65,
+      "rect": [
+        352,
+        288,
+        32,
+        32
+      ],
+      "sha256_pixels": "9d5ceb1e1554a8f21e1ef21b39ff6c653d23f99faff96a03ff89b7fe07868b1a"
+    },
+    {
+      "quarter": 2,
+      "slot": 2,
+      "map": 16,
+      "plane": "bg",
+      "block": 70,
+      "rect": [
+        256,
+        448,
+        32,
+        32
+      ],
+      "sha256_pixels": "e3a394ab9c693db8ec16d9fc9c2b976602a0e7f33a72479e615a89173ad0430a"
+    },
+    {
+      "quarter": 2,
+      "slot": 3,
+      "map": 16,
+      "plane": "bg",
+      "block": 71,
+      "rect": [
+        288,
+        448,
+        32,
+        32
+      ],
+      "sha256_pixels": "e40b5868dde2070f16c1e83f879b97cf176c0d9e6684c284a0cf7494da23c51f"
+    },
+    {
+      "quarter": 2,
+      "slot": 4,
+      "map": 16,
+      "plane": "bg",
+      "block": 66,
+      "rect": [
+        256,
+        352,
+        32,
+        32
+      ],
+      "sha256_pixels": "2107954f8cb66c8aa47ead86015d5b309ceefb68f0d0dfc9694a8150260bd87a"
+    },
+    {
+      "quarter": 2,
+      "slot": 5,
+      "map": 16,
+      "plane": "bg",
+      "block": 67,
+      "rect": [
+        288,
+        352,
+        32,
+        32
+      ],
+      "sha256_pixels": "276acf7d1c0c9779681c4fa9f9e5f6330cc4e8a8537123c2ecea156477093320"
+    },
+    {
+      "quarter": 2,
+      "slot": 6,
+      "map": 16,
+      "plane": "bg",
+      "block": 111,
+      "rect": [
+        608,
+        288,
+        32,
+        32
+      ],
+      "sha256_pixels": "b49983d1d5c7c85eed9818edbc2babc02d748c2039e405d95ecb5df37a4741bc"
+    },
+    {
+      "quarter": 2,
+      "slot": 7,
+      "map": 16,
+      "plane": "bg",
+      "block": 141,
+      "rect": [
+        672,
+        288,
+        32,
+        32
+      ],
+      "sha256_pixels": "d16c26949b9ecef86588aa8665cf523c984a076314db7c3ece5ebb25c6ec64d8"
+    },
+    {
+      "quarter": 2,
+      "slot": 8,
+      "map": 16,
+      "plane": "bg",
+      "block": 113,
+      "rect": [
+        576,
+        608,
+        32,
+        32
+      ],
+      "sha256_pixels": "b7da3f5d5cc6e0664728462e9567704262bb78da18aa33df4393bbc385d08375"
+    },
+    {
+      "quarter": 2,
+      "slot": 9,
+      "map": 16,
+      "plane": "bg",
+      "block": 123,
+      "rect": [
+        480,
+        448,
+        32,
+        32
+      ],
+      "sha256_pixels": "1e602e9b0f0374eaeff530252fbf3125a8c6d7c6baf9b7d8777e5c9ea84a5e77"
+    },
+    {
+      "quarter": 2,
+      "slot": 10,
+      "map": 16,
+      "plane": "bg",
+      "block": 171,
+      "rect": [
+        224,
+        352,
+        32,
+        32
+      ],
+      "sha256_pixels": "5e8e9311089fb3c7e14f21ae5a69d6ad3a96fda90b784cefda8b9696ed39a213"
+    },
+    {
+      "quarter": 2,
+      "slot": 11,
+      "map": 16,
+      "plane": "bg",
+      "block": 172,
+      "rect": [
+        576,
+        320,
+        32,
+        32
+      ],
+      "sha256_pixels": "e9534bc67cb9194a41e1a95c1e1b6f2f603918795ae88bb00f62ba45278cf533"
+    },
+    {
+      "quarter": 2,
+      "slot": 12,
+      "map": 16,
+      "plane": "bg",
+      "block": 179,
+      "rect": [
+        608,
+        320,
+        32,
+        32
+      ],
+      "sha256_pixels": "ad172f8956908f1be0b0566e0f33bcbe2951cd6157240bd18f58ac40e635fa9a"
+    },
+    {
+      "quarter": 2,
+      "slot": 13,
+      "map": 16,
+      "plane": "bg",
+      "block": 180,
+      "rect": [
+        608,
+        256,
+        32,
+        32
+      ],
+      "sha256_pixels": "82b46d5e997a1ae7137eccde6581e278bb00a41cc1e79e9d4693e180967b67e4"
+    },
+    {
+      "quarter": 2,
+      "slot": 14,
+      "map": 16,
+      "plane": "bg",
+      "block": 175,
+      "rect": [
+        480,
+        480,
+        32,
+        32
+      ],
+      "sha256_pixels": "2040b4b461f8cbaeaf05b96a8dba432eeba9198418aa496a1b2b02c45bac7fb1"
+    },
+    {
+      "quarter": 2,
+      "slot": 15,
+      "map": 16,
+      "plane": "bg",
+      "block": 177,
+      "rect": [
+        480,
+        512,
+        32,
+        32
+      ],
+      "sha256_pixels": "20986d9430b1c185f710e54971c60419043168a576026829f52d0591706a0cb6"
+    },
+    {
+      "quarter": 3,
+      "slot": 0,
+      "map": 24,
+      "plane": "bg",
+      "block": 76,
+      "rect": [
+        416,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "db4a3f0abb85454fc54839c3bddb99cf7ba3883fb78df4bd5d6431cb39fddded"
+    },
+    {
+      "quarter": 3,
+      "slot": 1,
+      "map": 24,
+      "plane": "bg",
+      "block": 77,
+      "rect": [
+        736,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "f0925966a99b8116b814acc5e6dab101b91c97adc5f7be6a362554ea8cbe2882"
+    },
+    {
+      "quarter": 3,
+      "slot": 2,
+      "map": 24,
+      "plane": "bg",
+      "block": 79,
+      "rect": [
+        256,
+        192,
+        32,
+        32
+      ],
+      "sha256_pixels": "ea79440788b88c74ba1a5fcae197626507badf2c07ac94da5304d1f8a0b5b21b"
+    },
+    {
+      "quarter": 3,
+      "slot": 3,
+      "map": 24,
+      "plane": "bg",
+      "block": 96,
+      "rect": [
+        544,
+        288,
+        32,
+        32
+      ],
+      "sha256_pixels": "b0d69fe862cd89571a0b3e400218df285e572cbcb16de9e2105ff872d3e40289"
+    },
+    {
+      "quarter": 3,
+      "slot": 4,
+      "map": 24,
+      "plane": "bg",
+      "block": 97,
+      "rect": [
+        224,
+        608,
+        32,
+        32
+      ],
+      "sha256_pixels": "4610d03d5cd717b5b84808ef33bbf42699592b60a7a4e045a94b69fb8a0c8eea"
+    },
+    {
+      "quarter": 3,
+      "slot": 5,
+      "map": 24,
+      "plane": "bg",
+      "block": 99,
+      "rect": [
+        608,
+        224,
+        32,
+        32
+      ],
+      "sha256_pixels": "b1f345f88de3802120d5387694f3eb51f5939b0727144e16af03b89c3349cc84"
+    },
+    {
+      "quarter": 3,
+      "slot": 6,
+      "map": 24,
+      "plane": "bg",
+      "block": 109,
+      "rect": [
+        224,
+        256,
+        32,
+        32
+      ],
+      "sha256_pixels": "1bb6bd67657f5b0dc34f3ca4d54222bbdf711eb3e761301a17c5a36b063736cd"
+    },
+    {
+      "quarter": 3,
+      "slot": 7,
+      "map": 24,
+      "plane": "bg",
+      "block": 149,
+      "rect": [
+        352,
+        480,
+        32,
+        32
+      ],
+      "sha256_pixels": "d9d0a2a481c99e2804b40fd410e88f354c74608b9e2b785395658e9d282f8f38"
+    },
+    {
+      "quarter": 3,
+      "slot": 8,
+      "map": 27,
+      "plane": "bg",
+      "block": 33,
+      "rect": [
+        480,
+        480,
+        32,
+        32
+      ],
+      "sha256_pixels": "610092fdc5a5e5d847b8b3e051464031a7124898065e938011fb60c9400950a0"
+    },
+    {
+      "quarter": 3,
+      "slot": 9,
+      "map": 27,
+      "plane": "bg",
+      "block": 162,
+      "rect": [
+        448,
+        416,
+        32,
+        32
+      ],
+      "sha256_pixels": "f14478477ada09c1d16f935eb31a1a762124b7accad22693a7a228b737a2cc5c"
+    },
+    {
+      "quarter": 3,
+      "slot": 10,
+      "map": 27,
+      "plane": "bg",
+      "block": 182,
+      "rect": [
+        448,
+        480,
+        32,
+        32
+      ],
+      "sha256_pixels": "a71a10ecb6391fc2f0a78ba9ef43c4b4466bda8a5b13ae6a103f508486c4d3c6"
+    },
+    {
+      "quarter": 3,
+      "slot": 11,
+      "map": 27,
+      "plane": "bg",
+      "block": 186,
+      "rect": [
+        416,
+        416,
+        32,
+        32
+      ],
+      "sha256_pixels": "fbdca976dbd2c465c7503915b63d18f491ad68ef57190b928e1334a1b207ea91"
+    },
+    {
+      "quarter": 3,
+      "slot": 12,
+      "map": 27,
+      "plane": "bg",
+      "block": 187,
+      "rect": [
+        576,
+        480,
+        32,
+        32
+      ],
+      "sha256_pixels": "e5a56ea362d49f5306c72320fded441600757fb93038a640d78de20f8287d86a"
+    },
+    {
+      "quarter": 3,
+      "slot": 13,
+      "map": 16,
+      "plane": "fg",
+      "block": 170,
+      "rect": [
+        448,
+        448,
+        32,
+        32
+      ],
+      "sha256_pixels": "2aa643ba6ede7f216a900387a23ad11ad8ceace83e06b936636e26e382c07a16"
+    },
+    {
+      "quarter": 3,
+      "slot": 14,
+      "map": 16,
+      "plane": "fg",
+      "block": 173,
+      "rect": [
+        480,
+        448,
+        32,
+        32
+      ],
+      "sha256_pixels": "0a66c154efa6525619c8fe9fb8a0a5de5b1435f05fc1e65d7ffe8c21bedfb3bb"
+    },
+    {
+      "quarter": 3,
+      "slot": 15,
+      "map": 16,
+      "plane": "fg",
+      "block": 174,
+      "rect": [
+        512,
+        448,
+        32,
+        32
+      ],
+      "sha256_pixels": "44cd37cfabaea8ead8934b8acaf0655de9f0802ee1854d0ced99e6c6a7c16ea8"
+    }
+  ],
+  "outputs": [
+    "Assets/Demo/Source/HD/SourceQuarters/quarter_0_hd.png",
+    "Assets/Demo/Source/HD/SourceQuarters/quarter_1_hd.png",
+    "Assets/Demo/Source/HD/SourceQuarters/quarter_2_hd.png",
+    "Assets/Demo/Source/HD/SourceQuarters/quarter_3_hd.png"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "role": "3D prototype replacing temporary small enemy sprites; does not change enemy rules",
+  "concept": "user-selected B slender predatory parasite",
+  "tripoAssetId": "15dcf77d-d529-4469-a821-98664e62d303",
+  "reference": "SourceData/EnemyB/reference_b.png",
+  "sourceGLB": "SourceData/EnemyB/parasite_b_meshopt.glb",
+  "sourceSha256": "1414abcd2ad05aee99d673e52f245b88b438595bfbf90a6d6647d659d8098e42",
+  "conversionReceipt": "SourceData/EnemyB/conversion.json",
+  "fbxSha256": "8e14f65012fb1c0f59f026ecb476cfb54cce69e30bfa4d14ae40642ffcdc2390",
+  "triangles": 64990,
+  "parts": 13,
+  "materials": "flat manually selected plum and ivory; no UV/texture reconstruction",
+  "attacks": [
+    {
+      "name": "PSIV_Alien_LeftArm",
+      "parts": "tripo_part_6,tripo_part_12",
+      "position": [
+        -0.14000000059604645,
+        -0.10999999940395355,
+        0.699999988079071
+      ],
+      "needsVisualConfirmation": true
+    },
+    {
+      "name": "PSIV_Alien_RightArm",
+      "parts": "tripo_part_7,tripo_part_11",
+      "position": [
+        0.11999999731779099,
+        -0.07000000029802322,
+        0.699999988079071
+      ],
+      "needsVisualConfirmation": true
+    }
+  ],
+  "userVisualAccepted": null
+}

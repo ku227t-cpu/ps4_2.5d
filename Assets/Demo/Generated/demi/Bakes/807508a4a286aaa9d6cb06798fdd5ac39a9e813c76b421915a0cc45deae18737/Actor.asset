@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa586fb5dd9787745878bbe09d2b47a8, type: 3}
+  m_Name: Actor
+  m_EditorClassIdentifier: Assembly-CSharp::PSIV25D.DemoAssets
+  party:
+  - id: demi
+    label: "\u8299\u857E\u5A1C"
+    prefab: {fileID: 6248008323475774630, guid: 5e5a16271851738439de3fdbc2927a20, type: 3}
+    motions:
+    - id: idle
+      clip: {fileID: 7400000, guid: 58b34fae3e265d342af12045c34cbf80, type: 2}
+    - id: walk
+      clip: {fileID: 7400000, guid: 560307e2fd5ff7347a710ddc8a0beb52, type: 2}
+    - id: run
+      clip: {fileID: 7400000, guid: 3f66bbbd33d8b7840a529d5b2bc7f94a, type: 2}
+    - id: shoot
+      clip: {fileID: 7400000, guid: 9aab2a41c2dc9724182806351dbcb7cb, type: 2}
+    - id: reload
+      clip: {fileID: 7400000, guid: 43fc6a8bc84ea1f4c95472175926663a, type: 2}
+    - id: heavy
+      clip: {fileID: 7400000, guid: 6eabefde60d2e8b46b52b9134a8ac7a2, type: 2}
+    - id: hitheavy
+      clip: {fileID: 7400000, guid: 2e9877b444b2bad4c97acb828a558ef8, type: 2}
+    - id: cast
+      clip: {fileID: 7400000, guid: 08ebfa9a9abde304a999abb52ce0e68d, type: 2}
+    - id: attack1
+      clip: {fileID: 7400000, guid: 9aab2a41c2dc9724182806351dbcb7cb, type: 2}
+    - id: hurt
+      clip: {fileID: 7400000, guid: e9ee5512c77a89b4e9ed8cce69b96595, type: 2}
+    floorLift: 0.07286088
+    walkDistance: 1.3789078
+    runDistance: 3.3569415
+    sourceHeight: 1.6493732
+    walkPhase:
+    - 0
+    - 0.02457729
+    - 0.058898166
+    - 0.09048794
+    - 0.12315625
+    - 0.15913412
+    - 0.19605139
+    - 0.2315094
+    - 0.26524085
+    - 0.29597557
+    - 0.32669994
+    - 0.35796285
+    - 0.39136437
+    - 0.42771852
+    - 0.465099
+    - 0.5030045
+    - 0.5412531
+    - 0.5843218
+    - 0.6287797
+    - 0.66714346
+    - 0.6896427
+    - 0.70795983
+    - 0.7429996
+    - 0.78270525
+    - 0.8209456
+    - 0.8580513
+    - 0.89446175
+    - 0.9298985
+    - 0.9654827
+    - 0.99989945
+    - 1.0345637
+    - 1.0698649
+    - 1.1052969
+    - 1.1410279
+    - 1.1770327
+    - 1.2131672
+    - 1.2487823
+    - 1.2866248
+    - 1.3231041
+    - 1.35613
+    - 1.3789078
+    runPhase:
+    - 0
+    - 0.17237413
+    - 0.34474826
+    - 0.5171224
+    - 0.6894965
+    - 0.8618707
+    - 1.0342448
+    - 1.2110626
+    - 1.3800057
+    - 1.5528677
+    - 1.7052994
+    - 1.8776735
+    - 2.0500476
+    - 2.222422
+    - 2.394796
+    - 2.5671701
+    - 2.6834927
+    - 2.8603356
+    - 3.0327098
+    - 3.2090492
+    - 3.3569415
+  npcs: []
+  maps: []
+  academy: {fileID: 0}
+  town: {fileID: 0}
+  basement: {fileID: 0}
+  tree: {fileID: 0}
+  enemy: {fileID: 0}
+  battleWall: {fileID: 0}
+  bossIdle: {fileID: 0}
+  hdSurfaces: {fileID: 0}
+  worldParty: {fileID: 0}
+  nativeWorldShader: {fileID: 0}
+  stoneShader: {fileID: 0}
+  worldFrameSeconds: []
+  worldOffsets: []
+  story:
+    records: []
+    bindings: []
+    panels: []
+    portraits: []
+    boss: []
+  enemyRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+  surfaceShader: {fileID: 0}
+  shadowShader: {fileID: 0}
+  gridShader: {fileID: 0}
+  architectureShader: {fileID: 0}
+  visibilityShader: {fileID: 0}

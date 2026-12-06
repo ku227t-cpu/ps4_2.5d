@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "headmaster",
+    "sourceFingerprint": "2490302a5a7cd31c73d4a54ec578d5b81874f0a4ef163dcc9f5008b16358f32a",
+    "outputsFingerprint": "8F-0D-B6-0A-52-9A-68-5A-28-4D-13-38-A6-E9-8E-84-75-FC-EA-AB-BE-85-F4-0E-DA-B5-46-CA-E5-B4-1D-1B",
+    "motions": 2,
+    "baked": 2,
+    "bones": 64,
+    "renderers": 3,
+    "morphs": 7,
+    "floorLift": -1.7478305380791426e-7
+}

@@ -1,0 +1,48 @@
+{
+  "inputSha256": "55699e71e931197fa58f38d542ec1cca5b5c5064cfa85b96a83298b3de20b621",
+  "scriptSha256": "3103a143d3b0741cef5b5ec0c382665d7094964857ea60eb09a588808ca1fabb",
+  "outputSha256": "8e14f65012fb1c0f59f026ecb476cfb54cce69e30bfa4d14ae40642ffcdc2390",
+  "partCount": 13,
+  "triangles": 64990,
+  "finalBounds": {
+    "min": [
+      -0.30239805579185486,
+      -0.5691230297088623,
+      0.0
+    ],
+    "max": [
+      0.30239808559417725,
+      0.5691230297088623,
+      1.0
+    ],
+    "size": [
+      0.6047961413860321,
+      1.1382460594177246,
+      1.0
+    ]
+  },
+  "materialPolicy": "Flat prototype RGB only; no source UV/image reconstruction or invented eye/face details",
+  "rootAnimated": false,
+  "pivots": [
+    {
+      "name": "PSIV_Alien_LeftArm",
+      "parts": "tripo_part_6,tripo_part_12",
+      "position": [
+        -0.14000000059604645,
+        -0.10999999940395355,
+        0.699999988079071
+      ],
+      "needsVisualConfirmation": true
+    },
+    {
+      "name": "PSIV_Alien_RightArm",
+      "parts": "tripo_part_7,tripo_part_11",
+      "position": [
+        0.11999999731779099,
+        -0.07000000029802322,
+        0.699999988079071
+      ],
+      "needsVisualConfirmation": true
+    }
+  ]
+}

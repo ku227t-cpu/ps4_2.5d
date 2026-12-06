@@ -1,0 +1,1178 @@
+{
+  "schema": "psiv.remaining-detail-quarters.v1",
+  "selection": "remaining native patches ranked by emitted surface use",
+  "patches": [
+    {
+      "quarter": 0,
+      "slot": 0,
+      "sha256_pixels": "62475c1811a45341e05b12f3a88c0a95347caaafdea5e493484448c17e41b10c",
+      "map": 21,
+      "name": "brick",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 21,
+        "recipe": "derived_source_patch",
+        "name": "brick"
+      },
+      "weight": 8395.0
+    },
+    {
+      "quarter": 0,
+      "slot": 1,
+      "sha256_pixels": "0a18c210da27b7155589400369c19ff109a92eff719e3bc24b2d92491a13861e",
+      "map": 24,
+      "name": "brick",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "bg",
+        "block": 9,
+        "rect": [
+          320,
+          384,
+          32,
+          32
+        ]
+      },
+      "weight": 8390.0
+    },
+    {
+      "quarter": 0,
+      "slot": 2,
+      "sha256_pixels": "64ec4fca212dbf568b29a47c301c7684b8fb9a727b654f1843bcf4b3cc8a0d40",
+      "map": 17,
+      "name": "cap",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 17,
+        "plane": "fg",
+        "block": 8,
+        "rect": [
+          448,
+          112,
+          32,
+          16
+        ]
+      },
+      "weight": 2234.0
+    },
+    {
+      "quarter": 0,
+      "slot": 3,
+      "sha256_pixels": "f38a20c39c0c99c825fa05c7507e31243ea9ee1a9dbc79e5646afdd8a1c3d3a0",
+      "map": 24,
+      "name": "cap",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 24,
+        "plane": "bg",
+        "block": 9,
+        "rect": [
+          320,
+          400,
+          32,
+          16
+        ]
+      },
+      "weight": 2217.68
+    },
+    {
+      "quarter": 0,
+      "slot": 4,
+      "sha256_pixels": "c842bd8d8f81102208e26abc63f4d84ae26b30159bf85fc93fe8c7698fbe79c0",
+      "map": 21,
+      "name": "cap",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 21,
+        "plane": "fg",
+        "block": 8,
+        "rect": [
+          224,
+          80,
+          32,
+          16
+        ]
+      },
+      "weight": 2150.0
+    },
+    {
+      "quarter": 0,
+      "slot": 5,
+      "sha256_pixels": "6688b28f9fd5fb381dc4406a69ff558c9b28a5afc4fce9c7006a4b0bff1fa339",
+      "map": 25,
+      "name": "floor_15_8",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 25,
+        "plane": "clean_bg",
+        "rect": [
+          480,
+          256,
+          32,
+          32
+        ]
+      },
+      "weight": 1194.0
+    },
+    {
+      "quarter": 0,
+      "slot": 6,
+      "sha256_pixels": "0a35adbfe7a0f33dcabbaf53aa445b0faadef2da9cdbd91ba51e0763c771a70d",
+      "map": 16,
+      "name": "cap",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "fg",
+        "block": 81,
+        "rect": [
+          704,
+          528,
+          32,
+          16
+        ]
+      },
+      "weight": 1038.0
+    },
+    {
+      "quarter": 0,
+      "slot": 7,
+      "sha256_pixels": "1a21bd286f688d9b2f98f3831915107a5860b7942e36446ae5002044aa2d395e",
+      "map": 24,
+      "name": "floor_4_20",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          128,
+          640,
+          32,
+          32
+        ]
+      },
+      "weight": 871
+    },
+    {
+      "quarter": 0,
+      "slot": 8,
+      "sha256_pixels": "df9c4939a42afd6370a2974cc1c27ef47339510e76632561833400c338e519e6",
+      "map": 16,
+      "name": "tree",
+      "width": 32,
+      "height": 48,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "tree"
+      },
+      "weight": 454.0
+    },
+    {
+      "quarter": 0,
+      "slot": 9,
+      "sha256_pixels": "273d729d111390a0c87e8dd0d8b02b105b9ffe1ab02a94442cb5c069c8e15d62",
+      "map": 16,
+      "name": "terrace_top",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "bg",
+        "block": 169,
+        "rect": [
+          416,
+          0,
+          16,
+          16
+        ]
+      },
+      "weight": 451.84
+    },
+    {
+      "quarter": 0,
+      "slot": 10,
+      "sha256_pixels": "cf8cd643a26496bb20b2a4b21bbb1a30badd059f9c8259359cacd2aff9fcdcde",
+      "map": 24,
+      "name": "floor_28_16",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          896,
+          512,
+          32,
+          32
+        ]
+      },
+      "weight": 447
+    },
+    {
+      "quarter": 0,
+      "slot": 11,
+      "sha256_pixels": "3e22142bb53a556d5f7dc874b5bc53befefdab8a00497df6569446edc79af42c",
+      "map": 24,
+      "name": "floor_0_0",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          0,
+          0,
+          32,
+          32
+        ]
+      },
+      "weight": 391
+    },
+    {
+      "quarter": 0,
+      "slot": 12,
+      "sha256_pixels": "161b485412002c865416fcd45a1d90b609f5b248bdfb6dd567e84f6b1ca1c101",
+      "map": 21,
+      "name": "floor_6_3",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 21,
+        "plane": "clean_bg",
+        "rect": [
+          192,
+          96,
+          32,
+          32
+        ]
+      },
+      "weight": 327
+    },
+    {
+      "quarter": 0,
+      "slot": 13,
+      "sha256_pixels": "587bb8f43ac9fa74a53dfb49856f116bf064c5b3a23162b85a8aae161e0ff4e7",
+      "map": 24,
+      "name": "hedge",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "bg",
+        "block": 179,
+        "rect": [
+          0,
+          0,
+          32,
+          32
+        ]
+      },
+      "weight": 313.5
+    },
+    {
+      "quarter": 0,
+      "slot": 14,
+      "sha256_pixels": "1bf52f221b9782fa934dccfd661d596acf13a863c2abe66c37b980fe16c50142",
+      "map": 27,
+      "name": "cap",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 27,
+        "plane": "bg",
+        "block": 2,
+        "rect": [
+          512,
+          400,
+          32,
+          16
+        ]
+      },
+      "weight": 300.27
+    },
+    {
+      "quarter": 0,
+      "slot": 15,
+      "sha256_pixels": "b09b5ad093cb7ec65562f51f30e942418849ee1730a8b3bba7df9faded2c8d50",
+      "map": 16,
+      "name": "original_roof_stone",
+      "width": 64,
+      "height": 64,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "original_roof_stone"
+      },
+      "weight": 299.72
+    },
+    {
+      "quarter": 1,
+      "slot": 0,
+      "sha256_pixels": "01d909b7a3c75c4c3b843c97e2960ac251e68add990c8a2afbbd67f68a701cdc",
+      "map": 24,
+      "name": "floor_27_0",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          864,
+          0,
+          32,
+          32
+        ]
+      },
+      "weight": 211
+    },
+    {
+      "quarter": 1,
+      "slot": 1,
+      "sha256_pixels": "0eabfbc49bc9f6a4130ba82955ccef50d027e4afcfc36da86af117a1a1df94f9",
+      "map": 25,
+      "name": "wood",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 25,
+        "plane": "bg",
+        "block": 69,
+        "rect": [
+          288,
+          368,
+          32,
+          16
+        ]
+      },
+      "weight": 196.34
+    },
+    {
+      "quarter": 1,
+      "slot": 2,
+      "sha256_pixels": "c29711740c777e2ef274cd857c1410a5e772a3476df518dd1cbb291b24d0b314",
+      "map": 24,
+      "name": "floor_0_20",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          0,
+          640,
+          32,
+          32
+        ]
+      },
+      "weight": 170
+    },
+    {
+      "quarter": 1,
+      "slot": 3,
+      "sha256_pixels": "07b52a1c9eed0abf608abba58909d170f506dd2d1ebe82b69e1ef7f344e5c411",
+      "map": 16,
+      "name": "floor_7_0",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 16,
+        "plane": "clean_bg",
+        "rect": [
+          224,
+          0,
+          32,
+          32
+        ]
+      },
+      "weight": 149
+    },
+    {
+      "quarter": 1,
+      "slot": 4,
+      "sha256_pixels": "4478e4fdbde6279462109ed1a69055c4af50c7fc4e3085c15c93e204239972cd",
+      "map": 16,
+      "name": "wood",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "bg",
+        "block": 126,
+        "rect": [
+          320,
+          688,
+          32,
+          16
+        ]
+      },
+      "weight": 144.01
+    },
+    {
+      "quarter": 1,
+      "slot": 5,
+      "sha256_pixels": "d4c00764bde62aeb19565a404eb083689b61a411d38797511c2b73a1c6144693",
+      "map": 24,
+      "name": "floor_13_16",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          512,
+          32,
+          32
+        ]
+      },
+      "weight": 128
+    },
+    {
+      "quarter": 1,
+      "slot": 6,
+      "sha256_pixels": "e646bca47f35ff1aa446dc3c3d3f75f4d372c1094b27524b503170425b230223",
+      "map": 24,
+      "name": "tabletop",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 24,
+        "plane": "bg",
+        "block": 81,
+        "rect": [
+          896,
+          160,
+          32,
+          16
+        ]
+      },
+      "weight": 121.0
+    },
+    {
+      "quarter": 1,
+      "slot": 7,
+      "sha256_pixels": "9f900ebfeb76a9a994735e5cd74fb6486ac616bbd5fb3be471c3ed01a0815dd2",
+      "map": 21,
+      "name": "foundation",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 21,
+        "recipe": "derived_source_patch",
+        "name": "foundation"
+      },
+      "weight": 108.0
+    },
+    {
+      "quarter": 1,
+      "slot": 8,
+      "sha256_pixels": "1c3e48cfa0dcc3b9e8b630aa3d5f7691ec37c47af21436eeadd13dd34ae66ddd",
+      "map": 16,
+      "name": "foundation",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "bg",
+        "block": 153,
+        "rect": [
+          224,
+          200,
+          16,
+          16
+        ]
+      },
+      "weight": 106.5
+    },
+    {
+      "quarter": 1,
+      "slot": 9,
+      "sha256_pixels": "4568c1ad147ddfae1f6a4143ce4e6b1ea984d5e949b4220760917b42b9aa271f",
+      "map": 16,
+      "name": "projected_19_0",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_19_0"
+      },
+      "weight": 80
+    },
+    {
+      "quarter": 1,
+      "slot": 10,
+      "sha256_pixels": "abab29f2103652b14b838c2aa504582ae434dc6b6c654f863a15bdef70eddece",
+      "map": 16,
+      "name": "projected_18_1",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_18_1"
+      },
+      "weight": 72
+    },
+    {
+      "quarter": 1,
+      "slot": 11,
+      "sha256_pixels": "fd35d19bc2aaacde041c43c903f3a0291d4749dcf633a707e5a86ceb6f913b4d",
+      "map": 16,
+      "name": "projected_19_1",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_19_1"
+      },
+      "weight": 72
+    },
+    {
+      "quarter": 1,
+      "slot": 12,
+      "sha256_pixels": "552bfb9bd4d64cc5f4ec2272639c9b7c144f0eb30ee4cfdfc732d881e75147f7",
+      "map": 21,
+      "name": "wood",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 21,
+        "plane": "bg",
+        "block": 62,
+        "rect": [
+          448,
+          208,
+          32,
+          16
+        ]
+      },
+      "weight": 67.53
+    },
+    {
+      "quarter": 1,
+      "slot": 13,
+      "sha256_pixels": "ebee34d43c408a35a8239413031b0e4ecc49f3681ff10c7a54bdcbd042587e1d",
+      "map": 21,
+      "name": "tabletop",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 21,
+        "plane": "bg",
+        "block": 81,
+        "rect": [
+          256,
+          288,
+          32,
+          16
+        ]
+      },
+      "weight": 64.0
+    },
+    {
+      "quarter": 1,
+      "slot": 14,
+      "sha256_pixels": "d015ff0b0fa15182183b965c21c3d14464529cf54a5c3a1cfc6278605735f21f",
+      "map": 16,
+      "name": "projected_14_46",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_14_46"
+      },
+      "weight": 58
+    },
+    {
+      "quarter": 1,
+      "slot": 15,
+      "sha256_pixels": "102c57a90ba058b28d7f1ae61804f9358634515d812c15db16e9e201bf0fd28b",
+      "map": 16,
+      "name": "projected_14_47",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_14_47"
+      },
+      "weight": 58
+    },
+    {
+      "quarter": 2,
+      "slot": 0,
+      "sha256_pixels": "7c1bf597f999743b43bf9d2a6720510a6f531a289f475ffd6c96bf5909f70116",
+      "map": 16,
+      "name": "projected_26_1",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_26_1"
+      },
+      "weight": 56
+    },
+    {
+      "quarter": 2,
+      "slot": 1,
+      "sha256_pixels": "f14d812fa6e3f28014e34107af7e04e837034a666f0e27abe9c8f719256d565c",
+      "map": 16,
+      "name": "projected_14_0",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_14_0"
+      },
+      "weight": 48
+    },
+    {
+      "quarter": 2,
+      "slot": 2,
+      "sha256_pixels": "095992994446c9d2962e572f2ed357e85fb996e288ad1ab163d9afd0cea59b8d",
+      "map": 16,
+      "name": "projected_15_0",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_15_0"
+      },
+      "weight": 48
+    },
+    {
+      "quarter": 2,
+      "slot": 3,
+      "sha256_pixels": "de66a420f43fd7bbf3f1c1b97fd1a111e4af9fa0b987a77ab295d73997126063",
+      "map": 16,
+      "name": "projected_14_1",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_14_1"
+      },
+      "weight": 48
+    },
+    {
+      "quarter": 2,
+      "slot": 4,
+      "sha256_pixels": "d47a920891beff6961126396d3b0d7d272f5ac5bd429ca8a75ab04d8d3188e35",
+      "map": 16,
+      "name": "projected_15_1",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_15_1"
+      },
+      "weight": 48
+    },
+    {
+      "quarter": 2,
+      "slot": 5,
+      "sha256_pixels": "76a3a1bb0b5509b42769431dde703aae0b12260bea6e344c460781b1d5df1bae",
+      "map": 16,
+      "name": "hedge_leaves_116",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "bg",
+        "block": 116,
+        "rect": [
+          448,
+          256,
+          32,
+          16
+        ]
+      },
+      "weight": 42.2
+    },
+    {
+      "quarter": 2,
+      "slot": 6,
+      "sha256_pixels": "28081cb715f576097884a707581c3258c8f06b92e8d1a289768a1c710420e99a",
+      "map": 16,
+      "name": "projected_16_0",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_16_0"
+      },
+      "weight": 36
+    },
+    {
+      "quarter": 2,
+      "slot": 7,
+      "sha256_pixels": "58c062a592953de99c795842aa352383bbb6dbb3f5a5027a0653205470037550",
+      "map": 16,
+      "name": "projected_17_0",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_17_0"
+      },
+      "weight": 36
+    },
+    {
+      "quarter": 2,
+      "slot": 8,
+      "sha256_pixels": "feaafa41da10dcc62563e83b888dd9948f06854a99b7666c1ea640c26d9ea432",
+      "map": 25,
+      "name": "tabletop",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 25,
+        "plane": "bg",
+        "block": 9,
+        "rect": [
+          320,
+          320,
+          32,
+          16
+        ]
+      },
+      "weight": 33.0
+    },
+    {
+      "quarter": 2,
+      "slot": 9,
+      "sha256_pixels": "91d852229c7b346aa3543227cd10334afa438640c001eb3897ebfb0f4ba5038a",
+      "map": 27,
+      "name": "tabletop",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 27,
+        "plane": "bg",
+        "block": 2,
+        "rect": [
+          512,
+          384,
+          32,
+          16
+        ]
+      },
+      "weight": 33.0
+    },
+    {
+      "quarter": 2,
+      "slot": 10,
+      "sha256_pixels": "47a6a8457b90926c9cc1ac9c10f2ea9c79447270e0045a7b5c2477979687df67",
+      "map": 16,
+      "name": "floor_22_11",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 16,
+        "plane": "clean_bg",
+        "rect": [
+          704,
+          352,
+          32,
+          32
+        ]
+      },
+      "weight": 32
+    },
+    {
+      "quarter": 2,
+      "slot": 11,
+      "sha256_pixels": "d334507ac25605bcb155137d03672014412b08397d2b4570eb130e25cc7d449f",
+      "map": 16,
+      "name": "hedge_leaves_115",
+      "width": 32,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "bg",
+        "block": 115,
+        "rect": [
+          544,
+          256,
+          32,
+          16
+        ]
+      },
+      "weight": 31.65
+    },
+    {
+      "quarter": 2,
+      "slot": 12,
+      "sha256_pixels": "5e1b10b64eef367355ba8d418639075e5b74061eb2f03849dba519d1fa5047b7",
+      "map": 21,
+      "name": "furniture_62",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 21,
+        "plane": "bg",
+        "block": 62,
+        "rect": [
+          448,
+          192,
+          32,
+          32
+        ]
+      },
+      "weight": 30.0
+    },
+    {
+      "quarter": 2,
+      "slot": 13,
+      "sha256_pixels": "55ea9963486a844b91f04f100c1b67dae17b4e3b8cb00e4092912c6ec5ff3905",
+      "map": 16,
+      "name": "projected_29_2",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_29_2"
+      },
+      "weight": 28
+    },
+    {
+      "quarter": 2,
+      "slot": 14,
+      "sha256_pixels": "379174df9b176876cdb6f105a901eea990f44195acb9500586f118af2073c7a5",
+      "map": 16,
+      "name": "projected_27_10",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_27_10"
+      },
+      "weight": 28
+    },
+    {
+      "quarter": 2,
+      "slot": 15,
+      "sha256_pixels": "5c5acf3df01ab8d704aafb3f6cc141cc420fe3a8379d6273eeeaed5562046f6f",
+      "map": 16,
+      "name": "floor_13_4",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 16,
+        "plane": "clean_bg",
+        "rect": [
+          416,
+          128,
+          32,
+          32
+        ]
+      },
+      "weight": 28
+    },
+    {
+      "quarter": 3,
+      "slot": 0,
+      "sha256_pixels": "fc1132734cc66e73a47a2cb2a6e32d2dc3fd3609edd661abf46fbd3b41cfb43a",
+      "map": 24,
+      "name": "floor_17_8",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          544,
+          256,
+          32,
+          32
+        ]
+      },
+      "weight": 28
+    },
+    {
+      "quarter": 3,
+      "slot": 1,
+      "sha256_pixels": "282cbbe4403898afed14bbe4cec004366b4a05d443659cfd8e214fa376584ef1",
+      "map": 16,
+      "name": "projected_15_14",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_15_14"
+      },
+      "weight": 24
+    },
+    {
+      "quarter": 3,
+      "slot": 2,
+      "sha256_pixels": "d9d0a2a481c99e2804b40fd410e88f354c74608b9e2b785395658e9d282f8f38",
+      "map": 24,
+      "name": "stove",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "bg",
+        "block": 149,
+        "rect": [
+          352,
+          480,
+          32,
+          32
+        ]
+      },
+      "weight": 23.2
+    },
+    {
+      "quarter": 3,
+      "slot": 3,
+      "sha256_pixels": "57fe8326daff93b6259792fb479a89392039cebbfa6bf07bad10e57cc6558cd9",
+      "map": 24,
+      "name": "floor_20_24",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          640,
+          768,
+          32,
+          32
+        ]
+      },
+      "weight": 23
+    },
+    {
+      "quarter": 3,
+      "slot": 4,
+      "sha256_pixels": "cae444e030690d58506d405eb79f03da22c9a62012478836c43df9e2159f0e1a",
+      "map": 16,
+      "name": "floor_6_0",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 16,
+        "plane": "clean_bg",
+        "rect": [
+          192,
+          0,
+          32,
+          32
+        ]
+      },
+      "weight": 21
+    },
+    {
+      "quarter": 3,
+      "slot": 5,
+      "sha256_pixels": "43d46d5448a367fbd6ec0ddee8e4a9980a8b4b2c932cb82557ff51712e4f3d30",
+      "map": 16,
+      "name": "fountain_water",
+      "width": 20,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "bg",
+        "block": 175,
+        "rect": [
+          492,
+          496,
+          20,
+          16
+        ]
+      },
+      "weight": 19.0
+    },
+    {
+      "quarter": 3,
+      "slot": 6,
+      "sha256_pixels": "05d4d8720e2d7a98986f97cdd693ef567c93c833c58e7f9118853bc25c840070",
+      "map": 16,
+      "name": "projected_26_8",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_26_8"
+      },
+      "weight": 18
+    },
+    {
+      "quarter": 3,
+      "slot": 7,
+      "sha256_pixels": "bc03b77666a836c89df253a6ce224846e62ab08ff44412a052db7bb2280960ad",
+      "map": 16,
+      "name": "projected_27_8",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_27_8"
+      },
+      "weight": 18
+    },
+    {
+      "quarter": 3,
+      "slot": 8,
+      "sha256_pixels": "444790ff0748757898ac2527ba2fa5b805ecae8045dd2b371751002173c912df",
+      "map": 16,
+      "name": "projected_20_20",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_20_20"
+      },
+      "weight": 18
+    },
+    {
+      "quarter": 3,
+      "slot": 9,
+      "sha256_pixels": "621fc7f66df595258a14f4cac4ba8ec8fcac4fadb9468f855e89fe5705806ab0",
+      "map": 16,
+      "name": "projected_20_21",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_20_21"
+      },
+      "weight": 18
+    },
+    {
+      "quarter": 3,
+      "slot": 10,
+      "sha256_pixels": "c36dafb6018029324b377fda2fb11ef37e82330ae7e08c4dfd9acadc9cd5ab26",
+      "map": 23,
+      "name": "native_lab_tank_1",
+      "width": 32,
+      "height": 64,
+      "source": {
+        "map": 23,
+        "recipe": "derived_source_patch",
+        "name": "native_lab_tank_1"
+      },
+      "weight": 18.0
+    },
+    {
+      "quarter": 3,
+      "slot": 11,
+      "sha256_pixels": "0616eae4df2ce36ebfb3b89c7f24c0ce673e83ac12d63915479546c15b06166c",
+      "map": 16,
+      "name": "projected_17_22",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_17_22"
+      },
+      "weight": 16
+    },
+    {
+      "quarter": 3,
+      "slot": 12,
+      "sha256_pixels": "045fcac6209c945539c814d909d8f7686e07674f4b104580afb32a9778367e6d",
+      "map": 16,
+      "name": "projected_17_23",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "recipe": "derived_source_patch",
+        "name": "projected_17_23"
+      },
+      "weight": 16
+    },
+    {
+      "quarter": 3,
+      "slot": 13,
+      "sha256_pixels": "df2e4106ac2f20de61814770f58871429d65ed1a53cfd0120a43a5450efb4272",
+      "map": 16,
+      "name": "dome_window",
+      "width": 16,
+      "height": 16,
+      "source": {
+        "map": 16,
+        "plane": "bg",
+        "block": 70,
+        "rect": [
+          272,
+          464,
+          16,
+          16
+        ]
+      },
+      "weight": 15.36
+    },
+    {
+      "quarter": 3,
+      "slot": 14,
+      "sha256_pixels": "c7f0dae3616c338d20108f9cd30e031992ced0335a35b118e9a39fffbdeba606",
+      "map": 16,
+      "name": "floor_7_12",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 16,
+        "plane": "clean_bg",
+        "rect": [
+          224,
+          384,
+          32,
+          32
+        ]
+      },
+      "weight": 13
+    },
+    {
+      "quarter": 3,
+      "slot": 15,
+      "sha256_pixels": "0caa3504a475d165344608bffcc0b5161b73e84f656aeb7ea26cbfaf3073b1bb",
+      "map": 24,
+      "name": "floor_8_7",
+      "width": 32,
+      "height": 32,
+      "source": {
+        "map": 24,
+        "plane": "clean_bg",
+        "rect": [
+          256,
+          224,
+          32,
+          32
+        ]
+      },
+      "weight": 13
+    }
+  ]
+}
