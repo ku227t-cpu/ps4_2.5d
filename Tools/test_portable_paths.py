@@ -2,11 +2,20 @@
 import importlib.util
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import tempfile
 
 TOOLS=Path(__file__).resolve().parent
+
+
+def check_tool_references(root=TOOLS.parent):
+    tools=root/'Tools'
+    consumers=[root/'README.md',*tools.glob('*.py'),*(root/'Assets/Demo').rglob('*.cs')]
+    for consumer in consumers:
+        for name in re.findall(r'Tools[/\\]([A-Za-z_0-9]+\.py)',consumer.read_text(encoding='utf-8-sig')):
+            assert (tools/name).is_file(),f'{consumer.relative_to(root)} requires missing Tools/{name}'
 
 
 def load(name,path):
@@ -29,6 +38,16 @@ def check(root):
         shutil.copyfile(TOOLS/name,root/'Tools'/name)
     manifest=load('fixture_manifest',root/'Tools/input_manifest.py')
     assert manifest.ROOT==root.resolve()
+    (root/'README.md').write_text('',encoding='utf8')
+    (root/'Tools'/'consumer.py').write_text("required='Tools/annotate_town.py'",encoding='utf8')
+    try:
+        check_tool_references(root)
+    except AssertionError as error:
+        assert 'annotate_town.py' in str(error)
+    else:
+        raise AssertionError('Missing annotation script was not detected')
+    (root/'Tools/annotate_town.py').write_text('# fixture',encoding='utf8')
+    check_tool_references(root)
     source=root/'Assets/Demo/Source';source.mkdir(parents=True)
     for name in ('architecture_rules.json','spatial_annotations.json','town_projection.json','tree.png'):
         (source/name).write_bytes(b'fixture')
@@ -59,6 +78,7 @@ def check(root):
 
 
 if __name__=='__main__':
+    check_tool_references()
     for path in TOOLS.glob('*.py'):
         compile(path.read_text(encoding='utf-8-sig'),str(path),'exec')
     old_cwd=Path.cwd()
@@ -69,4 +89,4 @@ if __name__=='__main__':
             check(Path(folder)/'另一目录'/'second clone')
         finally:
             os.chdir(old_cwd)
-    print('PASS: Python syntax, two relocated roots, SourceData binding and outside-resource rejection; no engine run')
+    print('PASS: tool references, Python syntax, two relocated roots, SourceData binding and outside-resource rejection; no engine run')

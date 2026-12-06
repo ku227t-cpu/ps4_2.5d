@@ -41,6 +41,7 @@ python -B -X utf8 Tools/run_unity.py build --method BuildDemo.Build --build-fold
 
 ```powershell
 python -B -X utf8 Tools/reconstruct_scene.py build --evidence Evidence/reconstruction_new
+python -B -X utf8 Tools/verify_architecture.py
 python -B -X utf8 Tools/verify_story_sources.py
 python -B -X utf8 Tools/run_unity.py prepare_new --method BuildDemo.PrepareBuild --build-folder PSIV25D_complete_new
 python -B -X utf8 Tools/run_unity.py build_new --method BuildDemo.Build --build-folder PSIV25D_complete_new

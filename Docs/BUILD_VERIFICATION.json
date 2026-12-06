@@ -551,5 +551,18 @@
   "font_bundled": true,
   "font_data_embedded": true,
   "font_os_fallback_references": false,
-  "final_font_build": "Evidence/font_build"
+  "final_font_build": "Evidence/font_build",
+  "unity_validation_commit": "f421af5342a7927697e5f7e2ad1b37102d9c085b",
+  "tools_hotfix": {
+    "missing_script": "Tools/annotate_town.py",
+    "why_required": "verify_architecture.py includes its digest in the source input receipt",
+    "annotation_sha256": "5f3595c4060c9512df7757177f52c83367bc64886a25be82d16deeb916916d40",
+    "bundled_font_used": true,
+    "annotation_cells_matching_existing_delivery": 4096,
+    "verify_architecture_maps_passed": 26,
+    "script_reference_regression_test": true,
+    "reconstruction_audit_passed": true,
+    "unity_rebuilt": false,
+    "scope": "Only annotation tooling, reference checks and documentation changed; previous Unity evidence remains scoped to the commit identified above."
+  }
 }
