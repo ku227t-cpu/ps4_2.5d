@@ -1,0 +1,17 @@
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.glb -text
+*.fbx -text
+*.png -text
+*.jpg -text
+*.webp -text
+*.bin -text
+*.ogg -text
+*.wav -text
+*.otf -text
