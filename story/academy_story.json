@@ -1,0 +1,6926 @@
+{
+  "records": [
+    {
+      "id": "commission",
+      "sourceRecord": "cn_39b7b3_23_1",
+      "pages": [
+        {
+          "text": "欢、欢迎你们的到来。\n我就是这所学院的院长。",
+          "portrait": 14,
+          "panels": [
+            0,
+            1
+          ],
+          "sourceStart": 0,
+          "sourceEnd": 23
+        },
+        {
+          "text": "请问，二位就是\n猎人莱娜和助手鲁迪对吗？",
+          "portrait": 14,
+          "panels": [
+            0,
+            1
+          ],
+          "sourceStart": 23,
+          "sourceEnd": 44
+        },
+        {
+          "text": "更正一下，\n鲁迪已经是我的正式搭档了。",
+          "portrait": 2,
+          "panels": [
+            0,
+            1
+          ],
+          "sourceStart": 44,
+          "sourceEnd": 64
+        },
+        {
+          "text": "先不说这个，\n赶快把详细的事情告诉我们吧？",
+          "portrait": 2,
+          "panels": [
+            0,
+            1
+          ],
+          "sourceStart": 64,
+          "sourceEnd": 86
+        },
+        {
+          "text": "好的。是、是这样。\n就在大约一个月前……",
+          "portrait": 14,
+          "panels": [
+            0,
+            1
+          ],
+          "sourceStart": 86,
+          "sourceEnd": 107
+        },
+        {
+          "text": "在学院内\n出现了一些不明来历的怪物。",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 107,
+          "sourceEnd": 126
+        },
+        {
+          "text": "这些怪物\n好象是把地下室当成了巢穴。",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 126,
+          "sourceEnd": 145
+        },
+        {
+          "text": "现在已经封锁了地下室出口，\n还没出什么大事。",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 145,
+          "sourceEnd": 168
+        },
+        {
+          "text": "可就怕万一什么时候\n又跑出来伤人……",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 168,
+          "sourceEnd": 187
+        },
+        {
+          "text": "所以，想请你们\n将怪物全部消灭掉！",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 187,
+          "sourceEnd": 205
+        },
+        {
+          "text": "因为想干净利索的解决这件事，",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 205,
+          "sourceEnd": 220
+        },
+        {
+          "text": "所以才找到\n以身手矫健而著称的莱娜你……",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 220,
+          "sourceEnd": 241
+        },
+        {
+          "text": "没问题，这种程度的任务\n根本不算什么。",
+          "portrait": 2,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 241,
+          "sourceEnd": 261
+        },
+        {
+          "text": "只是……听你说\n学院里出了怪物让我觉得很奇怪。",
+          "portrait": 2,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 261,
+          "sourceEnd": 285
+        },
+        {
+          "text": "通常怪物是\n根本不会进到城里来的。",
+          "portrait": 2,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 285,
+          "sourceEnd": 303
+        },
+        {
+          "text": "……没有什么\n关于那些怪物的线索吗？",
+          "portrait": 2,
+          "panels": [
+            0,
+            1,
+            2
+          ],
+          "sourceStart": 303,
+          "sourceEnd": 322
+        },
+        {
+          "text": "会、会有什么线索呀！\n不要再问了！",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "sourceStart": 322,
+          "sourceEnd": 340
+        },
+        {
+          "text": "总之请赶快把怪物消灭掉！\n我会付给你们很高的报酬的！",
+          "portrait": 14,
+          "panels": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "sourceStart": 340,
+          "sourceEnd": 366
+        }
+      ]
+    },
+    {
+      "id": "hahn",
+      "sourceRecord": "cn_39b7b3_17_1",
+      "pages": [
+        {
+          "text": "哦？你们就是猎人吗？\n……真的？",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 17
+        },
+        {
+          "text": "你不相信？",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 17,
+          "sourceEnd": 23
+        },
+        {
+          "text": "不、不是那个意思！\n真的不是！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 23,
+          "sourceEnd": 39
+        },
+        {
+          "text": "我们已经得到了院长的同意，\n可以通过这里了。",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 39,
+          "sourceEnd": 62
+        },
+        {
+          "text": "请、请等一下！\n请将我也带上！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 62,
+          "sourceEnd": 78
+        },
+        {
+          "text": "……为什么？",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 78,
+          "sourceEnd": 85
+        },
+        {
+          "text": "我是这个学院里教授的助手，\n名叫汉恩。",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 85,
+          "sourceEnd": 105
+        },
+        {
+          "text": "其实是这么回事。\n学院的霍鲁特教授是在下的恩师。",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 105,
+          "sourceEnd": 130
+        },
+        {
+          "text": "出于研究的目的，他带领调查团\n去「生命之谷」做调查工作。",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 130,
+          "sourceEnd": 159
+        },
+        {
+          "text": "谁知打那以后就突然没了消息。\n于是我便开始寻找教授的下落。",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 159,
+          "sourceEnd": 189
+        },
+        {
+          "text": "生命之谷？是那个从古时候就被称为\n生命之圣地的神秘山谷吧？",
+          "portrait": 1,
+          "panels": [
+            4
+          ],
+          "sourceStart": 189,
+          "sourceEnd": 218
+        },
+        {
+          "text": "但你说的这件事\n跟眼下的怪物骚乱有什么关系？",
+          "portrait": 2,
+          "panels": [
+            4
+          ],
+          "sourceStart": 218,
+          "sourceEnd": 241
+        },
+        {
+          "text": "在教授领队的调查团\n失去了联络之后，院长他……",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 241,
+          "sourceEnd": 265
+        },
+        {
+          "text": "不但不组织人去寻找，而且\n还下令禁止任何人进入生命之谷！",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 265,
+          "sourceEnd": 294
+        },
+        {
+          "text": "我去问他为什么这么做，\n可却总是被他搪塞过去……",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 294,
+          "sourceEnd": 319
+        },
+        {
+          "text": "从那时起一个月以后，\n便出现了现在的怪物骚乱事件。",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 319,
+          "sourceEnd": 345
+        },
+        {
+          "text": "我断定\n这之间绝对有什么关系！",
+          "portrait": 3,
+          "panels": [
+            4
+          ],
+          "sourceStart": 345,
+          "sourceEnd": 361
+        },
+        {
+          "text": "哼！那个院长\n看起来是挺怪的。",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 361,
+          "sourceEnd": 377
+        },
+        {
+          "text": "所以，我就想\n亲自到地下室去调查一下。",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 377,
+          "sourceEnd": 397
+        },
+        {
+          "text": "可是、毕竟、终究是\n有点害怕……呵呵！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 397,
+          "sourceEnd": 417
+        },
+        {
+          "text": "所以，\n你就一直在等我们来，是吗？",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 417,
+          "sourceEnd": 435
+        },
+        {
+          "text": "是、是呀！被你猜到了，呵呵！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 435,
+          "sourceEnd": 450
+        },
+        {
+          "text": "100美塞塔！",
+          "portrait": 2,
+          "panels": [
+            5
+          ],
+          "sourceStart": 450,
+          "sourceEnd": 458
+        },
+        {
+          "text": "呃？",
+          "portrait": 3,
+          "panels": [
+            5
+          ],
+          "sourceStart": 458,
+          "sourceEnd": 461
+        },
+        {
+          "text": "交100美塞塔才会带你去啊。\n难道你想让我白帮忙不成？",
+          "portrait": 2,
+          "panels": [
+            5
+          ],
+          "sourceStart": 461,
+          "sourceEnd": 489
+        },
+        {
+          "text": "这……可是院长会付钱的……",
+          "portrait": 3,
+          "panels": [
+            5
+          ],
+          "sourceStart": 489,
+          "sourceEnd": 503
+        },
+        {
+          "text": "这是两码事！\n好了，你看著办吧！",
+          "portrait": 2,
+          "panels": [
+            5
+          ],
+          "sourceStart": 503,
+          "sourceEnd": 520
+        },
+        {
+          "text": "……我给……",
+          "portrait": 3,
+          "panels": [
+            5
+          ],
+          "sourceStart": 520,
+          "sourceEnd": 526
+        }
+      ]
+    },
+    {
+      "id": "boss_intro",
+      "sourceRecord": "cn_39b7b3_15_1",
+      "pages": [
+        {
+          "text": "这、这些是什么！！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 9
+        }
+      ]
+    },
+    {
+      "id": "aftermath",
+      "sourceRecord": "cn_39b7b3_18_1",
+      "pages": [
+        {
+          "text": "好！搞定了！",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 7
+        },
+        {
+          "text": "鲁迪！又那么得意忘形的！\n你的手臂动作还是太慢！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 7,
+          "sourceEnd": 31
+        },
+        {
+          "text": "嗯？可是刚才我也够卖力……",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 31,
+          "sourceEnd": 45
+        },
+        {
+          "text": "闭嘴！！！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 45,
+          "sourceEnd": 51
+        },
+        {
+          "text": "是。",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 51,
+          "sourceEnd": 54
+        },
+        {
+          "text": "……我说汉恩？\n过来一下。",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 54,
+          "sourceEnd": 67
+        },
+        {
+          "text": "怎么？",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 67,
+          "sourceEnd": 71
+        },
+        {
+          "text": "这些大玻璃瓶是什么东西？\n你来说说看。",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 71,
+          "sourceEnd": 91
+        },
+        {
+          "text": "啊！不，我……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 91,
+          "sourceEnd": 99
+        },
+        {
+          "text": "看，这里面\n会不会是喂养怪物的？",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 99,
+          "sourceEnd": 116
+        },
+        {
+          "text": "……要真是这样的话，\n学院里的怪物之谜就解开了！",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 116,
+          "sourceEnd": 141
+        },
+        {
+          "text": "这、这个我也不知道呀！\n我还是第一次进这样的房间！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 141,
+          "sourceEnd": 167
+        },
+        {
+          "text": "而且也是头回知道\n这所学院里还有这样的东西呢！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 167,
+          "sourceEnd": 191
+        },
+        {
+          "text": "……",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 191,
+          "sourceEnd": 194
+        },
+        {
+          "text": "我、我说的是真的！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 194,
+          "sourceEnd": 204
+        },
+        {
+          "text": "……好像是没有说谎。",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 204,
+          "sourceEnd": 215
+        },
+        {
+          "text": "院长应该知道的！\n这些瓶子到底是什么！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 215,
+          "sourceEnd": 235
+        },
+        {
+          "text": "那和霍鲁特教授的失踪\n会有什么关系呢？",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 235,
+          "sourceEnd": 255
+        },
+        {
+          "text": "哼，一定不是好事！\n走！鲁迪！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 255,
+          "sourceEnd": 271
+        },
+        {
+          "text": "啊！等等我！\n不要把我一个人留在这儿呀！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 271,
+          "sourceEnd": 291
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "sourceRecord": "cn_39b7b3_19_1",
+      "pages": [
+        {
+          "text": "怎、怎么了？\n这么气势汹汹的？",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 16
+        },
+        {
+          "text": "怪物都消灭掉了吗？",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 16,
+          "sourceEnd": 26
+        },
+        {
+          "text": "哦，对！您委托我们的工作\n已经完成了……",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 26,
+          "sourceEnd": 47
+        },
+        {
+          "text": "只是，还有点事想问问您！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 47,
+          "sourceEnd": 60
+        },
+        {
+          "text": "……",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 60,
+          "sourceEnd": 63
+        },
+        {
+          "text": "在地下室里有些奇怪的东西，\n不是我看错了吧？",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 63,
+          "sourceEnd": 86
+        },
+        {
+          "text": "……",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 86,
+          "sourceEnd": 89
+        },
+        {
+          "text": "你！一定隐瞒了什么吧！",
+          "portrait": 2,
+          "panels": [
+            6
+          ],
+          "sourceStart": 89,
+          "sourceEnd": 101
+        },
+        {
+          "text": "在这个世界上，我第六厌恶的事情\n就是被人蒙在鼓里，什么都不知道！",
+          "portrait": 2,
+          "panels": [
+            6
+          ],
+          "sourceStart": 101,
+          "sourceEnd": 134
+        },
+        {
+          "text": "呜……呜……好难受！放手……\n我说……我都说……",
+          "portrait": 14,
+          "panels": [
+            6
+          ],
+          "sourceStart": 134,
+          "sourceEnd": 159
+        },
+        {
+          "text": "最近，出现了很多具有新形态的\n怪物。这事你们知道吧？",
+          "portrait": 14,
+          "panels": [
+            6
+          ],
+          "sourceStart": 159,
+          "sourceEnd": 186
+        },
+        {
+          "text": "啊，也多亏了这些怪物，\n我们才不至于为工作发愁啊。",
+          "portrait": 2,
+          "panels": [
+            6
+          ],
+          "sourceStart": 186,
+          "sourceEnd": 212
+        },
+        {
+          "text": "霍鲁特教授查明了怪物的源头就是在\n生命之谷，于是前往那里展开调查。",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 212,
+          "sourceEnd": 245
+        },
+        {
+          "text": "这是3个月前的事了……",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 245,
+          "sourceEnd": 257
+        },
+        {
+          "text": "后来，据他们讲在那里面\n竟发现了古代超文明的遗迹！",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 257,
+          "sourceEnd": 283
+        },
+        {
+          "text": "调查队带回了怪物的培养瓶之后，\n很快又开始了第二次调查。可是……",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 283,
+          "sourceEnd": 316
+        },
+        {
+          "text": "一个人也没回来……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 316,
+          "sourceEnd": 326
+        },
+        {
+          "text": "……是的，汉恩……",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 326,
+          "sourceEnd": 336
+        },
+        {
+          "text": "那你为什么不派出搜索队，\n还下令禁止进入生命之谷！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 336,
+          "sourceEnd": 362
+        },
+        {
+          "text": "不是的！搜索队……\n搜索队派去了！可是……",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 362,
+          "sourceEnd": 384
+        },
+        {
+          "text": "出了什么事？",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 384,
+          "sourceEnd": 391
+        },
+        {
+          "text": "当时，一个自称「杰奥」的男人\n出现在我眼前……",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 391,
+          "sourceEnd": 415
+        },
+        {
+          "text": "杰奥……听说过……\n那个邪恶的魔道士杰奥！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 415,
+          "sourceEnd": 437
+        },
+        {
+          "text": "你好啊……\n蒙塔比亚学院的院长先生……",
+          "portrait": 19,
+          "panels": [
+            7
+          ],
+          "sourceStart": 437,
+          "sourceEnd": 457
+        },
+        {
+          "text": "你！你是谁？",
+          "portrait": 14,
+          "panels": [
+            7
+          ],
+          "sourceStart": 457,
+          "sourceEnd": 464
+        },
+        {
+          "text": "我的名字是杰奥……\n暗黑魔导师杰奥……",
+          "portrait": 19,
+          "panels": [
+            7
+          ],
+          "sourceStart": 464,
+          "sourceEnd": 484
+        },
+        {
+          "text": "不要再把手伸到生命之谷来……",
+          "portrait": 19,
+          "panels": [
+            7
+          ],
+          "sourceStart": 484,
+          "sourceEnd": 499
+        },
+        {
+          "text": "什么……",
+          "portrait": 14,
+          "panels": [
+            7
+          ],
+          "sourceStart": 499,
+          "sourceEnd": 504
+        },
+        {
+          "text": "如果以后再叫人来生命之谷的话……",
+          "portrait": 19,
+          "panels": [
+            7
+          ],
+          "sourceStart": 504,
+          "sourceEnd": 521
+        },
+        {
+          "text": "！！",
+          "portrait": 14,
+          "panels": [
+            8
+          ],
+          "sourceStart": 521,
+          "sourceEnd": 524
+        },
+        {
+          "text": "对生命之谷\n有任何动作都是不可以的……",
+          "portrait": 19,
+          "panels": [
+            8
+          ],
+          "sourceStart": 524,
+          "sourceEnd": 544
+        },
+        {
+          "text": "是一名调查队员……",
+          "portrait": 3,
+          "panels": [
+            8
+          ],
+          "sourceStart": 544,
+          "sourceEnd": 554
+        },
+        {
+          "text": "所以才想不发表生命之谷的事，\n并且秘密的把怪物处理掉是吗？",
+          "portrait": 1,
+          "panels": [
+            8
+          ],
+          "sourceStart": 554,
+          "sourceEnd": 584
+        },
+        {
+          "text": "可是你刚才说的都是什么呀？\n古代超文明的遗迹……杰奥……",
+          "portrait": 1,
+          "panels": [
+            8
+          ],
+          "sourceStart": 584,
+          "sourceEnd": 613
+        },
+        {
+          "text": "好像有些硝烟的味道……",
+          "portrait": 2,
+          "panels": [
+            8
+          ],
+          "sourceStart": 613,
+          "sourceEnd": 625
+        },
+        {
+          "text": "……教授……豁出去了！\n我要去生命之谷！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 625,
+          "sourceEnd": 646
+        },
+        {
+          "text": "嘿！这个时候正是\n沙地虫的产卵期，可要小心呀～",
+          "portrait": 2,
+          "panels": [
+            9
+          ],
+          "sourceStart": 646,
+          "sourceEnd": 670
+        },
+        {
+          "text": "还有，那边山贼也是很多的……",
+          "portrait": 2,
+          "panels": [
+            9
+          ],
+          "sourceStart": 670,
+          "sourceEnd": 685
+        },
+        {
+          "text": "那个……莱娜小姐？",
+          "portrait": 3,
+          "panels": [
+            9
+          ],
+          "sourceStart": 685,
+          "sourceEnd": 695
+        },
+        {
+          "text": "300美塞塔作为必要经费，\n一个子也不能少。",
+          "portrait": 2,
+          "panels": [
+            9
+          ],
+          "sourceStart": 695,
+          "sourceEnd": 718
+        },
+        {
+          "text": "……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 718,
+          "sourceEnd": 721
+        },
+        {
+          "text": "生命之谷就在东北方向！\n抓紧时间出发吧！……（哭泣）",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 721,
+          "sourceEnd": 747
+        }
+      ]
+    },
+    {
+      "id": "commission_repeat",
+      "sourceRecord": "cn_39b7b3_24_1",
+      "pages": [
+        {
+          "text": "一、一切拜托你们了。",
+          "portrait": 14,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 10
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_0",
+      "sourceRecord": "cn_37ee40_83_1",
+      "pages": [
+        {
+          "text": "院长的命令，\n现在任何人都不可以通过这里！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_1",
+      "sourceRecord": "cn_37ee40_83_1",
+      "pages": [
+        {
+          "text": "院长的命令，\n现在任何人都不可以通过这里！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_2",
+      "sourceRecord": "cn_37ee40_64_1",
+      "pages": [
+        {
+          "text": "东北的玛依鲁村是我的家乡。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 14
+        },
+        {
+          "text": "可是最近却一直\n没有给我寄生活费过来。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 14,
+          "sourceEnd": 34
+        },
+        {
+          "text": "不会是忘了吧？没办法，\n只好先找一份打工的活了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 34,
+          "sourceEnd": 59
+        },
+        {
+          "text": "干猎人这行也许还不错吧。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 59,
+          "sourceEnd": 71
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_3",
+      "sourceRecord": "cn_37ee40_66_1",
+      "pages": [
+        {
+          "text": "我还琢磨最近怪物怎么变多了，\n结果城里就出现怪物了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 27
+        },
+        {
+          "text": "这会不会是在预兆著什么？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 27,
+          "sourceEnd": 39
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_4",
+      "sourceRecord": "cn_37ee40_69_1",
+      "pages": [
+        {
+          "text": "这座城市的围墙是很结实的。\n什么样的怪物也甭想进来。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 27
+        },
+        {
+          "text": "所以在城里面出现这些奇异的怪物\n一定有什么原因的。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 27,
+          "sourceEnd": 53
+        },
+        {
+          "text": "我敢肯定这个学院\n一定是在搞什么奇怪的研究。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 53,
+          "sourceEnd": 75
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_5",
+      "sourceRecord": "cn_37ee40_72_1",
+      "pages": [
+        {
+          "text": "我都看见啦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 7
+        },
+        {
+          "text": "那天深夜，几个奇怪的家伙\n在往学院里搬运很大很大的货物。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 7,
+          "sourceEnd": 36
+        },
+        {
+          "text": "就是前不久的事。\n到底是什么东西呢！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 36,
+          "sourceEnd": 54
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_6",
+      "sourceRecord": "cn_37ee40_75_1",
+      "pages": [
+        {
+          "text": "干什么你们？\n别想和我套什么近乎！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 17
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_7",
+      "sourceRecord": "cn_37ee40_77_1",
+      "pages": [
+        {
+          "text": "我是学习地质学的。\n最近这一带的地质变得非常糟糕。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 26
+        },
+        {
+          "text": "这个园子里\n一点作物都长不出来呀。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 26,
+          "sourceEnd": 44
+        },
+        {
+          "text": "我的男友是农学系的，\n成天为这事伤心呢！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 44,
+          "sourceEnd": 64
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_8",
+      "sourceRecord": "cn_37ee40_79_1",
+      "pages": [
+        {
+          "text": "这里还算不错，\n可是玛依鲁村连井水都干枯了啊！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 23
+        }
+      ]
+    },
+    {
+      "id": "npc_16_npc_9",
+      "sourceRecord": "cn_37ee40_81_1",
+      "pages": [
+        {
+          "text": "这段时间学院非常流行\n往喷水池里飞跳的游戏。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 23
+        },
+        {
+          "text": "真的是非常过瘾！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 23,
+          "sourceEnd": 32
+        },
+        {
+          "text": "我说你们是不是也该尽情的\n放松一下，让心情愉快起来呀？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 32,
+          "sourceEnd": 59
+        }
+      ]
+    },
+    {
+      "id": "npc_17_npc_0",
+      "sourceRecord": "cn_37ee40_16_1",
+      "pages": [
+        {
+          "text": "嗯？我没见过你们吧。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 11
+        },
+        {
+          "text": "哇！不要佩带那么危险的东西！\n离、离我远点！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 11,
+          "sourceEnd": 34
+        },
+        {
+          "text": "真是没有礼貌的家伙！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 34,
+          "sourceEnd": 44
+        }
+      ]
+    },
+    {
+      "id": "npc_17_npc_1",
+      "sourceRecord": "cn_37ee40_20_1",
+      "pages": [
+        {
+          "text": "我是学习历史的。这个星球\n从古至今就一直没有过什么好事。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 29
+        },
+        {
+          "text": "再加上现在到处都是\n异常的天气，沙漠化的土地，",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 29,
+          "sourceEnd": 53
+        },
+        {
+          "text": "还有不断下降的出生率……\n唉，未来真的是没有希望了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 53,
+          "sourceEnd": 80
+        },
+        {
+          "text": "你也不至于这么悲观吧！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 80,
+          "sourceEnd": 91
+        }
+      ]
+    },
+    {
+      "id": "npc_17_npc_2",
+      "sourceRecord": "cn_37ee40_24_1",
+      "pages": [
+        {
+          "text": "那些怪物真的很吓人，\n很多人都想著逃出去。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 22
+        },
+        {
+          "text": "不过院长却跟什么事都没发生\n似的，还叫大家一定要保持冷静呢。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 22,
+          "sourceEnd": 52
+        }
+      ]
+    },
+    {
+      "id": "npc_17_npc_3",
+      "sourceRecord": "cn_37ee40_31_1",
+      "pages": [
+        {
+          "text": "就在半年前，\n地壳的运动突然变得剧烈起来。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 22
+        },
+        {
+          "text": "而且同时还涌现出了大量的怪物！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 22,
+          "sourceEnd": 38
+        },
+        {
+          "text": "照这样子下去的话……\n唉，我们的星球就真要完蛋了……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 38,
+          "sourceEnd": 65
+        },
+        {
+          "text": "你光这么\n唉声叹气的也没用呀，大叔！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 65,
+          "sourceEnd": 83
+        }
+      ]
+    },
+    {
+      "id": "npc_17_npc_4",
+      "sourceRecord": "cn_37ee40_34_1",
+      "pages": [
+        {
+          "text": "一千年前，\n由于“生命之母”的毁坏，",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 19
+        },
+        {
+          "text": "使社会生活陷入极度的混乱。\n后来……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 19,
+          "sourceEnd": 38
+        },
+        {
+          "text": "帕尔玛行星爆炸的大碎片\n直接击中了蒙塔比亚的各个地方。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 38,
+          "sourceEnd": 66
+        },
+        {
+          "text": "古时的文明就这样消亡了。\n而这一事件就被称作“大爆炸”。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 66,
+          "sourceEnd": 95
+        },
+        {
+          "text": "……啊、你们不是学生呀。\n不好意思。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 95,
+          "sourceEnd": 113
+        }
+      ]
+    },
+    {
+      "id": "npc_18_npc_0",
+      "sourceRecord": "cn_39b7b3_16_1",
+      "pages": [
+        {
+          "text": "嗯……院长说要委托的猎人\n究竟是什么样的人呢？",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 24
+        },
+        {
+          "text": "如果是能靠得住的人就太好了。",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 24,
+          "sourceEnd": 38
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_0",
+      "sourceRecord": "cn_37ee40_0_1",
+      "pages": [
+        {
+          "text": "你、你们是猎人吗？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 10
+        },
+        {
+          "text": "请赶快把怪物消灭掉吧。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 10,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_1",
+      "sourceRecord": "cn_37ee40_4_1",
+      "pages": [
+        {
+          "text": "大约一个月以前\n地下室里就有怪物出现了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        },
+        {
+          "text": "因为害怕都不能\n进行研究工作！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 21,
+          "sourceEnd": 36
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_2",
+      "sourceRecord": "cn_37ee40_8_1",
+      "pages": [
+        {
+          "text": "你就是院长委托的猎人？\n就你这样的小孩？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        },
+        {
+          "text": "不会吧？哭鼻子的话\n我是不会帮你的。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 21,
+          "sourceEnd": 39
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_3",
+      "sourceRecord": "cn_37ee40_13_1",
+      "pages": [
+        {
+          "text": "这里是蒙塔比亚学院。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 11
+        },
+        {
+          "text": "我们探索宇宙的真理，\n积攒丰富的学问。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 11,
+          "sourceEnd": 31
+        },
+        {
+          "text": "是蒙塔比亚最大的研究机构。\n怎么样，了不起吧？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 31,
+          "sourceEnd": 55
+        },
+        {
+          "text": "真是个有趣的地方呀，莱娜。",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 55,
+          "sourceEnd": 69
+        },
+        {
+          "text": "是吗？我可没兴趣！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 69,
+          "sourceEnd": 78
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_4",
+      "sourceRecord": "cn_37ee40_28_1",
+      "pages": [
+        {
+          "text": "院长办公室就在那边的最里面。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 15
+        },
+        {
+          "text": "不过院长他人最近有些怪怪的。\n好像对什么发怵似的。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 15,
+          "sourceEnd": 40
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_5",
+      "sourceRecord": "cn_37ee40_36_1",
+      "pages": [
+        {
+          "text": "以前，\n亚鲁格尔太阳系有三颗行星的。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 19
+        },
+        {
+          "text": "第一行星“帕尔玛”\n在“大爆炸”的时候就毁灭掉了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 19,
+          "sourceEnd": 45
+        },
+        {
+          "text": "现在就剩下“得索利斯”\n和我们所居住的“蒙塔比亚”了……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 45,
+          "sourceEnd": 73
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_6",
+      "sourceRecord": "cn_37ee40_38_1",
+      "pages": [
+        {
+          "text": "早在一千年前，我们的祖先\n好像就已经有能遨游宇宙的飞船了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 30
+        },
+        {
+          "text": "可现在却只能从望远镜中\n看看那漂在遥远天边的得索利斯了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 30,
+          "sourceEnd": 59
+        },
+        {
+          "text": "啊一一真想去一次得索利斯呀！\n就一次也好呀！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 59,
+          "sourceEnd": 82
+        },
+        {
+          "text": "去别的星星上吗？\n这话听起来就像是在做梦呢。",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 82,
+          "sourceEnd": 104
+        }
+      ]
+    },
+    {
+      "id": "npc_19_npc_7",
+      "sourceRecord": "cn_37ee40_41_1",
+      "pages": [
+        {
+          "text": "鲁迪，可找到你了！\n跑到哪儿闲逛去了？！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        },
+        {
+          "text": "莱娜！我……",
+          "portrait": 1,
+          "panels": [],
+          "sourceStart": 21,
+          "sourceEnd": 28
+        },
+        {
+          "text": "好了好了，赶快跟我去见院长！\n问问他具体要委托我们做什么吧。",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 28,
+          "sourceEnd": 58
+        }
+      ]
+    },
+    {
+      "id": "npc_20_npc_1",
+      "sourceRecord": "cn_39b7b3_8_1",
+      "pages": [
+        {
+          "text": "这件事不发表还等著做什么呀！\n真是没脑子的家伙！",
+          "portrait": 13,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 24
+        }
+      ]
+    },
+    {
+      "id": "npc_20_npc_2",
+      "sourceRecord": "cn_39b7b3_12_1",
+      "pages": [
+        {
+          "text": "呀、各位，好久不见了！",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 12
+        },
+        {
+          "text": "不过……还是不行呀……\n学院的领导实在太顽固了。",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 12,
+          "sourceEnd": 37
+        },
+        {
+          "text": "如果这么胆小怕事的话，\n什么事也做不成了。",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 37,
+          "sourceEnd": 58
+        }
+      ]
+    },
+    {
+      "id": "npc_24_npc_0",
+      "sourceRecord": "cn_37ee40_87_1",
+      "pages": [
+        {
+          "text": "这里是蒙塔比亚学院的学生宿舍。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 16
+        },
+        {
+          "text": "我吗？\n我就是这里的管理人呀。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 16,
+          "sourceEnd": 31
+        }
+      ]
+    },
+    {
+      "id": "npc_24_npc_1",
+      "sourceRecord": "cn_37ee40_93_1",
+      "pages": [
+        {
+          "text": "哎呀呀……明天就要交报告了，\n可我一笔还没动呢！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 24
+        }
+      ]
+    },
+    {
+      "id": "npc_24_npc_2",
+      "sourceRecord": "cn_37ee40_95_1",
+      "pages": [
+        {
+          "text": "去什么学院呀，\n还是在这里舒舒服服的好。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 20
+        }
+      ]
+    },
+    {
+      "id": "npc_24_npc_3",
+      "sourceRecord": "cn_37ee40_99_1",
+      "pages": [
+        {
+          "text": "隔壁的那个女生，\n一直在信仰一种奇怪的宗教。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 23
+        },
+        {
+          "text": "前一阵子突然就不见了踪影。\n到底会去了哪里呢？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 23,
+          "sourceEnd": 46
+        }
+      ]
+    },
+    {
+      "id": "npc_24_npc_4",
+      "sourceRecord": "cn_37ee40_106_1",
+      "pages": [
+        {
+          "text": "我……究竟做了什么呢？\n怎么我一回想以前的事头就疼？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 26
+        }
+      ]
+    },
+    {
+      "id": "npc_24_npc_5",
+      "sourceRecord": "cn_37ee40_103_1",
+      "pages": [
+        {
+          "text": "呀一一人家正在换衣服呀！\n快出去快出去！！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_25_npc_0",
+      "sourceRecord": "cn_37ee40_42_1",
+      "pages": [
+        {
+          "text": "嗯？\n是客人来啦，真是少见哪。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 16
+        },
+        {
+          "text": "实在不好意思。\n因为这里是一座学院式的城市，",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 16,
+          "sourceEnd": 39
+        },
+        {
+          "text": "所以旅店这样的地方\n是很冷清的。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 39,
+          "sourceEnd": 55
+        }
+      ]
+    },
+    {
+      "id": "npc_26_npc_0",
+      "sourceRecord": "cn_37ee40_44_1",
+      "pages": [
+        {
+          "text": "大家都说有可怕的怪物出没，\n所以晚上千万不要出门哟……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 27
+        }
+      ]
+    },
+    {
+      "id": "npc_26_npc_1",
+      "sourceRecord": "cn_37ee40_47_1",
+      "pages": [
+        {
+          "text": "只是几个怪物而已\n有什么好怕的嘛！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 18
+        },
+        {
+          "text": "妈妈也太操心了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 18,
+          "sourceEnd": 26
+        }
+      ]
+    },
+    {
+      "id": "npc_27_npc_0",
+      "sourceRecord": "cn_37ee40_0_1",
+      "pages": [
+        {
+          "text": "你、你们是猎人吗？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 10
+        },
+        {
+          "text": "请赶快把怪物消灭掉吧。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 10,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_28_npc_0",
+      "sourceRecord": "cn_37ee40_62_1",
+      "pages": [
+        {
+          "text": "学院的学生也真是的，\n成天的瞎折腾！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 19
+        },
+        {
+          "text": "这段日子他们总是往喷水池里\n跳著玩，弄得乱七八糟的！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 19,
+          "sourceEnd": 46
+        },
+        {
+          "text": "也不想想这么做\n会给旁人带来多大的麻烦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 46,
+          "sourceEnd": 67
+        },
+        {
+          "text": "真是，也没人管管他们……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 67,
+          "sourceEnd": 79
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_0",
+      "sourceRecord": "cn_37ee40_127_1",
+      "pages": [
+        {
+          "text": "这里是玛依鲁村。\n看，这个新建的沙地虫牧场怎么样？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 26
+        },
+        {
+          "text": "很招人喜爱是不是？\n今后就可以靠这个招揽游客了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 26,
+          "sourceEnd": 50
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_1",
+      "sourceRecord": "cn_37ee40_111_1",
+      "pages": [
+        {
+          "text": "看见外面的流沙了吗？\n面积还在不断的扩大呢。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 23
+        },
+        {
+          "text": "这个镇子还能撑多久呀……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 23,
+          "sourceEnd": 35
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_2",
+      "sourceRecord": "cn_37ee40_112_1",
+      "pages": [
+        {
+          "text": "这一带的土地以前也是很肥沃的，\n农业生产十分发达。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 26
+        },
+        {
+          "text": "但到了现在，\n井呀、田呀，全都干掉了……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 26,
+          "sourceEnd": 46
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_3",
+      "sourceRecord": "cn_37ee40_113_1",
+      "pages": [
+        {
+          "text": "要去生命之谷吗？\n那你们到塞玛村打听打听吧。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 23
+        },
+        {
+          "text": "从这里再往东北去就是塞玛了。\n可是呢……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 23,
+          "sourceEnd": 44
+        },
+        {
+          "text": "最近都说那里没有什么人迹了。\n是不是发生了什么可怕的事呀？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 44,
+          "sourceEnd": 73
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_4",
+      "sourceRecord": "cn_37ee40_115_1",
+      "pages": [
+        {
+          "text": "听说最近\n有一种奇怪的宗教非常流行。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 19
+        },
+        {
+          "text": "据说是一个一身黑色装束的男人推广\n开的。是什么名字来著……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 19,
+          "sourceEnd": 48
+        },
+        {
+          "text": "对，是叫杰奥！\n没错，就是叫杰奥。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 48,
+          "sourceEnd": 65
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_5",
+      "sourceRecord": "cn_37ee40_117_1",
+      "pages": [
+        {
+          "text": "看流沙对面的那座城堡……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 13
+        },
+        {
+          "text": "仿佛就一夜之间建起来似的。\n也许只是心理作用吧。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 13,
+          "sourceEnd": 37
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_6",
+      "sourceRecord": "cn_37ee40_119_1",
+      "pages": [
+        {
+          "text": "沙土飞得到处都是，\n再怎么扫也没用呀！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 19
+        }
+      ]
+    },
+    {
+      "id": "npc_29_npc_7",
+      "sourceRecord": "cn_37ee40_120_1",
+      "pages": [
+        {
+          "text": "塞玛被毁掉了……\n真的吗？有没有人去确认一下呀？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 25
+        },
+        {
+          "text": "我？我不行，我很忙的。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 25,
+          "sourceEnd": 36
+        }
+      ]
+    },
+    {
+      "id": "npc_31_npc_2",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_31_npc_3",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_32_npc_0",
+      "sourceRecord": "cn_37ee40_122_1",
+      "pages": [
+        {
+          "text": "我的儿子\n一个人在蒙塔比亚学院。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 17
+        },
+        {
+          "text": "但最近收成不好，\n连生活费都给不了他了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 17,
+          "sourceEnd": 38
+        },
+        {
+          "text": "真担心\n他在那儿能不能吃得好……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 38,
+          "sourceEnd": 54
+        }
+      ]
+    },
+    {
+      "id": "npc_32_npc_1",
+      "sourceRecord": "cn_37ee40_123_1",
+      "pages": [
+        {
+          "text": "这片地无论怎么耕，\n最后都免不了要荒掉的……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 22
+        }
+      ]
+    },
+    {
+      "id": "npc_32_npc_2",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_32_npc_3",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_34_npc_0",
+      "sourceRecord": "cn_37ee40_124_1",
+      "pages": [
+        {
+          "text": "我也正在为考上蒙塔比亚学院\n而努力呢。阿姨，不要打扰我呀！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 30
+        },
+        {
+          "text": "阿、阿姨……",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 30,
+          "sourceEnd": 36
+        }
+      ]
+    },
+    {
+      "id": "npc_34_npc_1",
+      "sourceRecord": "cn_37ee40_126_1",
+      "pages": [
+        {
+          "text": "本来是想让儿子继承家里的农活的。\n可是他却……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 23
+        },
+        {
+          "text": "不过农田现在这种情况，\n也真是没办法呀。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 23,
+          "sourceEnd": 43
+        }
+      ]
+    },
+    {
+      "id": "npc_34_npc_2",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_34_npc_3",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_35_npc_0",
+      "sourceRecord": "cn_37ee40_134_1",
+      "pages": [
+        {
+          "text": "丈夫一个人用仅有的一点钱辛辛苦苦\n才建起来那个沙地虫牧场。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 29
+        },
+        {
+          "text": "不过会有人来看那样的东西吗……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 29,
+          "sourceEnd": 44
+        }
+      ]
+    },
+    {
+      "id": "npc_35_npc_1",
+      "sourceRecord": "cn_37ee40_138_1",
+      "pages": [
+        {
+          "text": "我是旅店老板娘的独生女。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 13
+        },
+        {
+          "text": "可我干的活\n一点都帮不上家里的忙……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 13,
+          "sourceEnd": 31
+        }
+      ]
+    },
+    {
+      "id": "npc_35_npc_2",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_35_npc_3",
+      "sourceRecord": "cn_37ee40_220_1",
+      "pages": [
+        {
+          "text": "霍鲁特教授……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "喂、别磨磨蹭蹭的啦！\n赶快去莫尔卡姆呀！",
+          "portrait": 2,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 28
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_0",
+      "sourceRecord": "cn_37ee40_144_1",
+      "pages": [
+        {
+          "text": "啊、是你们救了我们村子的人吧？\n太谢谢啦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_1",
+      "sourceRecord": "cn_37ee40_149_1",
+      "pages": [
+        {
+          "text": "村子北边的那座桥坏掉了。\n我猜多半也是杰奥干的！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 25
+        },
+        {
+          "text": "现在正有人在抓紧修复，\n相信很快就可以通过了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 25,
+          "sourceEnd": 48
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_2",
+      "sourceRecord": "cn_37ee40_155_1",
+      "pages": [
+        {
+          "text": "在北边桥的那头\n掉下来一块好大的陨石！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 20
+        },
+        {
+          "text": "那鲁亚村应该就在那附近的，\n希望没什么事吧。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 20,
+          "sourceEnd": 42
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_3",
+      "sourceRecord": "cn_37ee40_160_1",
+      "pages": [
+        {
+          "text": "怪物出来了，杰奥也来了……\n难道这个村子被诅咒了吗……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 27
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_4",
+      "sourceRecord": "cn_37ee40_163_1",
+      "pages": [
+        {
+          "text": "我也不太清楚生命之谷的事。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 14
+        },
+        {
+          "text": "因为一直说是圣地，\n所以也就没人靠近那里了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 14,
+          "sourceEnd": 37
+        },
+        {
+          "text": "不过有时能听到里面传出来什么东西\n低吼的声音！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 37,
+          "sourceEnd": 59
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_5",
+      "sourceRecord": "cn_37ee40_168_1",
+      "pages": [
+        {
+          "text": "都是那个什么调查团一来，糟蹋了生\n命之谷，才惹出了这样的事来！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 31
+        },
+        {
+          "text": "蒙塔比亚学院的人，\n赶快给我回去！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 31,
+          "sourceEnd": 49
+        },
+        {
+          "text": "……",
+          "portrait": 3,
+          "panels": [],
+          "sourceStart": 49,
+          "sourceEnd": 51
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_6",
+      "sourceRecord": "cn_37ee40_172_1",
+      "pages": [
+        {
+          "text": "这里是塞玛。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 7
+        },
+        {
+          "text": "生命之谷就在里面。\n不过劝你们还是离它远点的好。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 7,
+          "sourceEnd": 31
+        }
+      ]
+    },
+    {
+      "id": "npc_36_npc_7",
+      "sourceRecord": "cn_37ee40_144_1",
+      "pages": [
+        {
+          "text": "啊、是你们救了我们村子的人吧？\n太谢谢啦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_37_npc_0",
+      "sourceRecord": "cn_37ee40_176_1",
+      "pages": [
+        {
+          "text": "我的丈夫去了艾多做生意。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 13
+        },
+        {
+          "text": "可是桥坏了，\n他一定正在为回不来而发愁呢！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 13,
+          "sourceEnd": 34
+        }
+      ]
+    },
+    {
+      "id": "npc_37_npc_1",
+      "sourceRecord": "cn_37ee40_181_1",
+      "pages": [
+        {
+          "text": "过了那鲁亚就是艾多了。\n那里是一座好大好大的城市吧？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 27
+        },
+        {
+          "text": "真想去一次呀。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 27,
+          "sourceEnd": 34
+        }
+      ]
+    },
+    {
+      "id": "npc_37_npc_2",
+      "sourceRecord": "cn_37ee40_184_1",
+      "pages": [
+        {
+          "text": "生命之圣地……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 8
+        },
+        {
+          "text": "为什么要这么称呼它，\n为什么要这么供奉它呢？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 8,
+          "sourceEnd": 31
+        },
+        {
+          "text": "我这个老糊涂是不晓得了哟。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 31,
+          "sourceEnd": 44
+        }
+      ]
+    },
+    {
+      "id": "npc_38_npc_0",
+      "sourceRecord": "cn_37ee40_144_1",
+      "pages": [
+        {
+          "text": "啊、是你们救了我们村子的人吧？\n太谢谢啦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_38_npc_1",
+      "sourceRecord": "cn_37ee40_144_1",
+      "pages": [
+        {
+          "text": "啊、是你们救了我们村子的人吧？\n太谢谢啦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_39_npc_0",
+      "sourceRecord": "cn_37ee40_144_1",
+      "pages": [
+        {
+          "text": "啊、是你们救了我们村子的人吧？\n太谢谢啦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "npc_40_npc_0",
+      "sourceRecord": "cn_37ee40_201_1",
+      "pages": [
+        {
+          "text": "太好了，\n一切又都恢复成原来的样子了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 20
+        },
+        {
+          "text": "不过，\n杰奥不会再来袭击了吧？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 20,
+          "sourceEnd": 36
+        },
+        {
+          "text": "主要是这些孩子，\n万一要是守护不住他们的话……",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 36,
+          "sourceEnd": 59
+        }
+      ]
+    },
+    {
+      "id": "npc_40_npc_1",
+      "sourceRecord": "cn_37ee40_206_1",
+      "pages": [
+        {
+          "text": "杰奥把手举起的瞬间，\n我眼前就立马变得漆黑一片了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 26
+        },
+        {
+          "text": "我醒过来的时候，\n就看见你们在那边站著了。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 26,
+          "sourceEnd": 47
+        }
+      ]
+    },
+    {
+      "id": "npc_40_npc_2",
+      "sourceRecord": "cn_37ee40_192_1",
+      "pages": [
+        {
+          "text": "突然有一个\n穿著黑色衣服的男人闯了进来。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 20
+        }
+      ]
+    },
+    {
+      "id": "npc_40_npc_3",
+      "sourceRecord": "cn_37ee40_197_1",
+      "pages": [
+        {
+          "text": "妈妈说要我藏在这儿……\n外面到底怎么了？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        },
+        {
+          "text": "妈妈……爸爸……呜一",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 21,
+          "sourceEnd": 31
+        }
+      ]
+    },
+    {
+      "id": "npc_41_npc_0",
+      "sourceRecord": "cn_37ee40_192_1",
+      "pages": [
+        {
+          "text": "突然有一个\n穿著黑色衣服的男人闯了进来。",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 20
+        }
+      ]
+    },
+    {
+      "id": "npc_41_npc_1",
+      "sourceRecord": "cn_37ee40_197_1",
+      "pages": [
+        {
+          "text": "妈妈说要我藏在这儿……\n外面到底怎么了？",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        },
+        {
+          "text": "妈妈……爸爸……呜一",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 21,
+          "sourceEnd": 31
+        }
+      ]
+    },
+    {
+      "id": "npc_42_npc_0",
+      "sourceRecord": "cn_37ee40_144_1",
+      "pages": [
+        {
+          "text": "啊、是你们救了我们村子的人吧？\n太谢谢啦！",
+          "portrait": 0,
+          "panels": [],
+          "sourceStart": 0,
+          "sourceEnd": 21
+        }
+      ]
+    },
+    {
+      "id": "mile_ranch_giant",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这里是玛依鲁村。\n我身后是沙地虫牧场……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "可是由于投食过多，\n那只沙地虫已经变得特别大个！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "看著都怪吓人的。\n得想个什么办法……"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "莱娜：你们就是猎人吧？既然这头巨型沙地虫快把围栏冲垮了，这单驱除委托就交给我们吧！"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "鲁迪：好大一条沙地虫！！大家小心，它从沙坑里钻出来了！"
+        }
+      ]
+    },
+    {
+      "id": "mile_ranch_cleared",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "牧场主人：太感谢你们这些猎人了！巨型沙地虫总算老实了，这是500美塞塔报酬，请收下！"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "莱娜：哼哼，轻而易举！汉恩，我们继续往东北方向过桥前往【塞玛村】找霍鲁特教授吧！"
+        }
+      ]
+    },
+    {
+      "id": "zema_holt_petrified",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "啊！霍鲁特教授！"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "这到底是怎么了？"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "……好像是古代的咒语？\n难道现在还会有人用这些吗？"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "没有能复原的方法了吗？"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "我听说有一种叫「阿尔沙林」的药能够解除石化的，不过……"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "那在什么地方有啊？"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "我曾经在蒙塔比亚人的村子听到过，可那已经是很久以前的事了。"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "你说蒙塔比亚人的村子……"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "从这里一直往南走，\n就是莫尔卡姆村。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "好！那么赶快去吧！"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "嗯……到莫尔卡姆的话，\n给你打打折，就500美塞塔吧。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "……恶魔。"
+        }
+      ]
+    },
+    {
+      "id": "zema_statue_inspect",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "汉恩：冰冷坚硬的石像……塞玛村的居民们连逃跑瞬间的表情都被杰奥的古代黑魔术凝固了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "莱娜：必须尽快找到能解除石化的秘药「阿尔沙林」，否则霍鲁特教授和村民们就危险了。"
+        }
+      ]
+    },
+    {
+      "id": "zema_birth_valley_sealed",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "被岩石堵上了。"
+        },
+        {
+          "portrait": 14,
+          "panels": [],
+          "text": "希德……"
+        }
+      ]
+    },
+    {
+      "id": "shop_weapon_open",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "武器店老板：欢迎光临蒙塔比亚猎人武器铺！要看看刚锻造好的陶瓷大剑、激光步枪和钛合金护甲吗？"
+        }
+      ]
+    },
+    {
+      "id": "shop_item_open",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "道具店老板：欢迎光临！穿越沙漠和地下迷宫前，记得多备几支回复药与解毒剂！"
+        }
+      ]
+    },
+    {
+      "id": "molcum_rune_reunion",
+      "pages": [
+        {
+          "portrait": 2,
+          "panels": [
+            16
+          ],
+          "text": "斯林！？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "哟！是莱娜！\n好久不见啦！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "莱娜，你们认识？"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "……很久了……"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "哎、那个小鬼也跟着哪？\n还是那副乳臭未干的样子嘛……"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "你说什么！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "行了！鲁迪！\n斯林，这里是怎么了？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "是杰奥干的。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "杰奥！也许把塞玛的人们\n变成石头也是他……"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "哟！脑袋好像变得聪明点啦？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "你、你这家伙！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "好了！……怎么到哪儿\n都是杰奥、杰奥的！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "那家伙到底是什么人？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17,
+            18
+          ],
+          "text": "唉……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "我、我说，\n那阿尔沙林怎么办呀？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "在找阿尔沙林吗？\n去特诺埃看看吧。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "特诺埃？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "从这儿走的话，\n可有点头哪。"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "先往东去克尔普，再从那里往北走，就到了通往特诺埃的山谷了。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "克、克尔普啊……\n不经过那里就好了……"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "？？？"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "总之先去特诺埃吧！\n莱娜小姐？"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "嗯……没办法。\n那就去吧！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17
+          ],
+          "text": "让我也跟你们凑一份子吧？\n正好顺路呀。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17,
+            19
+          ],
+          "text": "！！！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "……真的吗？那太好啦……"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "莱娜！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "好、就这么定了！\n不过那个小鬼可是个累赘呀！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "不许叫我小鬼！我……"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "叫鲁迪是吗？\n嘿嘿……真是个幼稚的名字哟！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "哼……你！就算我被甩下了，\n我也一定会追上来的！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "嗯～别给添麻烦就好。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            16,
+            17,
+            19,
+            20
+          ],
+          "text": "……有种不好的预感呀……哈哈……"
+        }
+      ]
+    },
+    {
+      "id": "krup_saya_reunion",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "萨娅！"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "汉恩！你回来啦！太好了！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "萨娅！我一直想回来看你的……"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "对了，各位，我介绍一下。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "这位是我的……咳咳！\n我的未婚妻一萨娅。"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "未婚妻！？"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "各位好！"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "我叫萨娅。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "萨娅在自己家里办学堂，\n教孩子们读书。"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "哇一一真了不起呀！"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "哪里……\n我只是尽其所能罢了……"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "这两位是猎人莱娜和鲁迪。\n他们给我的工作帮了很多忙的。"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "你们好。"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "汉恩……是很辛苦的工作吧？"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "莱娜小姐，\n拜托你们帮我照顾好汉恩哟。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "不用那么担心，不要紧的。"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "不是！你万一出了什么事，我……"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "萨娅……"
+        },
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "汉恩……"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "……太随便了……"
+        }
+      ]
+    },
+    {
+      "id": "valley_pass_flaeli",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "特诺埃就在这前头吗？"
+        },
+        {
+          "portrait": 13,
+          "panels": [],
+          "text": "哼、怎么有这种东西！\n各位！退后一下！"
+        },
+        {
+          "portrait": 13,
+          "panels": [],
+          "text": "弗雷艾力！（火炎爆射）"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "天、天哪……"
+        },
+        {
+          "portrait": 13,
+          "panels": [],
+          "text": "好了，走吧？"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "刚才那是！！！没见过这样的功夫……和「术」完全不同啊……"
+        },
+        {
+          "portrait": 13,
+          "panels": [],
+          "text": "哼哼……\n你们是不可能见过的……"
+        },
+        {
+          "portrait": 13,
+          "panels": [],
+          "text": "这个，就叫做「魔法」。"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "魔法……！"
+        }
+      ]
+    },
+    {
+      "id": "tonoe_dorin_gryz",
+      "pages": [
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            22
+          ],
+          "text": "莱娜，好啦。\n你就饶了他吧？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            22
+          ],
+          "text": "老前辈他\n本来也没有什么恶意嘛。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            21,
+            22
+          ],
+          "text": "我实在受不了\n这种老打别人坏主意的家伙！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            22
+          ],
+          "text": "多林老前辈，我是来\n拿回放在这儿的东西的。"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            22
+          ],
+          "text": "还有，他们说\n想要阿尔沙林……"
+        },
+        {
+          "portrait": 15,
+          "panels": [
+            21,
+            22
+          ],
+          "text": "哦，是阿尔沙林呀。\n喜欢的话尽管拿去吧。"
+        },
+        {
+          "portrait": 15,
+          "panels": [
+            21,
+            22
+          ],
+          "text": "就放在后面的地下仓库里了。\n你们可以随时去取。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            21
+          ],
+          "text": "太、太谢谢啦！\n莱娜小姐，咱们赶快去吧！"
+        },
+        {
+          "portrait": 15,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "啊、等等！"
+        },
+        {
+          "portrait": 15,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "那个仓库已经很长时间没用了。\n说不定里面很危险呢……"
+        },
+        {
+          "portrait": 15,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "巴克！你给他们带路吧？"
+        },
+        {
+          "portrait": 5,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "是。"
+        },
+        {
+          "portrait": 5,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "……我叫巴克。请多关照。"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "我和多林老前辈还有些事要去办，\n咱们就在这儿分手吧。"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "对了对了，那儿的小鬼！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "什么呀！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            23
+          ],
+          "text": "不要有给杰奥点颜色看看\n什么的想法，那太不理智了！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "嗯……？"
+        },
+        {
+          "portrait": 5,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "……"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "现在的你，还远没有\n那么多的手段来对付他！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "好了，\n有缘的话我们还会再见面的。"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "莱娜……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "嗯……？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "保重啊。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "我……？\n对付杰奥……？"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            21,
+            23,
+            24
+          ],
+          "text": "……"
+        }
+      ]
+    },
+    {
+      "id": "tonoe_storage_open",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "呼……全锈住了，打不开呀！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "噢，开这个需要一点窍门的。"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "这么着……握住这里……\n一、二，走！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "打开啦！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "行了，走吧。"
+        }
+      ]
+    },
+    {
+      "id": "tonoe_alshaline_found",
+      "pages": [
+        {
+          "portrait": 2,
+          "panels": [
+            25
+          ],
+          "text": "这个就是阿尔沙林了……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            25
+          ],
+          "text": "太好啦！\n赶快返回塞玛去救大家吧！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "那……\n你们把我也带上行吗？"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "我的家乡被杰奥给毁了……\n父亲、母亲也都……没能守护好……"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "无论如何，\n我都一定要报这个仇！"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "可是等一下，巴克！"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "我们并不是专门\n为了打倒吉奥才出来的呀……"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "是不是因为开始跟你们\n一起的那个高个子说的话？"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "那个……那家伙随便说的……"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "不管怎样，我是绝不能\n在这个村子里一直这么消沉下去的！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "即使你说不行，\n我也要去的！"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "巴克……"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "好了，鲁迪。这样不也挺好吗？\n有巴克跟着可以帮不少忙……"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "而且这以后会怎么样，\n谁也不知道不是吗？"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "太好了。\n再次请多关照！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "……没问题啦，\n赶快出发吧。"
+        }
+      ]
+    },
+    {
+      "id": "zema_holt_cured",
+      "pages": [
+        {
+          "portrait": 23,
+          "panels": [
+            35
+          ],
+          "text": "哦？这不是汉恩嘛！\n我说这里真是一个了不得的地方啊！"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            35
+          ],
+          "text": "到处都是古代文明的遗产！\n正好，你也来……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            35
+          ],
+          "text": "霍鲁特教授！先不要说这些了！您就在刚才还被杰奥变成了石头来著呢。"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            35
+          ],
+          "text": "嗯？是吗？\n可你看我现在不是一点事都没有嘛！"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            35
+          ],
+          "text": "好啦！汉恩！\n马上开始新一轮调查！"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            35
+          ],
+          "text": "是！"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            35
+          ],
+          "text": "对了，你还是回学院\n把事情的经过汇报一下吧。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            35
+          ],
+          "text": "……好。"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            35
+          ],
+          "text": "行了！\n向生命之谷内部出发！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            35,
+            36
+          ],
+          "text": "真是个古怪的老头儿……\n不过总算把事情解决了。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            35,
+            36
+          ],
+          "text": "实在抱歉，也没向你们道声谢……教授就是那样的人……"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            35,
+            36
+          ],
+          "text": "没关系的，汉恩！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            35,
+            36
+          ],
+          "text": "好了，完成一件任务都快累死了。\n今天就好好休息休息吧，鲁迪？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            35,
+            36
+          ],
+          "text": "嗯！"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            35,
+            36,
+            39
+          ],
+          "text": "我准备回学院了。到现在\n发生的这些事都得去汇报一下。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            35,
+            36,
+            39
+          ],
+          "text": "嗯……巴克呢？"
+        },
+        {
+          "portrait": 5,
+          "panels": [
+            35,
+            36,
+            39
+          ],
+          "text": "我？我……要去打倒杰奥。\n即使就我自己！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            35,
+            36,
+            39
+          ],
+          "text": "那太胡来了！"
+        },
+        {
+          "portrait": 5,
+          "panels": [
+            35,
+            36,
+            39
+          ],
+          "text": "我不管这是不是胡来！\n我……已经决定了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            35,
+            36,
+            39,
+            40,
+            41
+          ],
+          "text": "……我们的工作\n也告一段落了……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            35,
+            36,
+            39,
+            40,
+            41
+          ],
+          "text": "按道理是该回\n猎人行会所在的艾多城了……"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            35,
+            36,
+            39,
+            40,
+            41
+          ],
+          "text": "哇一一一一！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            35,
+            36,
+            39,
+            40,
+            41,
+            42
+          ],
+          "text": "什么！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            35,
+            36,
+            39,
+            40,
+            41,
+            42
+          ],
+          "text": "是惨叫声！"
+        }
+      ]
+    },
+    {
+      "id": "bioplant_seed_rika",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [
+            48
+          ],
+          "text": "教授！！！您没事吧！"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            48
+          ],
+          "text": "哦、是汉恩！\n你是来救我的吗？好样的！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48
+          ],
+          "text": "这儿好像挺安全的。\n不过你竟然能自己跑过来！？"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            48
+          ],
+          "text": "啊、不，是这个人\n把我从危险中救出来的。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48
+          ],
+          "text": "？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "各位好。\n欢迎你们。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "你是……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "我叫法儿。\n请多关照。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……法儿……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "那耳朵……！你是什么人……？\n还有这里到底是……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "这里是生物工厂……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "是一千年前的文明\n所制造的生命工程研究设施。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这莫非就是古代超文明……！\n难道还在运转吗！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的。\n而且不只这里一处。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "其它还有很多系统\n仍然在维持著原有机能。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这些系统在「大爆炸」后控制著蒙塔比亚的气候、地壳、生态等等……\n人类才由此避免了灭亡的。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这是真的吗……？"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "可是…如果像你所说的，那最近的\n环境破坏怎么会这么严重呢……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "控制系统一直维持著机能，并且保持在使你们能够基本生存的环境水平。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "但是，正是这些系统，\n最近却开始接连的失控了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "鲁迪……你懂吗？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "哎？……不太懂……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "那么最近增多的生化怪物……\n难道就是从这里……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的……很遗憾……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」就在后面，\n你们还是去问问他吧。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "……这边请。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」？？"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "我说、那个\n叫希德的人在哪儿呀？"
+        },
+        {
+          "portrait": 14,
+          "panels": [],
+          "text": "就在眼前啊。"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "哎……什、什么？"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我就是生物工厂的\n管理电脑「希德」。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "天、天哪……！人工智慧！！"
+        },
+        {
+          "portrait": 23,
+          "panels": [],
+          "text": "不敢相信！！！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "正如刚才法儿所说，这里也\n不例外的开始失控了。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "系统已经脱离我的控制，\n并继续制造危害性怪物。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "果然如此……！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "如果这样继续\n放任系统失控的话……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "怪物成灾、气候异常还有\n地壳变动就会愈演愈烈……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "蒙塔比亚就只有灭亡了……！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "…… ……"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "这、这、这如何是好！"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "那唯一的办法就只有关闭系统吧！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "但是关闭系统的话\n生存的环境就没有保证了……！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "那也要比乱作一团强！"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "可这些系统\n不是到处都有吗？"
+        },
+        {
+          "portrait": 14,
+          "panels": [],
+          "text": "那没关系。「那鲁巴斯」是\n负责向各系统供给能量的工厂。"
+        },
+        {
+          "portrait": 14,
+          "panels": [],
+          "text": "只要将它关闭，\n全部的系统也就停止运转了。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "但首先请去救那鲁巴斯的\n管理机器人「芙蕾娜」！"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            53
+          ],
+          "text": "只有她才能关闭那鲁巴斯！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            53
+          ],
+          "text": "你说去救她？\n这话是什么意思？"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            53
+          ],
+          "text": "芙蕾娜现在被一个\n叫杰奥的男人抓去了。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            53
+          ],
+          "text": "又是杰奥！！"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            53
+          ],
+          "text": "这家伙到底是什么人！？"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            53
+          ],
+          "text": "至于杰奥是\n什么人我也不清楚。"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            53
+          ],
+          "text": "可是杰奥监禁\n芙蕾娜的情报绝对可靠。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            53
+          ],
+          "text": "知道了，去救那个\n芙蕾娜就好了吧？"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            53
+          ],
+          "text": "可她到底\n被抓去哪儿了？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            53
+          ],
+          "text": "是在杰奥的城堡里……\n名字叫「杰奥之城」……！"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            53,
+            54
+          ],
+          "text": "那好像是……\n在玛依鲁流沙的对面……？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            53,
+            54
+          ],
+          "text": "那座阴森的城堡！！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            53,
+            54
+          ],
+          "text": "要去那个地方，只能从\n塞玛北边绕过去了……"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "得绕很远呢……不过话都\n说到这儿了不去也不行了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "哼哼……好像很久\n都没有这么兴奋了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "顺道儿\n再把那个杰奥也办掉！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "好啊！就这么办！"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            55
+          ],
+          "text": "你们决定去了？那么\n请把法儿……也带上吧。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            55
+          ],
+          "text": "这孩子到底是什么人？连这种程度的事情都能知道得这么详细……"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            55
+          ],
+          "text": "是……我的孩子。"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            55
+          ],
+          "text": "难道……是你\n制造的人工生命！？"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            55
+          ],
+          "text": "是的。是以「大爆炸」\n前的原型基因为模板，"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            55
+          ],
+          "text": "并在一千年里\n不断改良而来的。"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            55
+          ],
+          "text": "她也接受过一般的教育和训练，\n一定能给你们帮上忙的。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            55,
+            56
+          ],
+          "text": "希德……明白了，\n那我带上了！"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            55,
+            56
+          ],
+          "text": "请多多关照！"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            55,
+            56
+          ],
+          "text": "我还从来没有\n去过外面的世界呢！"
+        },
+        {
+          "portrait": 0,
+          "panels": [
+            55,
+            56
+          ],
+          "text": "法儿……\n一路小心……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            55,
+            56
+          ],
+          "text": "好！\n我们马上动身去杰奥之城！"
+        },
+        {
+          "portrait": 23,
+          "panels": [
+            55,
+            56
+          ],
+          "text": "我先回学院去！\n我得让世人都知道这件事才行！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "不能再\n放任系统持续制造危害性怪物了…！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "在她们消灭杰奥\n并成功关闭那鲁巴斯之前…"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "制止怪物产生的\n办法只有一个……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "经历千年的研究成果\n已经送到世上了，"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "现在可以\n毫无顾虑的实行了……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "法儿…\n祝你幸福……"
+        }
+      ]
+    },
+    {
+      "id": "npc_44_npc_0",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "变成石头了……"
+        }
+      ]
+    },
+    {
+      "id": "npc_44_npc_1",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "变成石头了……"
+        }
+      ]
+    },
+    {
+      "id": "npc_44_npc_3",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "呜……从里面……\n出来怪物啦……"
+        }
+      ]
+    },
+    {
+      "id": "npc_44_npc_4",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "霍鲁特教授到里面去了……\n实在……太可怕了……"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "怎么会……"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这儿是克尔普村。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哎？这不是汉恩嘛！\n你回来啦！"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_1",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "汉恩，你可回来了！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "萨娅非得高兴坏了！\n赶紧去看看她吧！"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "萨娅？"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "啊！不、不，是的……"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_2",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "特诺埃还在北边呢。中途要穿过一座山谷，那儿很容易迷路的。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "而且我听说那入口被一块大岩石给堵住了，现在还没通哪。"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_3",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我们村最有出息的就属防具屋老板的儿子汉恩了。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "他可是蒙塔比亚学院的学者呀。\n也是村里的骄傲哟。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "嗯？这不就是汉恩嘛！"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_4",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "听说那个湖是过去一块大陨石\n砸下来，不断积攒雨水才形成的。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "是不是真的？"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_5",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "看见那边大湖上的小岛了吗？"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "那上面能看到一座建筑，\n从古时起就被称作「战士神殿」。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我原来曾经游泳去过那里，\n可是去神殿的路上怪物太多啦！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "因为太危险，\n我就跑回来了。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "看，这儿还有那时候留下的伤呢。\n呵呵！"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_6",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "把孩子托付给萨娅\n我可是一百个放心哟！"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_7",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这儿是克尔普村。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哎？这不是汉恩嘛！\n你回来啦！"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_8",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这儿是克尔普村。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哎？这不是汉恩嘛！\n你回来啦！"
+        }
+      ]
+    },
+    {
+      "id": "npc_57_npc_9",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这儿是克尔普村。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哎？这不是汉恩嘛！\n你回来啦！"
+        }
+      ]
+    },
+    {
+      "id": "npc_58_npc_0",
+      "pages": [
+        {
+          "portrait": 12,
+          "panels": [],
+          "text": "莱娜、鲁迪，\n汉恩就拜托你们照顾啦。"
+        }
+      ]
+    },
+    {
+      "id": "npc_58_npc_1",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "萨娅老师又温柔又漂亮，\n我最喜欢她了！"
+        }
+      ]
+    },
+    {
+      "id": "npc_58_npc_2",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我长大了\n要娶萨娅老师做新娘哦！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我们已经说好啦！是真的！"
+        }
+      ]
+    },
+    {
+      "id": "npc_58_npc_3",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "最近的环境遭到毁灭性的破坏，\n我感觉是有人人为这么干的……"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "人小鬼大……"
+        }
+      ]
+    },
+    {
+      "id": "npc_58_npc_4",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我长大了\n也要成为萨娅老师那样的人！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "不过我可不喜欢汉恩那样的男朋友。一定要找个靠得住的才行哦！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "······"
+        }
+      ]
+    },
+    {
+      "id": "npc_58_npc_5",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我、我想上厕所，\n但我一定要忍到下课为止。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "要不该被大家笑话了！"
+        }
+      ]
+    },
+    {
+      "id": "npc_59_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "汉恩！\n你还敢进这个家门！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "你也不继承这个店，就知道读书！\n那东西有屁用！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "爸爸，现在我们的星球\n正面临危险。"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "我要借助科学的力量来挽救这一切！为此我必须读书学习！"
+        }
+      ]
+    },
+    {
+      "id": "npc_60_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "唉一一我儿子要是也有个像邻居汉恩那样的好脑袋爪就好喽。"
+        }
+      ]
+    },
+    {
+      "id": "npc_60_npc_1",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "没办法呀。\n谁叫我是妈妈的孩子呢。"
+        }
+      ]
+    },
+    {
+      "id": "npc_61_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "光这么看著天空，\n我就能预测到明天的天气如何。"
+        }
+      ]
+    },
+    {
+      "id": "npc_62_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这儿是克尔普村。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哎？这不是汉恩嘛！\n你回来啦！"
+        }
+      ]
+    },
+    {
+      "id": "npc_63_npc_3",
+      "pages": [
+        {
+          "portrait": 34,
+          "panels": [],
+          "text": "呜······鲁迪······不要露出\n那么难过的表情嘛······呜······咳！"
+        },
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "莱娜······振作一点······！"
+        }
+      ]
+    },
+    {
+      "id": "npc_64_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这里是莫尔卡姆，\n蒙塔比亚人的村子……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "你们是帕尔玛人！快走开！\n不许进来！"
+        }
+      ]
+    },
+    {
+      "id": "npc_64_npc_1",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "你们是不是\n杰奥那个家伙的手下？"
+        }
+      ]
+    },
+    {
+      "id": "npc_64_npc_2",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哦、我听说莫尔卡姆的事了！\n杰奥这个浑蛋！"
+        }
+      ]
+    },
+    {
+      "id": "npc_65_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "这里是特诺埃……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哇！你们、\n你们是怎么进来的！"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "噢，原来是巴克的朋友呀……\n吓了我一跳！"
+        }
+      ]
+    },
+    {
+      "id": "npc_65_npc_1",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "阿尔沙林？\n我可不知道那是什么。不过……"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "好像也听说过的。\n你去多林爷爷那里问问吧。"
+        }
+      ]
+    },
+    {
+      "id": "npc_65_npc_2",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "喂、你们在找东西吗？"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "去情报屋问问多林爷爷吧。\n也许能知道个大概呢！"
+        }
+      ]
+    },
+    {
+      "id": "npc_65_npc_3",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "哦、我听说莫尔卡姆的事了！\n杰奥这个浑蛋！"
+        }
+      ]
+    },
+    {
+      "id": "npc_65_npc_4",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "帕尔玛人都喜好战争。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "千万不要被卷入到\n那些人发动的战争中去呀！"
+        }
+      ]
+    },
+    {
+      "id": "npc_65_npc_5",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我们最引以为豪的\n就是精炼钛合金的技术。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "你们在帕尔玛人的城里\n没见过钛合金做的武器吧？"
+        }
+      ]
+    },
+    {
+      "id": "npc_65_npc_6",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "呼……全锈住了，打不开呀！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "噢，开这个需要一点窍门的。"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "这么着……握住这里……\n一、二，走！"
+        },
+        {
+          "portrait": 3,
+          "panels": [],
+          "text": "打开啦！"
+        },
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "行了，走吧。"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_0",
+      "pages": [
+        {
+          "portrait": 15,
+          "panels": [],
+          "text": "我就是情报屋的多林爷爷。\n你们来是想问些什么呢？"
+        },
+        {
+          "portrait": 15,
+          "panels": [],
+          "text": "想问问精炼钛合金的秘密吗？嗯。不过，那既然是「秘密」，\n又怎么能告诉你们呢！"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_1",
+      "pages": [
+        {
+          "portrait": 16,
+          "panels": [],
+          "text": "我们过去一直住在莫尔卡姆的。"
+        },
+        {
+          "portrait": 16,
+          "panels": [],
+          "text": "可是有一天，\n杰奥突然袭击了我们……"
+        },
+        {
+          "portrait": 16,
+          "panels": [],
+          "text": "哥哥拼命的战斗……\n可最后还是抵挡不住了……"
+        },
+        {
+          "portrait": 16,
+          "panels": [],
+          "text": "爸爸……妈妈都死了……\n我和哥哥冒死才逃了出来……呜呜"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_2",
+      "pages": [
+        {
+          "portrait": 5,
+          "panels": [],
+          "text": "我不能把帕娜一个人丢在这里……\n请原谅我……"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_3",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "噢！好华丽的椅子！\n真是奢侈的爱好呀……"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_4",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "噢！好华丽的椅子！\n真是奢侈的爱好呀……"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_5",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "噢！好华丽的椅子！\n真是奢侈的爱好呀……"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_6",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "噢！好华丽的椅子！\n真是奢侈的爱好呀……"
+        }
+      ]
+    },
+    {
+      "id": "npc_67_npc_7",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "噢！好华丽的椅子！\n真是奢侈的爱好呀……"
+        }
+      ]
+    },
+    {
+      "id": "npc_68_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "说起制造机械来，我觉得自己\n很在行。可做饭我就不行了。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "下次我想尝试一下烤蛋糕，\n但是能成功吗？"
+        }
+      ]
+    },
+    {
+      "id": "npc_69_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "我丈夫总是思虑过度……说不定\n这会儿又在哪儿琢磨什么呢。"
+        }
+      ]
+    },
+    {
+      "id": "npc_70_npc_0",
+      "pages": [
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "一个人想要做的事情越多，\n那么他失败的时候也就越多。"
+        },
+        {
+          "portrait": 0,
+          "panels": [],
+          "text": "成功，是建立在\n无数次失败的基础上的……"
+        }
+      ]
+    },
+    {
+      "id": "npc_172_npc_0",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [
+            48
+          ],
+          "text": "教授！！！您没事吧！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "哦、是汉恩！\n你是来救我的吗？好样的！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48
+          ],
+          "text": "这儿好像挺安全的。\n不过你竟然能自己跑过来！？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "啊、不，是这个人\n把我从危险中救出来的。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48
+          ],
+          "text": "？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "各位好。\n欢迎你们。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "你是……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "我叫法儿。\n请多关照。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……法儿……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "那耳朵……！你是什么人……？\n还有这里到底是……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "这里是生物工厂……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "是一千年前的文明\n所制造的生命工程研究设施。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这莫非就是古代超文明……！\n难道还在运转吗！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的。\n而且不只这里一处。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "其它还有很多系统\n仍然在维持著原有机能。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这些系统在「大爆炸」后控制著蒙塔比亚的气候、地壳、生态等等……\n人类才由此避免了灭亡的。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这是真的吗……？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "可是…如果像你所说的，那最近的\n环境破坏怎么会这么严重呢……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "控制系统一直维持著机能，并且保持在使你们能够基本生存的环境水平。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "但是，正是这些系统，\n最近却开始接连的失控了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "鲁迪……你懂吗？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "哎？……不太懂……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "那么最近增多的生化怪物……\n难道就是从这里……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的……很遗憾……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」就在后面，\n你们还是去问问他吧。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "……这边请。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」？？"
+        }
+      ]
+    },
+    {
+      "id": "npc_172_npc_1",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [
+            48
+          ],
+          "text": "教授！！！您没事吧！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "哦、是汉恩！\n你是来救我的吗？好样的！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48
+          ],
+          "text": "这儿好像挺安全的。\n不过你竟然能自己跑过来！？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "啊、不，是这个人\n把我从危险中救出来的。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48
+          ],
+          "text": "？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "各位好。\n欢迎你们。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "你是……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "我叫法儿。\n请多关照。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……法儿……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "那耳朵……！你是什么人……？\n还有这里到底是……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "这里是生物工厂……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "是一千年前的文明\n所制造的生命工程研究设施。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这莫非就是古代超文明……！\n难道还在运转吗！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的。\n而且不只这里一处。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "其它还有很多系统\n仍然在维持著原有机能。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这些系统在「大爆炸」后控制著蒙塔比亚的气候、地壳、生态等等……\n人类才由此避免了灭亡的。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这是真的吗……？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "可是…如果像你所说的，那最近的\n环境破坏怎么会这么严重呢……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "控制系统一直维持著机能，并且保持在使你们能够基本生存的环境水平。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "但是，正是这些系统，\n最近却开始接连的失控了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "鲁迪……你懂吗？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "哎？……不太懂……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "那么最近增多的生化怪物……\n难道就是从这里……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的……很遗憾……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」就在后面，\n你们还是去问问他吧。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "……这边请。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」？？"
+        }
+      ]
+    },
+    {
+      "id": "npc_173_npc_0",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [
+            48
+          ],
+          "text": "教授！！！您没事吧！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "哦、是汉恩！\n你是来救我的吗？好样的！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48
+          ],
+          "text": "这儿好像挺安全的。\n不过你竟然能自己跑过来！？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "啊、不，是这个人\n把我从危险中救出来的。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48
+          ],
+          "text": "？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "各位好。\n欢迎你们。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "你是……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "我叫法儿。\n请多关照。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……法儿……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "那耳朵……！你是什么人……？\n还有这里到底是……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "这里是生物工厂……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "是一千年前的文明\n所制造的生命工程研究设施。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这莫非就是古代超文明……！\n难道还在运转吗！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的。\n而且不只这里一处。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "其它还有很多系统\n仍然在维持著原有机能。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这些系统在「大爆炸」后控制著蒙塔比亚的气候、地壳、生态等等……\n人类才由此避免了灭亡的。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这是真的吗……？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "可是…如果像你所说的，那最近的\n环境破坏怎么会这么严重呢……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "控制系统一直维持著机能，并且保持在使你们能够基本生存的环境水平。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "但是，正是这些系统，\n最近却开始接连的失控了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "鲁迪……你懂吗？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "哎？……不太懂……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "那么最近增多的生化怪物……\n难道就是从这里……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的……很遗憾……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」就在后面，\n你们还是去问问他吧。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "……这边请。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」？？"
+        }
+      ]
+    },
+    {
+      "id": "npc_173_npc_1",
+      "pages": [
+        {
+          "portrait": 3,
+          "panels": [
+            48
+          ],
+          "text": "教授！！！您没事吧！"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "哦、是汉恩！\n你是来救我的吗？好样的！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48
+          ],
+          "text": "这儿好像挺安全的。\n不过你竟然能自己跑过来！？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48
+          ],
+          "text": "啊、不，是这个人\n把我从危险中救出来的。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48
+          ],
+          "text": "？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "各位好。\n欢迎你们。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "你是……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "我叫法儿。\n请多关照。"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "……法儿……"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "那耳朵……！你是什么人……？\n还有这里到底是……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "这里是生物工厂……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49
+          ],
+          "text": "是一千年前的文明\n所制造的生命工程研究设施。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这莫非就是古代超文明……！\n难道还在运转吗！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的。\n而且不只这里一处。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "其它还有很多系统\n仍然在维持著原有机能。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这些系统在「大爆炸」后控制著蒙塔比亚的气候、地壳、生态等等……\n人类才由此避免了灭亡的。"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "这、这是真的吗……？"
+        },
+        {
+          "portrait": 13,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "可是…如果像你所说的，那最近的\n环境破坏怎么会这么严重呢……？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "控制系统一直维持著机能，并且保持在使你们能够基本生存的环境水平。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "但是，正是这些系统，\n最近却开始接连的失控了！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "鲁迪……你懂吗？"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "哎？……不太懂……"
+        },
+        {
+          "portrait": 3,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "那么最近增多的生化怪物……\n难道就是从这里……！？"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "是的……很遗憾……"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」就在后面，\n你们还是去问问他吧。"
+        },
+        {
+          "portrait": 14,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "……这边请。"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            48,
+            49,
+            50
+          ],
+          "text": "「希德」？？"
+        }
+      ]
+    },
+    {
+      "id": "bioplant_exit_bluesky",
+      "pages": [
+        {
+          "portrait": 6,
+          "panels": [
+            57
+          ],
+          "text": "这就是外面的世界啊～！！！"
+        },
+        {
+          "portrait": 6,
+          "panels": [
+            57
+          ],
+          "text": "那是天空……那么的蓝……！\n还有鲜花……真美啊……！"
+        },
+        {
+          "portrait": 6,
+          "panels": [
+            57
+          ],
+          "text": "哇～～太漂亮啦……！！"
+        },
+        {
+          "portrait": 1,
+          "panels": [
+            57,
+            58
+          ],
+          "text": "一直都在工厂里面，\n难怪看见什么都会感到新鲜呢……"
+        }
+      ]
+    },
+    {
+      "id": "bioplant_seed_explosion",
+      "pages": [
+        {
+          "portrait": 1,
+          "panels": [],
+          "text": "啊……爆炸！？"
+        },
+        {
+          "portrait": 2,
+          "panels": [],
+          "text": "……！"
+        },
+        {
+          "portrait": 6,
+          "panels": [
+            61
+          ],
+          "text": "希德！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            61
+          ],
+          "text": "法儿！你已经\n继承了希德的意志！"
+        },
+        {
+          "portrait": 2,
+          "panels": [
+            61
+          ],
+          "text": "不要再往后看了！"
+        },
+        {
+          "portrait": 6,
+          "panels": [
+            61
+          ],
+          "text": "……是！！"
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "map": 16,
+      "actor": "npc_0",
+      "record": "npc_16_npc_0"
+    },
+    {
+      "map": 16,
+      "actor": "npc_1",
+      "record": "npc_16_npc_1"
+    },
+    {
+      "map": 16,
+      "actor": "npc_2",
+      "record": "npc_16_npc_2"
+    },
+    {
+      "map": 16,
+      "actor": "npc_3",
+      "record": "npc_16_npc_3"
+    },
+    {
+      "map": 16,
+      "actor": "npc_4",
+      "record": "npc_16_npc_4"
+    },
+    {
+      "map": 16,
+      "actor": "npc_5",
+      "record": "npc_16_npc_5"
+    },
+    {
+      "map": 16,
+      "actor": "npc_6",
+      "record": "npc_16_npc_6"
+    },
+    {
+      "map": 16,
+      "actor": "npc_7",
+      "record": "npc_16_npc_7"
+    },
+    {
+      "map": 16,
+      "actor": "npc_8",
+      "record": "npc_16_npc_8"
+    },
+    {
+      "map": 16,
+      "actor": "npc_9",
+      "record": "npc_16_npc_9"
+    },
+    {
+      "map": 17,
+      "actor": "npc_0",
+      "record": "npc_17_npc_0"
+    },
+    {
+      "map": 17,
+      "actor": "npc_1",
+      "record": "npc_17_npc_1"
+    },
+    {
+      "map": 17,
+      "actor": "npc_2",
+      "record": "npc_17_npc_2"
+    },
+    {
+      "map": 17,
+      "actor": "npc_3",
+      "record": "npc_17_npc_3"
+    },
+    {
+      "map": 17,
+      "actor": "npc_4",
+      "record": "npc_17_npc_4"
+    },
+    {
+      "map": 18,
+      "actor": "npc_0",
+      "record": "npc_18_npc_0"
+    },
+    {
+      "map": 19,
+      "actor": "npc_0",
+      "record": "npc_19_npc_0"
+    },
+    {
+      "map": 19,
+      "actor": "npc_1",
+      "record": "npc_19_npc_1"
+    },
+    {
+      "map": 19,
+      "actor": "npc_2",
+      "record": "npc_19_npc_2"
+    },
+    {
+      "map": 19,
+      "actor": "npc_3",
+      "record": "npc_19_npc_3"
+    },
+    {
+      "map": 19,
+      "actor": "npc_4",
+      "record": "npc_19_npc_4"
+    },
+    {
+      "map": 19,
+      "actor": "npc_5",
+      "record": "npc_19_npc_5"
+    },
+    {
+      "map": 19,
+      "actor": "npc_6",
+      "record": "npc_19_npc_6"
+    },
+    {
+      "map": 19,
+      "actor": "npc_7",
+      "record": "npc_19_npc_7"
+    },
+    {
+      "map": 20,
+      "actor": "npc_1",
+      "record": "npc_20_npc_1"
+    },
+    {
+      "map": 20,
+      "actor": "npc_2",
+      "record": "npc_20_npc_2"
+    },
+    {
+      "map": 24,
+      "actor": "npc_0",
+      "record": "npc_24_npc_0"
+    },
+    {
+      "map": 24,
+      "actor": "npc_1",
+      "record": "npc_24_npc_1"
+    },
+    {
+      "map": 24,
+      "actor": "npc_2",
+      "record": "npc_24_npc_2"
+    },
+    {
+      "map": 24,
+      "actor": "npc_3",
+      "record": "npc_24_npc_3"
+    },
+    {
+      "map": 24,
+      "actor": "npc_4",
+      "record": "npc_24_npc_4"
+    },
+    {
+      "map": 24,
+      "actor": "npc_5",
+      "record": "npc_24_npc_5"
+    },
+    {
+      "map": 25,
+      "actor": "npc_0",
+      "record": "npc_25_npc_0"
+    },
+    {
+      "map": 26,
+      "actor": "npc_0",
+      "record": "npc_26_npc_0"
+    },
+    {
+      "map": 26,
+      "actor": "npc_1",
+      "record": "npc_26_npc_1"
+    },
+    {
+      "map": 27,
+      "actor": "npc_0",
+      "record": "npc_27_npc_0"
+    },
+    {
+      "map": 28,
+      "actor": "npc_0",
+      "record": "npc_28_npc_0"
+    },
+    {
+      "map": 29,
+      "actor": "npc_0",
+      "record": "npc_29_npc_0"
+    },
+    {
+      "map": 29,
+      "actor": "npc_1",
+      "record": "npc_29_npc_1"
+    },
+    {
+      "map": 29,
+      "actor": "npc_2",
+      "record": "npc_29_npc_2"
+    },
+    {
+      "map": 29,
+      "actor": "npc_3",
+      "record": "npc_29_npc_3"
+    },
+    {
+      "map": 29,
+      "actor": "npc_4",
+      "record": "npc_29_npc_4"
+    },
+    {
+      "map": 29,
+      "actor": "npc_5",
+      "record": "npc_29_npc_5"
+    },
+    {
+      "map": 29,
+      "actor": "npc_6",
+      "record": "npc_29_npc_6"
+    },
+    {
+      "map": 29,
+      "actor": "npc_7",
+      "record": "npc_29_npc_7"
+    },
+    {
+      "map": 31,
+      "actor": "npc_2",
+      "record": "npc_31_npc_2"
+    },
+    {
+      "map": 31,
+      "actor": "npc_3",
+      "record": "npc_31_npc_3"
+    },
+    {
+      "map": 32,
+      "actor": "npc_0",
+      "record": "npc_32_npc_0"
+    },
+    {
+      "map": 32,
+      "actor": "npc_1",
+      "record": "npc_32_npc_1"
+    },
+    {
+      "map": 32,
+      "actor": "npc_2",
+      "record": "npc_32_npc_2"
+    },
+    {
+      "map": 32,
+      "actor": "npc_3",
+      "record": "npc_32_npc_3"
+    },
+    {
+      "map": 34,
+      "actor": "npc_0",
+      "record": "npc_34_npc_0"
+    },
+    {
+      "map": 34,
+      "actor": "npc_1",
+      "record": "npc_34_npc_1"
+    },
+    {
+      "map": 34,
+      "actor": "npc_2",
+      "record": "npc_34_npc_2"
+    },
+    {
+      "map": 34,
+      "actor": "npc_3",
+      "record": "npc_34_npc_3"
+    },
+    {
+      "map": 35,
+      "actor": "npc_0",
+      "record": "npc_35_npc_0"
+    },
+    {
+      "map": 35,
+      "actor": "npc_1",
+      "record": "npc_35_npc_1"
+    },
+    {
+      "map": 35,
+      "actor": "npc_2",
+      "record": "npc_35_npc_2"
+    },
+    {
+      "map": 35,
+      "actor": "npc_3",
+      "record": "npc_35_npc_3"
+    },
+    {
+      "map": 36,
+      "actor": "npc_0",
+      "record": "npc_36_npc_0"
+    },
+    {
+      "map": 36,
+      "actor": "npc_1",
+      "record": "npc_36_npc_1"
+    },
+    {
+      "map": 36,
+      "actor": "npc_2",
+      "record": "npc_36_npc_2"
+    },
+    {
+      "map": 36,
+      "actor": "npc_3",
+      "record": "npc_36_npc_3"
+    },
+    {
+      "map": 36,
+      "actor": "npc_4",
+      "record": "npc_36_npc_4"
+    },
+    {
+      "map": 36,
+      "actor": "npc_5",
+      "record": "npc_36_npc_5"
+    },
+    {
+      "map": 36,
+      "actor": "npc_6",
+      "record": "npc_36_npc_6"
+    },
+    {
+      "map": 36,
+      "actor": "npc_7",
+      "record": "npc_36_npc_7"
+    },
+    {
+      "map": 37,
+      "actor": "npc_0",
+      "record": "npc_37_npc_0"
+    },
+    {
+      "map": 37,
+      "actor": "npc_1",
+      "record": "npc_37_npc_1"
+    },
+    {
+      "map": 37,
+      "actor": "npc_2",
+      "record": "npc_37_npc_2"
+    },
+    {
+      "map": 38,
+      "actor": "npc_0",
+      "record": "npc_38_npc_0"
+    },
+    {
+      "map": 38,
+      "actor": "npc_1",
+      "record": "npc_38_npc_1"
+    },
+    {
+      "map": 39,
+      "actor": "npc_0",
+      "record": "npc_39_npc_0"
+    },
+    {
+      "map": 40,
+      "actor": "npc_0",
+      "record": "npc_40_npc_0"
+    },
+    {
+      "map": 40,
+      "actor": "npc_1",
+      "record": "npc_40_npc_1"
+    },
+    {
+      "map": 40,
+      "actor": "npc_2",
+      "record": "npc_40_npc_2"
+    },
+    {
+      "map": 40,
+      "actor": "npc_3",
+      "record": "npc_40_npc_3"
+    },
+    {
+      "map": 41,
+      "actor": "npc_0",
+      "record": "npc_41_npc_0"
+    },
+    {
+      "map": 41,
+      "actor": "npc_1",
+      "record": "npc_41_npc_1"
+    },
+    {
+      "map": 42,
+      "actor": "npc_0",
+      "record": "npc_42_npc_0"
+    },
+    {
+      "map": 33,
+      "actor": "npc_0",
+      "record": "shop_item_open"
+    },
+    {
+      "map": 44,
+      "actor": "npc_0",
+      "record": "npc_44_npc_0"
+    },
+    {
+      "map": 44,
+      "actor": "npc_1",
+      "record": "npc_44_npc_1"
+    },
+    {
+      "map": 44,
+      "actor": "npc_3",
+      "record": "npc_44_npc_3"
+    },
+    {
+      "map": 44,
+      "actor": "npc_4",
+      "record": "npc_44_npc_4"
+    },
+    {
+      "map": 57,
+      "actor": "npc_0",
+      "record": "npc_57_npc_0"
+    },
+    {
+      "map": 57,
+      "actor": "npc_1",
+      "record": "npc_57_npc_1"
+    },
+    {
+      "map": 57,
+      "actor": "npc_2",
+      "record": "npc_57_npc_2"
+    },
+    {
+      "map": 57,
+      "actor": "npc_3",
+      "record": "npc_57_npc_3"
+    },
+    {
+      "map": 57,
+      "actor": "npc_4",
+      "record": "npc_57_npc_4"
+    },
+    {
+      "map": 57,
+      "actor": "npc_5",
+      "record": "npc_57_npc_5"
+    },
+    {
+      "map": 57,
+      "actor": "npc_6",
+      "record": "npc_57_npc_6"
+    },
+    {
+      "map": 57,
+      "actor": "npc_7",
+      "record": "npc_57_npc_7"
+    },
+    {
+      "map": 57,
+      "actor": "npc_8",
+      "record": "npc_57_npc_8"
+    },
+    {
+      "map": 57,
+      "actor": "npc_9",
+      "record": "npc_57_npc_9"
+    },
+    {
+      "map": 58,
+      "actor": "npc_0",
+      "record": "npc_58_npc_0"
+    },
+    {
+      "map": 58,
+      "actor": "npc_1",
+      "record": "npc_58_npc_1"
+    },
+    {
+      "map": 58,
+      "actor": "npc_2",
+      "record": "npc_58_npc_2"
+    },
+    {
+      "map": 58,
+      "actor": "npc_3",
+      "record": "npc_58_npc_3"
+    },
+    {
+      "map": 58,
+      "actor": "npc_4",
+      "record": "npc_58_npc_4"
+    },
+    {
+      "map": 58,
+      "actor": "npc_5",
+      "record": "npc_58_npc_5"
+    },
+    {
+      "map": 59,
+      "actor": "npc_0",
+      "record": "npc_59_npc_0"
+    },
+    {
+      "map": 60,
+      "actor": "npc_0",
+      "record": "npc_60_npc_0"
+    },
+    {
+      "map": 60,
+      "actor": "npc_1",
+      "record": "npc_60_npc_1"
+    },
+    {
+      "map": 61,
+      "actor": "npc_0",
+      "record": "npc_61_npc_0"
+    },
+    {
+      "map": 62,
+      "actor": "npc_0",
+      "record": "npc_62_npc_0"
+    },
+    {
+      "map": 63,
+      "actor": "npc_3",
+      "record": "npc_63_npc_3"
+    },
+    {
+      "map": 64,
+      "actor": "npc_0",
+      "record": "npc_64_npc_0"
+    },
+    {
+      "map": 64,
+      "actor": "npc_1",
+      "record": "npc_64_npc_1"
+    },
+    {
+      "map": 64,
+      "actor": "npc_2",
+      "record": "npc_64_npc_2"
+    },
+    {
+      "map": 65,
+      "actor": "npc_0",
+      "record": "npc_65_npc_0"
+    },
+    {
+      "map": 65,
+      "actor": "npc_1",
+      "record": "npc_65_npc_1"
+    },
+    {
+      "map": 65,
+      "actor": "npc_2",
+      "record": "npc_65_npc_2"
+    },
+    {
+      "map": 65,
+      "actor": "npc_3",
+      "record": "npc_65_npc_3"
+    },
+    {
+      "map": 65,
+      "actor": "npc_4",
+      "record": "npc_65_npc_4"
+    },
+    {
+      "map": 65,
+      "actor": "npc_5",
+      "record": "npc_65_npc_5"
+    },
+    {
+      "map": 65,
+      "actor": "npc_6",
+      "record": "npc_65_npc_6"
+    },
+    {
+      "map": 67,
+      "actor": "npc_0",
+      "record": "npc_67_npc_0"
+    },
+    {
+      "map": 67,
+      "actor": "npc_1",
+      "record": "npc_67_npc_1"
+    },
+    {
+      "map": 67,
+      "actor": "npc_2",
+      "record": "npc_67_npc_2"
+    },
+    {
+      "map": 67,
+      "actor": "npc_3",
+      "record": "npc_67_npc_3"
+    },
+    {
+      "map": 67,
+      "actor": "npc_4",
+      "record": "npc_67_npc_4"
+    },
+    {
+      "map": 67,
+      "actor": "npc_5",
+      "record": "npc_67_npc_5"
+    },
+    {
+      "map": 67,
+      "actor": "npc_6",
+      "record": "npc_67_npc_6"
+    },
+    {
+      "map": 67,
+      "actor": "npc_7",
+      "record": "npc_67_npc_7"
+    },
+    {
+      "map": 68,
+      "actor": "npc_0",
+      "record": "npc_68_npc_0"
+    },
+    {
+      "map": 69,
+      "actor": "npc_0",
+      "record": "npc_69_npc_0"
+    },
+    {
+      "map": 70,
+      "actor": "npc_0",
+      "record": "npc_70_npc_0"
+    },
+    {
+      "map": 172,
+      "actor": "npc_0",
+      "record": "npc_172_npc_0"
+    },
+    {
+      "map": 172,
+      "actor": "npc_1",
+      "record": "npc_172_npc_1"
+    },
+    {
+      "map": 173,
+      "actor": "npc_0",
+      "record": "npc_173_npc_0"
+    },
+    {
+      "map": 173,
+      "actor": "npc_1",
+      "record": "npc_173_npc_1"
+    }
+  ],
+  "panels": [
+    {
+      "id": 0,
+      "path": "Assets/Demo/Source/Story/panel_000.png",
+      "x": 24,
+      "y": 16,
+      "width": 184,
+      "height": 80
+    },
+    {
+      "id": 1,
+      "path": "Assets/Demo/Source/Story/panel_001.png",
+      "x": 200,
+      "y": 40,
+      "width": 88,
+      "height": 104
+    },
+    {
+      "id": 2,
+      "path": "Assets/Demo/Source/Story/panel_002.png",
+      "x": 104,
+      "y": 88,
+      "width": 88,
+      "height": 64
+    },
+    {
+      "id": 3,
+      "path": "Assets/Demo/Source/Story/panel_003.png",
+      "x": 40,
+      "y": 8,
+      "width": 56,
+      "height": 104
+    },
+    {
+      "id": 4,
+      "path": "Assets/Demo/Source/Story/panel_004.png",
+      "x": 104,
+      "y": 16,
+      "width": 112,
+      "height": 80
+    },
+    {
+      "id": 5,
+      "path": "Assets/Demo/Source/Story/panel_005.png",
+      "x": 104,
+      "y": 16,
+      "width": 112,
+      "height": 80
+    },
+    {
+      "id": 6,
+      "path": "Assets/Demo/Source/Story/panel_006.png",
+      "x": 96,
+      "y": 16,
+      "width": 120,
+      "height": 80
+    },
+    {
+      "id": 7,
+      "path": "Assets/Demo/Source/Story/panel_007.png",
+      "x": 96,
+      "y": 16,
+      "width": 192,
+      "height": 80
+    },
+    {
+      "id": 8,
+      "path": "Assets/Demo/Source/Story/panel_008.png",
+      "x": 192,
+      "y": 16,
+      "width": 96,
+      "height": 104
+    },
+    {
+      "id": 9,
+      "path": "Assets/Demo/Source/Story/panel_009.png",
+      "x": 104,
+      "y": 16,
+      "width": 112,
+      "height": 80
+    }
+  ],
+  "portraits": [
+    {
+      "id": 1,
+      "path": "Assets/Demo/Source/Story/portrait_01.png",
+      "x": 16,
+      "y": 80,
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": 2,
+      "path": "Assets/Demo/Source/Story/portrait_02.png",
+      "x": 16,
+      "y": 80,
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": 3,
+      "path": "Assets/Demo/Source/Story/portrait_03.png",
+      "x": 16,
+      "y": 80,
+      "width": 80,
+      "height": 80
+    },
+    {
+      "id": 13,
+      "path": "Assets/Demo/Source/Story/portrait_13.png",
+      "x": 40,
+      "y": 104,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "id": 14,
+      "path": "Assets/Demo/Source/Story/portrait_14.png",
+      "x": 40,
+      "y": 104,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "id": 19,
+      "path": "Assets/Demo/Source/Story/portrait_19.png",
+      "x": 16,
+      "y": 80,
+      "width": 80,
+      "height": 80
+    }
+  ],
+  "boss": [
+    {
+      "id": 9,
+      "name": "小异形",
+      "hp": 16,
+      "attack": 13,
+      "back": true,
+      "sourceX": 200
+    },
+    {
+      "id": 12,
+      "name": "千手螺",
+      "hp": 300,
+      "attack": 18,
+      "back": false,
+      "sourceX": 288
+    },
+    {
+      "id": 9,
+      "name": "小异形",
+      "hp": 16,
+      "attack": 13,
+      "back": true,
+      "sourceX": 376
+    }
+  ],
+  "scope": "Original CN dialogue and panel stack/anchors. Existing HD portrait crops. Five-hero Unity presentation slice; no original party/economy/save migration."
+}
